@@ -8,7 +8,7 @@
       "Zhichen Liu",
       "Le Zhou"
     ],
-    "upvotes": 128,
+    "upvotes": 135,
     "url": "https://huggingface.co/papers/2611.34051",
     "arxiv": "https://arxiv.org/abs/2611.34051",
     "alphaxiv": "https://www.alphaxiv.org/abs/2611.34051",
@@ -23,7 +23,7 @@
       "Jianing Ma",
       "Zhuoran Yin"
     ],
-    "upvotes": 104,
+    "upvotes": 114,
     "url": "https://huggingface.co/papers/2611.34232",
     "arxiv": "https://arxiv.org/abs/2611.34232",
     "alphaxiv": "https://www.alphaxiv.org/abs/2611.34232",
@@ -38,7 +38,7 @@
       "Cheng Tang",
       "Wei Li"
     ],
-    "upvotes": 81,
+    "upvotes": 82,
     "url": "https://huggingface.co/papers/2611.34575",
     "arxiv": "https://arxiv.org/abs/2611.34575",
     "alphaxiv": "https://www.alphaxiv.org/abs/2611.34575",
@@ -53,7 +53,7 @@
       "Xinggang Wang",
       "Jinze Bai"
     ],
-    "upvotes": 74,
+    "upvotes": 76,
     "url": "https://huggingface.co/papers/2611.34923",
     "arxiv": "https://arxiv.org/abs/2611.34923",
     "alphaxiv": "https://www.alphaxiv.org/abs/2611.34923",
@@ -83,10 +83,23 @@
       "Haotian Zhang",
       "Zehong Zhao"
     ],
-    "upvotes": 59,
+    "upvotes": 63,
     "url": "https://huggingface.co/papers/2611.34813",
     "arxiv": "https://arxiv.org/abs/2611.34813",
     "alphaxiv": "https://www.alphaxiv.org/abs/2611.34813",
+    "date": "2026-11-27"
+  },
+  {
+    "title": "What a Forecasting Leaderboard Can Establish: Resolution Reporting for Zero-Shot Time-Series Models",
+    "summary": "A tool called Vernier measures the smallest score difference a time-series forecasting leaderboard can distinguish, showing that most boards cannot separate top entries and that ranking order can change with pool composition.",
+    "authors": [
+      "Arya Sikder",
+      "Sriram Pillutla"
+    ],
+    "upvotes": 59,
+    "url": "https://huggingface.co/papers/2611.31619",
+    "arxiv": "https://arxiv.org/abs/2611.31619",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2611.31619",
     "date": "2026-11-27"
   },
   {
@@ -105,19 +118,6 @@
     "date": "2026-11-26"
   },
   {
-    "title": "What a Forecasting Leaderboard Can Establish: Resolution Reporting for Zero-Shot Time-Series Models",
-    "summary": "A tool called Vernier measures the smallest score difference a time-series forecasting leaderboard can distinguish, showing that most boards cannot separate top entries and that ranking order can change with pool composition.",
-    "authors": [
-      "Arya Sikder",
-      "Sriram Pillutla"
-    ],
-    "upvotes": 57,
-    "url": "https://huggingface.co/papers/2611.31619",
-    "arxiv": "https://arxiv.org/abs/2611.31619",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2611.31619",
-    "date": "2026-11-27"
-  },
-  {
     "title": "Improving and Expanding Video Editing Capabilities Without Videos",
     "summary": "Image-to-Video Transfer improves pretrained video editors by training them as image editors on single images, enabling new video editing tasks and state-of-the-art results on OpenVE-Bench and OpenVE++.",
     "authors": [
@@ -126,7 +126,7 @@
       "Xiangpeng Yang",
       "Martin Q. Ma"
     ],
-    "upvotes": 46,
+    "upvotes": 47,
     "url": "https://huggingface.co/papers/2611.34941",
     "arxiv": "https://arxiv.org/abs/2611.34941",
     "alphaxiv": "https://www.alphaxiv.org/abs/2611.34941",
@@ -156,7 +156,7 @@
       "Songlin Yang",
       "Xiaotong Zhao"
     ],
-    "upvotes": 36,
+    "upvotes": 37,
     "url": "https://huggingface.co/papers/2611.34457",
     "arxiv": "https://arxiv.org/abs/2611.34457",
     "alphaxiv": "https://www.alphaxiv.org/abs/2611.34457",
@@ -199,11 +199,26 @@
       "Yijing Guo",
       "Haoran Li"
     ],
-    "upvotes": 27,
+    "upvotes": 28,
     "url": "https://huggingface.co/papers/2611.34290",
     "arxiv": "https://arxiv.org/abs/2611.34290",
     "alphaxiv": "https://www.alphaxiv.org/abs/2611.34290",
     "date": "2026-11-27"
+  },
+  {
+    "title": "Agentic LongLive: Asynchronous Agentic Memory for Long Video Generation",
+    "summary": "Real-time autoregressive video generators stream minutes of video and accept new prompts on the fly, but struggle to keep people, objects, and places consistent over a long interactive story. Agent systems provide such memory for offline multi-shot generation, yet they read the whole script in advance, plan each shot…",
+    "authors": [
+      "Shaoteng Liu",
+      "Shuai Yang",
+      "Wei Huang",
+      "Luozhou Wang"
+    ],
+    "upvotes": 26,
+    "url": "https://huggingface.co/papers/2611.34907",
+    "arxiv": "https://arxiv.org/abs/2611.34907",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2611.34907",
+    "date": "2026-11-26"
   },
   {
     "title": "HOG-WAM: Improving Visual Robustness through Future Gradient Prediction",
@@ -214,7 +229,7 @@
       "Ying Wu",
       "Heshuai Li"
     ],
-    "upvotes": 22,
+    "upvotes": 23,
     "url": "https://huggingface.co/papers/2611.34811",
     "arxiv": "https://arxiv.org/abs/2611.34811",
     "alphaxiv": "https://www.alphaxiv.org/abs/2611.34811",
@@ -236,6 +251,35 @@
     "date": "2026-11-26"
   },
   {
+    "title": "ShowNow: Fine-Grained Speculative Streaming for Responsive World Models",
+    "summary": "A fine-grained speculative streaming framework prepares action-conditioned video futures during playback to reduce input-to-display latency in interactive world models while sustaining real-time generation.",
+    "authors": [
+      "Yiren Song",
+      "Guian Fang",
+      "Mike Zheng Shou"
+    ],
+    "upvotes": 22,
+    "url": "https://huggingface.co/papers/2611.34693",
+    "arxiv": "https://arxiv.org/abs/2611.34693",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2611.34693",
+    "date": "2026-11-27"
+  },
+  {
+    "title": "High-Fidelity Image Matting with Pixel-Space Diffusion Transformers",
+    "summary": "Diffusion models have shown strong potential for image matting by transferring generative priors learned from large-scale pretraining. However, existing approaches largely rely on latent diffusion models, whose compressed representations and VAE-based reconstruction introduce a mismatch with the high-frequency precisi…",
+    "authors": [
+      "Baihan Yang",
+      "Xin Lin",
+      "Yufan Wei",
+      "Baiang Li"
+    ],
+    "upvotes": 21,
+    "url": "https://huggingface.co/papers/2611.34929",
+    "arxiv": "https://arxiv.org/abs/2611.34929",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2611.34929",
+    "date": "2026-11-26"
+  },
+  {
     "title": "EgoUseBench: Benchmarking Computer-Use Agents under Evolving First-Person Contexts",
     "summary": "AI wearables, such as smart glasses, extend the context available to agents beyond digital environments to users' physical surroundings. With these devices, computer tasks can originate from users' ongoing activities rather than solely from explicit instructions. Through first-person observations, agents can identify…",
     "authors": [
@@ -248,36 +292,6 @@
     "url": "https://huggingface.co/papers/2611.34466",
     "arxiv": "https://arxiv.org/abs/2611.34466",
     "alphaxiv": "https://www.alphaxiv.org/abs/2611.34466",
-    "date": "2026-11-26"
-  },
-  {
-    "title": "High-Fidelity Image Matting with Pixel-Space Diffusion Transformers",
-    "summary": "Diffusion models have shown strong potential for image matting by transferring generative priors learned from large-scale pretraining. However, existing approaches largely rely on latent diffusion models, whose compressed representations and VAE-based reconstruction introduce a mismatch with the high-frequency precisi…",
-    "authors": [
-      "Baihan Yang",
-      "Xin Lin",
-      "Yufan Wei",
-      "Baiang Li"
-    ],
-    "upvotes": 20,
-    "url": "https://huggingface.co/papers/2611.34929",
-    "arxiv": "https://arxiv.org/abs/2611.34929",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2611.34929",
-    "date": "2026-11-26"
-  },
-  {
-    "title": "Agentic LongLive: Asynchronous Agentic Memory for Long Video Generation",
-    "summary": "Real-time autoregressive video generators stream minutes of video and accept new prompts on the fly, but struggle to keep people, objects, and places consistent over a long interactive story. Agent systems provide such memory for offline multi-shot generation, yet they read the whole script in advance, plan each shot…",
-    "authors": [
-      "Shaoteng Liu",
-      "Shuai Yang",
-      "Wei Huang",
-      "Luozhou Wang"
-    ],
-    "upvotes": 19,
-    "url": "https://huggingface.co/papers/2611.34907",
-    "arxiv": "https://arxiv.org/abs/2611.34907",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2611.34907",
     "date": "2026-11-26"
   },
   {
@@ -296,35 +310,6 @@
     "date": "2026-11-26"
   },
   {
-    "title": "ShowNow: Fine-Grained Speculative Streaming for Responsive World Models",
-    "summary": "A fine-grained speculative streaming framework prepares action-conditioned video futures during playback to reduce input-to-display latency in interactive world models while sustaining real-time generation.",
-    "authors": [
-      "Yiren Song",
-      "Guian Fang",
-      "Mike Zheng Shou"
-    ],
-    "upvotes": 19,
-    "url": "https://huggingface.co/papers/2611.34693",
-    "arxiv": "https://arxiv.org/abs/2611.34693",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2611.34693",
-    "date": "2026-11-27"
-  },
-  {
-    "title": "AIRIS: Benchmarking Social Embodied Intelligence in Egocentric Streaming Videos",
-    "summary": "Embodied agents operating around people must not only recognize social cues, but also decide when the available evidence is sufficient, whether to intervene, and how to respond without violating social norms. Existing benchmarks typically evaluate these abilities in isolation or with access to completed videos, obscur…",
-    "authors": [
-      "Yuchen Zhou",
-      "Hongsheng Wu",
-      "Jiayu Tang",
-      "Yunxuan Mao"
-    ],
-    "upvotes": 17,
-    "url": "https://huggingface.co/papers/2611.34347",
-    "arxiv": "https://arxiv.org/abs/2611.34347",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2611.34347",
-    "date": "2026-11-26"
-  },
-  {
     "title": "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents",
     "summary": "Deep research agents gather information from multiple sources and synthesize it into reports on complex, open-ended questions. Existing benchmarks assess report quality along several dimensions, but lack a dedicated knowledge-centric evaluation of which research directions a report covers and how deeply it explores th…",
     "authors": [
@@ -333,7 +318,7 @@
       "Xingyu Wu",
       "Yijun Li"
     ],
-    "upvotes": 17,
+    "upvotes": 18,
     "url": "https://huggingface.co/papers/2611.34852",
     "arxiv": "https://arxiv.org/abs/2611.34852",
     "alphaxiv": "https://www.alphaxiv.org/abs/2611.34852",
@@ -348,10 +333,40 @@
       "Zihui Zhang",
       "Ajay Kumar"
     ],
-    "upvotes": 17,
+    "upvotes": 18,
     "url": "https://huggingface.co/papers/2611.34128",
     "arxiv": "https://arxiv.org/abs/2611.34128",
     "alphaxiv": "https://www.alphaxiv.org/abs/2611.34128",
+    "date": "2026-11-26"
+  },
+  {
+    "title": "Real2SimLab: A Unified Platform for Real-to-Simulation Transfer",
+    "summary": "Real-to-simulation transfer, which builds simulations from real-world observations, has long been studied in research and industry. Recently, coding agents have become capable of generating simulation programs from video recordings, and several benchmarks have been proposed to evaluate them. However, each individual b…",
+    "authors": [
+      "Yongchang Zhang",
+      "Jie Huang",
+      "Yunhe Ni",
+      "Ningyu Zhou"
+    ],
+    "upvotes": 18,
+    "url": "https://huggingface.co/papers/2611.34849",
+    "arxiv": "https://arxiv.org/abs/2611.34849",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2611.34849",
+    "date": "2026-11-26"
+  },
+  {
+    "title": "AIRIS: Benchmarking Social Embodied Intelligence in Egocentric Streaming Videos",
+    "summary": "Embodied agents operating around people must not only recognize social cues, but also decide when the available evidence is sufficient, whether to intervene, and how to respond without violating social norms. Existing benchmarks typically evaluate these abilities in isolation or with access to completed videos, obscur…",
+    "authors": [
+      "Yuchen Zhou",
+      "Hongsheng Wu",
+      "Jiayu Tang",
+      "Yunxuan Mao"
+    ],
+    "upvotes": 17,
+    "url": "https://huggingface.co/papers/2611.34347",
+    "arxiv": "https://arxiv.org/abs/2611.34347",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2611.34347",
     "date": "2026-11-26"
   },
   {
@@ -370,18 +385,213 @@
     "date": "2026-11-26"
   },
   {
-    "title": "Real2SimLab: A Unified Platform for Real-to-Simulation Transfer",
-    "summary": "Real-to-simulation transfer, which builds simulations from real-world observations, has long been studied in research and industry. Recently, coding agents have become capable of generating simulation programs from video recordings, and several benchmarks have been proposed to evaluate them. However, each individual b…",
+    "title": "Beyond Self-Consistency: Recursive Self-Improvement at Test Time",
+    "summary": "A label-free test-time framework, TT-RSI, improves large language models by repeatedly re-solving questions with prior solutions and distilling refinements into model weights, outperforming self-consistency methods under the same test-time scaling budget.",
     "authors": [
-      "Yongchang Zhang",
-      "Jie Huang",
-      "Yunhe Ni",
-      "Ningyu Zhou"
+      "Jianyu Wu",
+      "Yizhou Wang",
+      "Encheng Su",
+      "Jinouwen Zhang"
     ],
     "upvotes": 16,
-    "url": "https://huggingface.co/papers/2611.34849",
-    "arxiv": "https://arxiv.org/abs/2611.34849",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2611.34849",
+    "url": "https://huggingface.co/papers/2611.30965",
+    "arxiv": "https://arxiv.org/abs/2611.30965",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2611.30965",
+    "date": "2026-11-26"
+  },
+  {
+    "title": "ROAM-Bench: Evaluating Embodied Active Spatial Intelligence through Evidence Verification",
+    "summary": "Embodied spatial intelligence requires agents to gather information through exploration and interaction, then use it to reason and act. Existing benchmarks insufficiently distinguish correct outcomes from completion of these task requirements. We introduce ROAM-Bench to evaluate these abilities under robot motion and…",
+    "authors": [
+      "Xingjian Ran",
+      "Xiaoye Mo",
+      "Sihao Liu",
+      "Li Luo"
+    ],
+    "upvotes": 16,
+    "url": "https://huggingface.co/papers/2611.33143",
+    "arxiv": "https://arxiv.org/abs/2611.33143",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2611.33143",
+    "date": "2026-11-26"
+  },
+  {
+    "title": "What Is Redundant at High Resolution? Efficient Attention and Feed-Forward Design for All-in-One Image Restoration",
+    "summary": "A multi-scale image restoration network reduces redundant computation in attention and feed-forward layers to achieve state-of-the-art restoration with faster inference.",
+    "authors": [
+      "Dongheon Lee",
+      "DongJae Lee",
+      "Sewhan Chun",
+      "Chanseul Cho"
+    ],
+    "upvotes": 15,
+    "url": "https://huggingface.co/papers/2611.33636",
+    "arxiv": "https://arxiv.org/abs/2611.33636",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2611.33636",
+    "date": "2026-11-26"
+  },
+  {
+    "title": "Beyond the Happy Path: Generalizing Robot World Models from Simulated Failures",
+    "summary": "Training world models on simulated manipulation failures with interaction alignment and surface correspondence reduces object trajectory and action-outcome prediction errors, including on unseen objects and real data.",
+    "authors": [
+      "Zhiyue Zhao",
+      "Mingyu Liu",
+      "Bolin Zhang",
+      "Liyang Li"
+    ],
+    "upvotes": 14,
+    "url": "https://huggingface.co/papers/2611.33925",
+    "arxiv": "https://arxiv.org/abs/2611.33925",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2611.33925",
+    "date": "2026-11-26"
+  },
+  {
+    "title": "Letting Models Manage Their Own Context: Where We Stand",
+    "summary": "Model-driven context management through a context API improves accuracy and token efficiency over harness-triggered compaction, while reusing KV caches after edits reduces prefill compute.",
+    "authors": [
+      "Alessio Devoto",
+      "Avinash Vem",
+      "Tara Safavi",
+      "Sanjay Kariyappa"
+    ],
+    "upvotes": 13,
+    "url": "https://huggingface.co/papers/2611.34147",
+    "arxiv": "https://arxiv.org/abs/2611.34147",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2611.34147",
+    "date": "2026-11-26"
+  },
+  {
+    "title": "SEEK: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation",
+    "summary": "SEEK retains executable manipulation procedures and measured action effects across attempts, enabling fixed foundation-model robots to improve without retraining.",
+    "authors": [
+      "Zeyang Guan",
+      "Qihao Zhao",
+      "Rui Gong",
+      "Zhang Haitian"
+    ],
+    "upvotes": 12,
+    "url": "https://huggingface.co/papers/2611.33915",
+    "arxiv": "https://arxiv.org/abs/2611.33915",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2611.33915",
+    "date": "2026-11-26"
+  },
+  {
+    "title": "Beyond Code and Pixels: Co-Generating Editable and Visually Rich Presentations",
+    "summary": "SlidesWeaver combines language and vision agents with diffusion-based planning and shared state to generate editable, high-quality PPTX presentations while preserving native text and layout.",
+    "authors": [
+      "Wenrui Zhou",
+      "Jiashun Liu",
+      "Sujie Hu",
+      "Bang Liu"
+    ],
+    "upvotes": 10,
+    "url": "https://huggingface.co/papers/2611.28010",
+    "arxiv": "https://arxiv.org/abs/2611.28010",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2611.28010",
+    "date": "2026-11-26"
+  },
+  {
+    "title": "RoboEvo^2: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution",
+    "summary": "RoboEvo$^2$ recursively co-evolves a coding-agent harness and a vision-language-action policy, using policy failures to discover reusable skills and preference distillation to improve motor control, yielding large success gains without extra human demonstrations.",
+    "authors": [
+      "Chenzhi Liu",
+      "Jiehong Lin",
+      "Wei Huang",
+      "Xuzhao Huang"
+    ],
+    "upvotes": 10,
+    "url": "https://huggingface.co/papers/2611.34675",
+    "arxiv": "https://arxiv.org/abs/2611.34675",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2611.34675",
+    "date": "2026-11-26"
+  },
+  {
+    "title": "WorldBridge: Bridging Scattered Views for Coherent 3D World Generation",
+    "summary": "WorldBridge generates coherent and controllable 3D worlds from scattered, low-overlap images by encoding references into a global scene context and using attention and latent-reference consistency optimization.",
+    "authors": [
+      "Weilong Yan",
+      "Jingyu Hu",
+      "Hongli Xu",
+      "Yifan Zhan"
+    ],
+    "upvotes": 10,
+    "url": "https://huggingface.co/papers/2611.34079",
+    "arxiv": "https://arxiv.org/abs/2611.34079",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2611.34079",
+    "date": "2026-11-26"
+  },
+  {
+    "title": "iMFPO: Improving Mean Flow Policy Optimization with Drift-Aware Velocity Alignment for Embodied Control",
+    "summary": "iMFPO enables efficient one-step action generation for embodied control by decoupling velocity learning and aligning drift-aware velocities during reward-driven policy optimization.",
+    "authors": [
+      "Lisiyu Pan",
+      "Ting Huang",
+      "Zeyu Zhang",
+      "Hao Tang"
+    ],
+    "upvotes": 10,
+    "url": "https://huggingface.co/papers/2611.33922",
+    "arxiv": "https://arxiv.org/abs/2611.33922",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2611.33922",
+    "date": "2026-11-26"
+  },
+  {
+    "title": "Loupe: Reinforcing Knowledge-Intensive Video Generation Agents",
+    "summary": "Knowledge-intensive video generation remains challenging because prompts often omit the facts, appearances, and temporal relationships required for accurate generation. While search-based workflows can retrieve missing evidence, manually designed strategies limit adaptive planning, and conventional training suffers fr…",
+    "authors": [
+      "Kai Zeng",
+      "Ruichuan An",
+      "Zhen Fang",
+      "Xi Fang"
+    ],
+    "upvotes": 9,
+    "url": "https://huggingface.co/papers/2611.31895",
+    "arxiv": "https://arxiv.org/abs/2611.31895",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2611.31895",
+    "date": "2026-11-26"
+  },
+  {
+    "title": "Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation",
+    "summary": "A method that explicitly shapes and expands the handoff boundary of visuomotor policies improves coordination between multimodal agents and robot policies, yielding higher success and lower cost.",
+    "authors": [
+      "Kaipeng Fang",
+      "Yuhao Wang",
+      "Ji Zhang",
+      "Yunsong Zhou"
+    ],
+    "upvotes": 8,
+    "url": "https://huggingface.co/papers/2611.32238",
+    "arxiv": "https://arxiv.org/abs/2611.32238",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2611.32238",
+    "date": "2026-11-27"
+  },
+  {
+    "title": "Revisiting LLMs as Context Engineers",
+    "summary": "As large language models (LLMs) are used in more and more new tasks, context engineering becomes a fundamental method to efficiently steer LLMs by constructing instruction prompts or metadata without intensive training. A growing number of LLM context engineering (LCE) approaches automate the task by casting the LLM i…",
+    "authors": [
+      "Junrui Zhang",
+      "Zeyu Xu",
+      "Runchuan Zhu",
+      "Jie Peng"
+    ],
+    "upvotes": 6,
+    "url": "https://huggingface.co/papers/2611.30494",
+    "arxiv": "https://arxiv.org/abs/2611.30494",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2611.30494",
+    "date": "2026-11-27"
+  },
+  {
+    "title": "AIChipBench: Benchmarking LLM Agents for Automated AI Accelerator Design",
+    "summary": "A language-model decoder carries state between decoding steps, and in hardware a wrong state update can leave the current token correct and corrupt the output several tokens later, so a design can pass output tests and still be wrong. AIChipBench asks what LLM coding agents need to build such hardware correctly. Agent…",
+    "authors": [
+      "Guangyuan Wang",
+      "Chengran Li",
+      "Minchen Luo",
+      "Jichen Feng"
+    ],
+    "upvotes": 5,
+    "url": "https://huggingface.co/papers/2611.33093",
+    "arxiv": "https://arxiv.org/abs/2611.33093",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2611.33093",
     "date": "2026-11-26"
   },
   {
