@@ -1,170 +1,170 @@
 [
   {
-    "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-    "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
-    "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-    "date": "Tue, 01 Dec 2026 08:30:00 +0000",
+    "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+    "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+    "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+    "date": "Tue, 01 Dec 2026 21:31:12 +0000",
     "source": "TechCrunch AI"
   },
   {
-    "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
-    "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
-    "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-    "date": "Tue, 01 Dec 2026 08:00:00 +0000",
+    "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+    "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+    "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+    "date": "Tue, 01 Dec 2026 21:21:29 +0000",
     "source": "TechCrunch AI"
   },
   {
-    "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-    "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
-    "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-    "date": "Mon, 30 Nov 2026 21:17:40 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-    "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-    "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-    "date": "Mon, 30 Nov 2026 20:09:28 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August",
-    "summary": "SpaceXSI brings Cursor and its existing AI coding tools together under the new Grok Build brand. The desktop app gets a completely rewritten Agents Window, multiplayer projects, and computer use. The company also announces plans to expand computing capacity to more than 10 GW and launch its first Starmind satellite in…",
-    "url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
-    "date": "Mon, 30 Nov 2026 20:00:35 +0000",
+    "title": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
+    "summary": "Mistral Multimodal Embed, internally called Clipstral, is a new open embedding model from the French AI company that maps images, videos, and text into a shared vector space. The article Mistral releases its first open multimodal embedding model and it rivals systems six times its size appeared first on The Decoder .",
+    "url": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
+    "date": "Tue, 01 Dec 2026 21:12:55 +0000",
     "source": "The Decoder"
   },
   {
-    "title": "OpenAI would rather have no superintelligence than one that takes control from humanity",
-    "summary": "OpenAI is calling for common standards in developing superintelligence. The company proposes adjustable capability caps and proof of safety before crossing specific thresholds. Sam Altman, Greg Brockman, and OpenAI say they would rather forgo superintelligence \"than build it in a way that surrenders humanity’s control…",
-    "url": "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/",
-    "date": "Mon, 30 Nov 2026 19:38:08 +0000",
+    "title": "There’s a lot of open-source robotics data all of a sudden",
+    "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+    "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+    "date": "Tue, 01 Dec 2026 20:50:04 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Google is finally showing website owners how much traffic AI-powered search actually sends them",
+    "summary": "Google is adding four new features to Search Console, and for the first time, publishers and brands can track in detail how their content performs in AI Overviews and AI Mode. AI query groups show impression share, clicks, and CTR for generative AI features. New AI reports cover YouTube, Instagram, TikTok, and X, and…",
+    "url": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/",
+    "date": "Tue, 01 Dec 2026 20:36:00 +0000",
     "source": "The Decoder"
   },
   {
-    "title": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers",
-    "summary": "Anthropic's Claude discovered a vulnerability in lattice-based post-quantum encryption, according to cryptography researcher Nadim Kobeissi. The flaw affects ML-KEM, Falcon, and ML-DSA. The result only concerns quantum computers for now. The article Anthropic reportedly used Claude to find a potential flaw in encrypti…",
-    "url": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/",
-    "date": "Mon, 30 Nov 2026 19:10:31 +0000",
+    "title": "Amazon pitches open-weight model Ergo against China's top AI, but restricts resellers above $20 million",
+    "summary": "Amazon is pitching its new open-weight model, Ergo, as a US answer to China's leading open models, such as Kimi K3.1 Pro. According to Amazon, Ergo leads US open-weight models on coding benchmarks such as DeepSWE (74.2 percent) and FrontierSWE v2 (31.5 percent), but trails the top Chinese models slightly. The license…",
+    "url": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/",
+    "date": "Tue, 01 Dec 2026 20:34:41 +0000",
     "source": "The Decoder"
   },
   {
-    "title": "AI has helped crack the No. 1 problem in math. What now?",
-    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in ma…",
-    "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-    "date": "Mon, 30 Nov 2026 18:19:07 +0000",
+    "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+    "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+    "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+    "date": "Tue, 01 Dec 2026 20:16:23 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Meta’s Muse Charm is officially on sale",
+    "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
+    "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+    "date": "Tue, 01 Dec 2026 20:11:18 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "UK AI Security Institute warns AI-driven model development is outpacing safeguards",
+    "summary": "The UK AI Security Institute warns that AI is increasingly being used to build new AI systems. At OpenAI, spending on research agents already exceeds staff costs. Prime Minister Burnham is calling for an international \"line in the sand\" and wants to use the UK's G20 presidency to push for an agreement on human control…",
+    "url": "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/",
+    "date": "Tue, 01 Dec 2026 19:57:20 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+    "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+    "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+    "date": "Tue, 01 Dec 2026 18:59:25 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses",
+    "summary": "Google wants to turn Search into a personal AI agent starting in 2027, according to an internal strategy paper. Beyond research, the agent would send emails, shop, and call businesses. That would require tightly linking services such as Search, Gemini, Chrome, and Workspace and would leave open questions about privacy…",
+    "url": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
+    "date": "Tue, 01 Dec 2026 18:19:21 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+    "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+    "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+    "date": "Tue, 01 Dec 2026 17:45:00 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+    "summary": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
+    "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+    "date": "Tue, 01 Dec 2026 17:15:52 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Nvidia teams up with AI labs and cybersecurity firms to build its next generation of open AI models",
+    "summary": "Nvidia announced the Nemotron 4 model family at GTC, designed for long-running code and knowledge agents. The multimodal models are supposed to deliver up to five times higher throughput while staying fast even as context windows grow. Nemotron 4 Super, the first variant, is set to ship in early 2027. The article Nvid…",
+    "url": "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/",
+    "date": "Tue, 01 Dec 2026 17:08:05 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Google expands its tools for publishers as search traffic dries up",
+    "summary": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
+    "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+    "date": "Tue, 01 Dec 2026 16:01:24 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "GITEX GLOBAL turns Dubai into a rare venue where US tech giants, European providers, and Chinese rivals still overlap",
+    "summary": "GITEX GLOBAL runs December 7 through 11 in Dubai, bringing together more than 6,000 exhibitors and around 200,000 industry visitors. US giants like Microsoft and Nvidia will share floor space with China's Huawei and Chinese robotics manufacturers, a geopolitical coexistence that's become rare at tech events. THE DECOD…",
+    "url": "https://the-decoder.com/gitex-global-turns-dubai-into-a-rare-venue-where-us-tech-giants-european-providers-and-chinese-rivals-still-overlap/",
+    "date": "Tue, 01 Dec 2026 16:01:18 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Huang defends China chip strategy, denies national security violations",
+    "summary": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
+    "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+    "date": "Tue, 01 Dec 2026 15:10:22 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Building the next cognitive network",
+    "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agenti…",
+    "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+    "date": "Tue, 01 Dec 2026 15:00:00 +0000",
     "source": "MIT Tech Review"
   },
   {
-    "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-    "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
-    "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-    "date": "Mon, 30 Nov 2026 17:00:00 +0000",
-    "source": "TechCrunch AI"
+    "title": "OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss",
+    "summary": "OpenAI is reportedly struggling to close its $20 billion funding round as investors hesitate after Anthropic's record $100 billion IPO. Its target valuation dropped from $1.4 trillion to $1.25 trillion, and the deadline was extended. Meanwhile, OpenAI reportedly spends $13.5 billion a quarter, nearly 24 times as much…",
+    "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
+    "date": "Tue, 01 Dec 2026 13:29:36 +0000",
+    "source": "The Decoder"
   },
   {
-    "title": "Google backtracks on controversial AI training policy",
-    "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
-    "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-    "date": "Mon, 30 Nov 2026 16:44:41 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "Here’s what you need to know about AI’s potential threat to encryption",
-    "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previo…",
-    "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-    "date": "Mon, 30 Nov 2026 16:40:30 +0000",
+    "title": "Securing the enterprise with AI detection and response",
+    "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or perm…",
+    "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+    "date": "Tue, 01 Dec 2026 13:00:00 +0000",
     "source": "MIT Tech Review"
   },
   {
-    "title": "Nvidia tightens chip controls with new hires and tracking requirements",
-    "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
-    "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-    "date": "Mon, 30 Nov 2026 16:15:45 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-    "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
-    "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-    "date": "Mon, 30 Nov 2026 15:59:45 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
-    "summary": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
-    "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
-    "date": "Mon, 30 Nov 2026 15:45:19 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "Apple strikes deals with news publishers to make Siri AI more useful",
-    "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
-    "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
-    "date": "Mon, 30 Nov 2026 15:05:53 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
-    "summary": "Anthropic is delaying pretraining of its next generation of models by at least six weeks and reassigning more than 100 employees to safety teams. At the same time, CEO Dario Amodei is pushing for a binding AI law that would give the government the power to block model releases and impose a mandatory waiting period of…",
-    "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
-    "date": "Mon, 30 Nov 2026 14:55:18 +0000",
+    "title": "Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral",
+    "summary": "Nvidia has unveiled Kyber Galaxy, a space-ready AI system built on its Vera Rubin architecture that is slated to launch into orbit with SpaceX next year. The chipmaker says the hardware matches the compute density of an Earth-based rack while taking up a third of the space. But lenders are pushing back against sending…",
+    "url": "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/",
+    "date": "Tue, 01 Dec 2026 12:31:34 +0000",
     "source": "The Decoder"
   },
   {
-    "title": "Clearing an accused author took early drafts, emails, and interviews after an AI detector got it wrong",
-    "summary": "After The Atlantic published allegations that his work was AI-generated, the Caine Prize committee investigated and cleared author Simbarashe Kundizeza. The committee didn't rely on AI detection tools like Pangram to reach its conclusion. Instead, the panel examined metadata, timestamps from early drafts, and email co…",
-    "url": "https://the-decoder.com/clearing-an-accused-author-took-early-drafts-emails-and-interviews-after-an-ai-detector-got-it-wrong/",
-    "date": "Mon, 30 Nov 2026 14:23:14 +0000",
+    "title": "Codex gains browser and desktop control, letting it build and test web apps autonomously",
+    "summary": "OpenAI's coding agent Codex can now control a browser and desktop inside Codex Cloud. The article Codex gains browser and desktop control, letting it build and test web apps autonomously appeared first on The Decoder .",
+    "url": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/",
+    "date": "Tue, 01 Dec 2026 12:28:12 +0000",
     "source": "The Decoder"
   },
   {
-    "title": "Amazon starts rolling out AI office tools in December, betting AI will take over most document work",
-    "summary": "AWS is launching its own AI office tools for documents, spreadsheets, and presentations. The article Amazon starts rolling out AI office tools in December, betting AI will take over most document work appeared first on The Decoder .",
-    "url": "https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/",
-    "date": "Mon, 30 Nov 2026 13:57:13 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Amazon plans to sell its Trainium AI chips directly to outside data centers starting in late 2027",
-    "summary": "Amazon plans to sell its own AI chips directly to other companies to compete with Nvidia, AMD, and Google. The article Amazon plans to sell its Trainium AI chips directly to outside data centers starting in late 2027 appeared first on The Decoder .",
-    "url": "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/",
-    "date": "Mon, 30 Nov 2026 13:56:35 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Greater Zurich: A frontier lab for physical AI",
-    "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it fir…",
-    "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-    "date": "Mon, 30 Nov 2026 13:00:00 +0000",
+    "title": "Raising the stakes for enterprise networks with AI modernization",
+    "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done…",
+    "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+    "date": "Tue, 01 Dec 2026 12:00:00 +0000",
     "source": "MIT Tech Review"
   },
   {
-    "title": "AI learns from us. How can we learn from AI?",
-    "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huc…",
-    "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
-    "date": "Mon, 30 Nov 2026 10:00:00 +0000",
+    "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+    "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.  The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will co…",
+    "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+    "date": "Tue, 01 Dec 2026 10:25:16 +0000",
     "source": "MIT Tech Review"
-  },
-  {
-    "title": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
-    "summary": "US philosopher Thomas Nagel, known for his essay \"What Is It Like to Be a Bat?\", calls any attribution of consciousness to AI systems \"just ridiculous.\" The 89-year-old considers Anthropic's concern for Claude's well-being \"completely idiotic.\" Data centers share nothing with biological nervous systems, so language mo…",
-    "url": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
-    "date": "Sun, 29 Nov 2026 14:00:22 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
-    "summary": "Several users accused Anthropic's Claude of intentionally sabotaging AI coding tasks. An independent study across 295 test sessions found no evidence of that, and Claude did more work when given AI context. Anthropic acknowledged that earlier hidden safeguards were a mistake and blamed the odd behavior on the model be…",
-    "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
-    "date": "Sun, 29 Nov 2026 12:37:38 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
-    "summary": "Black Friday was the busiest day yet for AI shopping agents, according to Stripe data. Transaction volume rose 36 percent from the previous record, while spending nearly doubled week over week. One-third of shoppers used an AI agent for the first time. The article Some shoppers let AI agents spend more than $10,000 on…",
-    "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
-    "date": "Sun, 29 Nov 2026 11:12:57 +0000",
-    "source": "The Decoder"
   }
 ]
