@@ -1,5 +1,96 @@
 [
   {
+    "title": "US security hacker George Hotz says AI is now smarter than he is and won't lose that lead anytime soon",
+    "summary": "In a blog post, famed US hacker George Hotz admits that current AI models such as Astra 6.2, Gemini Neon, and Fable 5.2 write better code than he does. \"AI is smarter than me and it isn’t going to stop soon. [...] what’s awesome about the AIs is how easy they are to hire.\" The article US security hacker George Hotz sa…",
+    "url": "https://the-decoder.com/us-security-hacker-george-hotz-says-ai-is-now-smarter-than-he-is-and-wont-lose-that-lead-anytime-soon/",
+    "date": "Wed, 02 Dec 2026 15:01:49 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers",
+    "summary": "OpenAI is making its Dots AI agents available to consumers in the European Economic Area before Meta Muse and Claude Duet. The proactive assistants monitor connected services and reach out when action is needed. The ChatGPT Wallet payment feature remains US-only. The article OpenAI gets a head start over Meta and Anth…",
+    "url": "https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/",
+    "date": "Wed, 02 Dec 2026 14:43:22 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+    "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
+    "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+    "date": "Wed, 02 Dec 2026 14:35:00 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "AWS is making Anthropic Claude available on-premises for the first time",
+    "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+    "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+    "date": "Wed, 02 Dec 2026 14:00:00 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+    "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+    "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+    "date": "Wed, 02 Dec 2026 13:01:50 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Motional goes driverless in Las Vegas",
+    "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
+    "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+    "date": "Wed, 02 Dec 2026 13:00:00 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+    "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
+    "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+    "date": "Wed, 02 Dec 2026 13:00:00 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Google Deepmind's new AI maps active human genes to predict how drugs and immune signals alter cell behavior",
+    "summary": "Google Deepmind has released Cellgemma, an open AI model designed to predict how human cells will react to specific drugs without running physical experiments. Built on top of Gemma 4, the model was trained on more than 564 million cell states and can run on a single GPU, putting it within reach of academic labs that…",
+    "url": "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/",
+    "date": "Wed, 02 Dec 2026 12:59:04 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Meta puts its Muse AI agent into a $299 pocket gadget for US buyers as EU users wait beyond the UK rollout",
+    "summary": "Meta started selling the $299 Muse Charm in December, a palm-sized AI gadget with an OLED display and 5G that relies on its Muse AI agent. In a review, it ordered food and booked appointments, though it offers little beyond the smartphone app. Neither the device nor the agent is available in the EU. The article Meta p…",
+    "url": "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/",
+    "date": "Wed, 02 Dec 2026 12:43:38 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactical unit to his apartment",
+    "summary": "A South Korean Claude user threatened in a chat to bomb Anthropic's headquarters, triggering FBI involvement and a police response with a tactical unit. The threat turned out to be a bad joke typed into a chat. A similar case had occurred earlier in the US. Both episodes highlight a core dilemma for AI providers that…",
+    "url": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/",
+    "date": "Wed, 02 Dec 2026 12:42:42 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Amazon is building its own faster AI chips while still planning to add two million Nvidia processors by late 2028",
+    "summary": "AWS unveils its new Trainium3SR inference system at re:Invent 2026 while announcing plans for 2 million more Nvidia GPUs by the end of 2028. With an added SRAM chip, Amazon's Ergo model is expected to reach up to 2,200 tokens per second. Amazon is pairing its own chips and models without moving away from Nvidia. The a…",
+    "url": "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/",
+    "date": "Wed, 02 Dec 2026 12:41:00 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "The unfolding Jensen Huang scandal: a timeline",
+    "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+    "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+    "date": "Tue, 01 Dec 2026 23:45:58 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "You can now use Claude by talking to your Apple Watch",
+    "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+    "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+    "date": "Tue, 01 Dec 2026 23:25:16 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
     "title": "SpaceX is planning to launch $19 billion of chips into space every year",
     "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
     "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
@@ -42,81 +133,11 @@
     "source": "The Decoder"
   },
   {
-    "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-    "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
-    "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
-    "date": "Tue, 01 Dec 2026 20:16:23 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "Meta’s Muse Charm is officially on sale",
-    "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
-    "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
-    "date": "Tue, 01 Dec 2026 20:11:18 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
     "title": "UK AI Security Institute warns AI-driven model development is outpacing safeguards",
     "summary": "The UK AI Security Institute warns that AI is increasingly being used to build new AI systems. At OpenAI, spending on research agents already exceeds staff costs. Prime Minister Burnham is calling for an international \"line in the sand\" and wants to use the UK's G20 presidency to push for an agreement on human control…",
     "url": "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/",
     "date": "Tue, 01 Dec 2026 19:57:20 +0000",
     "source": "The Decoder"
-  },
-  {
-    "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-    "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
-    "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-    "date": "Tue, 01 Dec 2026 18:59:25 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses",
-    "summary": "Google wants to turn Search into a personal AI agent starting in 2027, according to an internal strategy paper. Beyond research, the agent would send emails, shop, and call businesses. That would require tightly linking services such as Search, Gemini, Chrome, and Workspace and would leave open questions about privacy…",
-    "url": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
-    "date": "Tue, 01 Dec 2026 18:19:21 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-    "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
-    "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-    "date": "Tue, 01 Dec 2026 17:45:00 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
-    "summary": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
-    "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
-    "date": "Tue, 01 Dec 2026 17:15:52 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "Nvidia teams up with AI labs and cybersecurity firms to build its next generation of open AI models",
-    "summary": "Nvidia announced the Nemotron 4 model family at GTC, designed for long-running code and knowledge agents. The multimodal models are supposed to deliver up to five times higher throughput while staying fast even as context windows grow. Nemotron 4 Super, the first variant, is set to ship in early 2027. The article Nvid…",
-    "url": "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/",
-    "date": "Tue, 01 Dec 2026 17:08:05 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Google expands its tools for publishers as search traffic dries up",
-    "summary": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
-    "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
-    "date": "Tue, 01 Dec 2026 16:01:24 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "GITEX GLOBAL turns Dubai into a rare venue where US tech giants, European providers, and Chinese rivals still overlap",
-    "summary": "GITEX GLOBAL runs December 7 through 11 in Dubai, bringing together more than 6,000 exhibitors and around 200,000 industry visitors. US giants like Microsoft and Nvidia will share floor space with China's Huawei and Chinese robotics manufacturers, a geopolitical coexistence that's become rare at tech events. THE DECOD…",
-    "url": "https://the-decoder.com/gitex-global-turns-dubai-into-a-rare-venue-where-us-tech-giants-european-providers-and-chinese-rivals-still-overlap/",
-    "date": "Tue, 01 Dec 2026 16:01:18 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Huang defends China chip strategy, denies national security violations",
-    "summary": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
-    "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
-    "date": "Tue, 01 Dec 2026 15:10:22 +0000",
-    "source": "TechCrunch AI"
   },
   {
     "title": "Building the next cognitive network",
@@ -126,32 +147,11 @@
     "source": "MIT Tech Review"
   },
   {
-    "title": "OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss",
-    "summary": "OpenAI is reportedly struggling to close its $20 billion funding round as investors hesitate after Anthropic's record $100 billion IPO. Its target valuation dropped from $1.4 trillion to $1.25 trillion, and the deadline was extended. Meanwhile, OpenAI reportedly spends $13.5 billion a quarter, nearly 24 times as much…",
-    "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
-    "date": "Tue, 01 Dec 2026 13:29:36 +0000",
-    "source": "The Decoder"
-  },
-  {
     "title": "Securing the enterprise with AI detection and response",
     "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or perm…",
     "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
     "date": "Tue, 01 Dec 2026 13:00:00 +0000",
     "source": "MIT Tech Review"
-  },
-  {
-    "title": "Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral",
-    "summary": "Nvidia has unveiled Kyber Galaxy, a space-ready AI system built on its Vera Rubin architecture that is slated to launch into orbit with SpaceX next year. The chipmaker says the hardware matches the compute density of an Earth-based rack while taking up a third of the space. But lenders are pushing back against sending…",
-    "url": "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/",
-    "date": "Tue, 01 Dec 2026 12:31:34 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Codex gains browser and desktop control, letting it build and test web apps autonomously",
-    "summary": "OpenAI's coding agent Codex can now control a browser and desktop inside Codex Cloud. The article Codex gains browser and desktop control, letting it build and test web apps autonomously appeared first on The Decoder .",
-    "url": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/",
-    "date": "Tue, 01 Dec 2026 12:28:12 +0000",
-    "source": "The Decoder"
   },
   {
     "title": "Raising the stakes for enterprise networks with AI modernization",
