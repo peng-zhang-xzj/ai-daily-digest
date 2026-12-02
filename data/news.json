@@ -1,10 +1,59 @@
 [
   {
-    "title": "US security hacker George Hotz says AI is now smarter than he is and won't lose that lead anytime soon",
-    "summary": "In a blog post, famed US hacker George Hotz admits that current AI models such as Astra 6.2, Gemini Neon, and Fable 5.2 write better code than he does. \"AI is smarter than me and it isn’t going to stop soon. [...] what’s awesome about the AIs is how easy they are to hire.\" The article US security hacker George Hotz sa…",
-    "url": "https://the-decoder.com/us-security-hacker-george-hotz-says-ai-is-now-smarter-than-he-is-and-wont-lose-that-lead-anytime-soon/",
-    "date": "Wed, 02 Dec 2026 15:01:49 +0000",
+    "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+    "summary": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+    "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+    "date": "Wed, 02 Dec 2026 20:46:53 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
+    "summary": "In a blog post, famed US hacker George Hotz admits that current AI models such as Astra 6.2, Gemini Neon, and Fable 5.2 write better code than he does. \"AI is smarter than me and it isn’t going to stop soon. [...] what’s awesome about the AIs is how easy they are to hire.\" The article Famed hacker George Hotz admits A…",
+    "url": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
+    "date": "Wed, 02 Dec 2026 20:37:49 +0000",
     "source": "The Decoder"
+  },
+  {
+    "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
+    "summary": "Google is launching two new real-time audio models, Gemini 4 Live and Gemini 4 Live Translate. The company says Gemini 4 Live starts responding in 0.39 seconds, more than three times faster than its predecessor, and can speak up unprompted when the camera view changes. It ranks fourth on the Tau-Voice 2.0 customer ser…",
+    "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
+    "date": "Wed, 02 Dec 2026 19:43:05 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+    "summary": "The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool.",
+    "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+    "date": "Wed, 02 Dec 2026 19:29:16 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof",
+    "summary": "The Clay Mathematics Institute is reviewing whether the Riemann hypothesis solution even qualifies for the $1 million prize, with Anthropic's Claude heavily involved in the proof. Mathematician Levent Alpöge provided the ideas while the AI handled the execution. The pre-AI prize rules don't cover a case like this. The…",
+    "url": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/",
+    "date": "Wed, 02 Dec 2026 18:09:49 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+    "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+    "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+    "date": "Wed, 02 Dec 2026 17:02:00 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+    "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+    "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+    "date": "Wed, 02 Dec 2026 16:55:23 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+    "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
+    "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+    "date": "Wed, 02 Dec 2026 16:00:00 +0000",
+    "source": "TechCrunch AI"
   },
   {
     "title": "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers",
@@ -15,36 +64,36 @@
   },
   {
     "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-    "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
+    "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
     "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
     "date": "Wed, 02 Dec 2026 14:35:00 +0000",
     "source": "TechCrunch AI"
   },
   {
     "title": "AWS is making Anthropic Claude available on-premises for the first time",
-    "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+    "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
     "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
     "date": "Wed, 02 Dec 2026 14:00:00 +0000",
     "source": "TechCrunch AI"
   },
   {
-    "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+    "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
     "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
     "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
     "date": "Wed, 02 Dec 2026 13:01:50 +0000",
     "source": "TechCrunch AI"
   },
   {
-    "title": "Motional goes driverless in Las Vegas",
-    "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
-    "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+    "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+    "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
+    "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
     "date": "Wed, 02 Dec 2026 13:00:00 +0000",
     "source": "TechCrunch AI"
   },
   {
-    "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-    "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
-    "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+    "title": "Motional goes driverless in Las Vegas",
+    "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
+    "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
     "date": "Wed, 02 Dec 2026 13:00:00 +0000",
     "source": "TechCrunch AI"
   },
@@ -77,34 +126,6 @@
     "source": "The Decoder"
   },
   {
-    "title": "The unfolding Jensen Huang scandal: a timeline",
-    "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-    "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-    "date": "Tue, 01 Dec 2026 23:45:58 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "You can now use Claude by talking to your Apple Watch",
-    "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
-    "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-    "date": "Tue, 01 Dec 2026 23:25:16 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-    "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
-    "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-    "date": "Tue, 01 Dec 2026 21:31:12 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-    "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
-    "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-    "date": "Tue, 01 Dec 2026 21:21:29 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
     "title": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
     "summary": "Mistral Multimodal Embed, internally called Clipstral, is a new open embedding model from the French AI company that maps images, videos, and text into a shared vector space. The article Mistral releases its first open multimodal embedding model and it rivals systems six times its size appeared first on The Decoder .",
     "url": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
@@ -112,31 +133,10 @@
     "source": "The Decoder"
   },
   {
-    "title": "There’s a lot of open-source robotics data all of a sudden",
-    "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
-    "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-    "date": "Tue, 01 Dec 2026 20:50:04 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
     "title": "Google is finally showing website owners how much traffic AI-powered search actually sends them",
     "summary": "Google is adding four new features to Search Console, and for the first time, publishers and brands can track in detail how their content performs in AI Overviews and AI Mode. AI query groups show impression share, clicks, and CTR for generative AI features. New AI reports cover YouTube, Instagram, TikTok, and X, and…",
     "url": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/",
     "date": "Tue, 01 Dec 2026 20:36:00 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Amazon pitches open-weight model Ergo against China's top AI, but restricts resellers above $20 million",
-    "summary": "Amazon is pitching its new open-weight model, Ergo, as a US answer to China's leading open models, such as Kimi K3.1 Pro. According to Amazon, Ergo leads US open-weight models on coding benchmarks such as DeepSWE (74.2 percent) and FrontierSWE v2 (31.5 percent), but trails the top Chinese models slightly. The license…",
-    "url": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/",
-    "date": "Tue, 01 Dec 2026 20:34:41 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "UK AI Security Institute warns AI-driven model development is outpacing safeguards",
-    "summary": "The UK AI Security Institute warns that AI is increasingly being used to build new AI systems. At OpenAI, spending on research agents already exceeds staff costs. Prime Minister Burnham is calling for an international \"line in the sand\" and wants to use the UK's G20 presidency to push for an agreement on human control…",
-    "url": "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/",
-    "date": "Tue, 01 Dec 2026 19:57:20 +0000",
     "source": "The Decoder"
   },
   {

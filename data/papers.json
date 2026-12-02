@@ -8,11 +8,41 @@
       "Muzhao Tian",
       "Yifan Yang"
     ],
-    "upvotes": 133,
+    "upvotes": 139,
     "url": "https://huggingface.co/papers/2612.02442",
     "arxiv": "https://arxiv.org/abs/2612.02442",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.02442",
     "date": "2026-12-02"
+  },
+  {
+    "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+    "summary": "Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a video contains and how it unfolds are increasingly specified upstream -- through detailed prompts, reference images and c…",
+    "authors": [
+      "Xinye Li",
+      "Liuzhou Zhang",
+      "Te Sun",
+      "Shipeng Luo"
+    ],
+    "upvotes": 118,
+    "url": "https://huggingface.co/papers/2612.02428",
+    "arxiv": "https://arxiv.org/abs/2612.02428",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.02428",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?",
+    "summary": "As Large Language Models (LLMs) advance in programming, complex game generation has emerged as a challenging testbed for spatial reasoning capability. However, evaluating generated games beyond runnability remains difficult: existing benchmarks rely mainly on programmatic checks or LLM-as-judges, overlooking the open-…",
+    "authors": [
+      "Pengfei Zhou",
+      "Yixing Ma",
+      "Weidong Tang",
+      "Hexin Wang"
+    ],
+    "upvotes": 117,
+    "url": "https://huggingface.co/papers/2611.38800",
+    "arxiv": "https://arxiv.org/abs/2611.38800",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2611.38800",
+    "date": "2026-12-01"
   },
   {
     "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
@@ -30,36 +60,6 @@
     "date": "2026-11-30"
   },
   {
-    "title": "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?",
-    "summary": "As Large Language Models (LLMs) advance in programming, complex game generation has emerged as a challenging testbed for spatial reasoning capability. However, evaluating generated games beyond runnability remains difficult: existing benchmarks rely mainly on programmatic checks or LLM-as-judges, overlooking the open-…",
-    "authors": [
-      "Pengfei Zhou",
-      "Yixing Ma",
-      "Weidong Tang",
-      "Hexin Wang"
-    ],
-    "upvotes": 116,
-    "url": "https://huggingface.co/papers/2611.38800",
-    "arxiv": "https://arxiv.org/abs/2611.38800",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2611.38800",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
-    "summary": "Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a video contains and how it unfolds are increasingly specified upstream -- through detailed prompts, reference images and c…",
-    "authors": [
-      "Xinye Li",
-      "Liuzhou Zhang",
-      "Te Sun",
-      "Shipeng Luo"
-    ],
-    "upvotes": 114,
-    "url": "https://huggingface.co/papers/2612.02428",
-    "arxiv": "https://arxiv.org/abs/2612.02428",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.02428",
-    "date": "2026-12-02"
-  },
-  {
     "title": "AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
     "summary": "Recent large language model (LLM) agents exhibit promising capabilities on complex long-horizon tasks yet introduce more challenging and covert safety risks. In this work, we propose an efficient framework for characterizing, evaluating, and mitigating these risks in long-horizon agent tasks. Specifically, we update t…",
     "authors": [
@@ -68,7 +68,7 @@
       "Tianyi Zhou",
       "Donghang Duan"
     ],
-    "upvotes": 101,
+    "upvotes": 102,
     "url": "https://huggingface.co/papers/2611.41434",
     "arxiv": "https://arxiv.org/abs/2611.41434",
     "alphaxiv": "https://www.alphaxiv.org/abs/2611.41434",
@@ -83,7 +83,7 @@
       "Xuansheng Wu",
       "Na Zou"
     ],
-    "upvotes": 101,
+    "upvotes": 102,
     "url": "https://huggingface.co/papers/2611.34821",
     "arxiv": "https://arxiv.org/abs/2611.34821",
     "alphaxiv": "https://www.alphaxiv.org/abs/2611.34821",
@@ -98,7 +98,7 @@
       "Changle Qu",
       "Minghao Tang"
     ],
-    "upvotes": 90,
+    "upvotes": 91,
     "url": "https://huggingface.co/papers/2611.38132",
     "arxiv": "https://arxiv.org/abs/2611.38132",
     "alphaxiv": "https://www.alphaxiv.org/abs/2611.38132",
@@ -113,7 +113,7 @@
       "Jiayi Tian",
       "Qianqian Xie"
     ],
-    "upvotes": 85,
+    "upvotes": 86,
     "url": "https://huggingface.co/papers/2611.36464",
     "arxiv": "https://arxiv.org/abs/2611.36464",
     "alphaxiv": "https://www.alphaxiv.org/abs/2611.36464",
@@ -128,7 +128,7 @@
       "Jingwen Xu",
       "Rui Wang"
     ],
-    "upvotes": 85,
+    "upvotes": 86,
     "url": "https://huggingface.co/papers/2611.41901",
     "arxiv": "https://arxiv.org/abs/2611.41901",
     "alphaxiv": "https://www.alphaxiv.org/abs/2611.41901",
@@ -180,6 +180,21 @@
     "date": "2026-11-30"
   },
   {
+    "title": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
+    "summary": "EvalOpt evolves task evaluators from human feedback with fixed base-model weights, using disagreement-based preference mining and depth-first search to better align evaluations with human preferences on open-ended outputs.",
+    "authors": [
+      "Muzhao Tian",
+      "Anzhe Cheng",
+      "Zezi Zeng",
+      "Yifan Yang"
+    ],
+    "upvotes": 62,
+    "url": "https://huggingface.co/papers/2612.02431",
+    "arxiv": "https://arxiv.org/abs/2612.02431",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.02431",
+    "date": "2026-12-02"
+  },
+  {
     "title": "Eidetic Code World Model",
     "summary": "Executable code can preserve a world's structural layout, yet video renderers frequently alter the appearance of previously visited places once they leave the camera view. We present Paintress, a code-conditioned world model that couples an executable geometric proxy with an independently parameterized 3D Gaussian app…",
     "authors": [
@@ -193,21 +208,6 @@
     "arxiv": "https://arxiv.org/abs/2611.28878",
     "alphaxiv": "https://www.alphaxiv.org/abs/2611.28878",
     "date": "2026-12-01"
-  },
-  {
-    "title": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
-    "summary": "EvalOpt evolves task evaluators from human feedback with fixed base-model weights, using disagreement-based preference mining and depth-first search to better align evaluations with human preferences on open-ended outputs.",
-    "authors": [
-      "Muzhao Tian",
-      "Anzhe Cheng",
-      "Zezi Zeng",
-      "Yifan Yang"
-    ],
-    "upvotes": 61,
-    "url": "https://huggingface.co/papers/2612.02431",
-    "arxiv": "https://arxiv.org/abs/2612.02431",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.02431",
-    "date": "2026-12-02"
   },
   {
     "title": "MarrBench: Can Multimodal Agents Solve Classic Vision Tasks?",
@@ -323,7 +323,7 @@
       "Tianrun Chen",
       "Qi Guo"
     ],
-    "upvotes": 48,
+    "upvotes": 49,
     "url": "https://huggingface.co/papers/2611.38151",
     "arxiv": "https://arxiv.org/abs/2611.38151",
     "alphaxiv": "https://www.alphaxiv.org/abs/2611.38151",
@@ -427,7 +427,7 @@
       "Maksim Nakhodnov",
       "Aibek Alanov"
     ],
-    "upvotes": 37,
+    "upvotes": 38,
     "url": "https://huggingface.co/papers/2611.41506",
     "arxiv": "https://arxiv.org/abs/2611.41506",
     "alphaxiv": "https://www.alphaxiv.org/abs/2611.41506",
@@ -569,6 +569,21 @@
     "date": "2026-12-01"
   },
   {
+    "title": "LeanWAM: Lean Imagination for Efficient World Action Model Training",
+    "summary": "World action models (WAMs) typically leverage pretrained video generation backbones to couple robot action prediction with future visual dynamics modeling, enabling policies to anticipate how the environment may evolve. Although WAMs differ in how predicted futures are used at inference, future visual prediction remai…",
+    "authors": [
+      "Ruonan Yu",
+      "Junyi Hu",
+      "Zigeng Chen",
+      "Zhenxiong Tan"
+    ],
+    "upvotes": 28,
+    "url": "https://huggingface.co/papers/2612.02077",
+    "arxiv": "https://arxiv.org/abs/2612.02077",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.02077",
+    "date": "2026-12-02"
+  },
+  {
     "title": "Native Position Reindexing for Sparse Attention",
     "summary": "Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these encodings retain large original-sequence distances poorly covered or unseen during training. We argue that positional distanc…",
     "authors": [
@@ -582,20 +597,5 @@
     "arxiv": "https://arxiv.org/abs/2611.37952",
     "alphaxiv": "https://www.alphaxiv.org/abs/2611.37952",
     "date": "2026-12-01"
-  },
-  {
-    "title": "LEAP: Lean as Policy for Verifiable Robot Control",
-    "summary": "A language-model agent writes feasible action sets in Lean 4, enabling selection and verification of robot actions before execution, validated on manipulation benchmarks.",
-    "authors": [
-      "Weichen Fan",
-      "Kairui Hu",
-      "Haiwen Diao",
-      "Siyuan Hu"
-    ],
-    "upvotes": 27,
-    "url": "https://huggingface.co/papers/2611.36564",
-    "arxiv": "https://arxiv.org/abs/2611.36564",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2611.36564",
-    "date": "2026-11-30"
   }
 ]
