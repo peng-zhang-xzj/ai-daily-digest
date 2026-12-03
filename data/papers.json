@@ -8,7 +8,7 @@
       "Chi Su",
       "Anqi Li"
     ],
-    "upvotes": 167,
+    "upvotes": 172,
     "url": "https://huggingface.co/papers/2612.04362",
     "arxiv": "https://arxiv.org/abs/2612.04362",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.04362",
@@ -90,6 +90,21 @@
     "date": "2026-12-01"
   },
   {
+    "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+    "summary": "A framework organizes environment evolution around traceable training targets to enable data-centric recursive self-improvement for tool-using agents, improving target model performance on several benchmarks.",
+    "authors": [
+      "Zisu Huang",
+      "Zicong Zhang",
+      "Jingwen Xu",
+      "Rui Wang"
+    ],
+    "upvotes": 93,
+    "url": "https://huggingface.co/papers/2611.41901",
+    "arxiv": "https://arxiv.org/abs/2611.41901",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2611.41901",
+    "date": "2026-12-02"
+  },
+  {
     "title": "Skill-Venus: Towards Agent-Oriented Skill Search",
     "summary": "Skill-Venus enables LLM agents to autonomously search for and load skills during task execution, using synthesized trajectories and a masked contrastive objective to improve end-to-end task scores while reducing skill search calls.",
     "authors": [
@@ -103,21 +118,6 @@
     "arxiv": "https://arxiv.org/abs/2611.38132",
     "alphaxiv": "https://www.alphaxiv.org/abs/2611.38132",
     "date": "2026-12-01"
-  },
-  {
-    "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
-    "summary": "A framework organizes environment evolution around traceable training targets to enable data-centric recursive self-improvement for tool-using agents, improving target model performance on several benchmarks.",
-    "authors": [
-      "Zisu Huang",
-      "Zicong Zhang",
-      "Jingwen Xu",
-      "Rui Wang"
-    ],
-    "upvotes": 92,
-    "url": "https://huggingface.co/papers/2611.41901",
-    "arxiv": "https://arxiv.org/abs/2611.41901",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2611.41901",
-    "date": "2026-12-02"
   },
   {
     "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
@@ -173,7 +173,7 @@
       "Zezi Zeng",
       "Yifan Yang"
     ],
-    "upvotes": 69,
+    "upvotes": 70,
     "url": "https://huggingface.co/papers/2612.02431",
     "arxiv": "https://arxiv.org/abs/2612.02431",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.02431",
@@ -225,21 +225,6 @@
     "date": "2026-12-01"
   },
   {
-    "title": "Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation",
-    "summary": "Sage-Interaction is an interaction omni-model that supports real-time full-duplex conversation while asynchronously delegating longer tasks to a backend, trained with a role-playing multi-agent system and asymmetric audio-video supervision.",
-    "authors": [
-      "Luxin Xu",
-      "Zhiqiu Zhang",
-      "Song Dai",
-      "Futing Wang"
-    ],
-    "upvotes": 58,
-    "url": "https://huggingface.co/papers/2612.02084",
-    "arxiv": "https://arxiv.org/abs/2612.02084",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.02084",
-    "date": "2026-12-02"
-  },
-  {
     "title": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
     "summary": "Quartet4D improves 4D question answering in multimodal large language models by constructing and using question-aligned relative trajectories instead of world coordinate trajectories.",
     "authors": [
@@ -248,11 +233,26 @@
       "Inwoong Lee",
       "Taeoh Kim"
     ],
-    "upvotes": 58,
+    "upvotes": 59,
     "url": "https://huggingface.co/papers/2612.04349",
     "arxiv": "https://arxiv.org/abs/2612.04349",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.04349",
     "date": "2026-12-03"
+  },
+  {
+    "title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
+    "summary": "A new full-cycle game-production benchmark evaluates large language models and multimodal generative systems across construction, asset generation, and playtesting, showing that current models cannot reliably produce complete complex games.",
+    "authors": [
+      "Yifan Yang",
+      "Bohan Zeng",
+      "Kaixin Zhu",
+      "Tianqi Xiao"
+    ],
+    "upvotes": 58,
+    "url": "https://huggingface.co/papers/2612.02084",
+    "arxiv": "https://arxiv.org/abs/2612.02084",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.02084",
+    "date": "2026-12-02"
   },
   {
     "title": "DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video",
@@ -345,6 +345,21 @@
     "date": "2026-12-01"
   },
   {
+    "title": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
+    "summary": "WeGen2 is a unified foundation model for multimodal creation that combines an asymmetrical Mixture-of-Transformer with progressive heterogeneous training to improve generation and editing across text, images, and context.",
+    "authors": [
+      "Shaobin Zhuang",
+      "Zhipeng Huang",
+      "Canmiao Fu",
+      "Xiaoqiang Zhou"
+    ],
+    "upvotes": 46,
+    "url": "https://huggingface.co/papers/2612.01618",
+    "arxiv": "https://arxiv.org/abs/2612.01618",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.01618",
+    "date": "2026-12-03"
+  },
+  {
     "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
     "summary": "We introduce Neso, a family of open-weight robot-use agent (RUA) with 4B and 27B variants for closed-loop robot manipulation. Both models issue end-effector commands directly from task instructions, visual observa- tions, and robot state. We train Neso-27B through simulated interaction on LIBERO-Spatial tasks, without…",
     "authors": [
@@ -390,21 +405,6 @@
     "date": "2026-12-01"
   },
   {
-    "title": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
-    "summary": "WeGen2 is a unified foundation model for multimodal creation that combines an asymmetrical Mixture-of-Transformer with progressive heterogeneous training to improve generation and editing across text, images, and context.",
-    "authors": [
-      "Shaobin Zhuang",
-      "Zhipeng Huang",
-      "Canmiao Fu",
-      "Xiaoqiang Zhou"
-    ],
-    "upvotes": 42,
-    "url": "https://huggingface.co/papers/2612.01618",
-    "arxiv": "https://arxiv.org/abs/2612.01618",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.01618",
-    "date": "2026-12-03"
-  },
-  {
     "title": "Native Scalable Memory Models with Transformers",
     "summary": "A hierarchical recurrent memory mechanism enables vision Transformers to scale memory capacity independently, improving video recognition accuracy with compact persistent state and minimal latency overhead.",
     "authors": [
@@ -418,6 +418,21 @@
     "arxiv": "https://arxiv.org/abs/2611.37432",
     "alphaxiv": "https://www.alphaxiv.org/abs/2611.37432",
     "date": "2026-12-01"
+  },
+  {
+    "title": "DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory",
+    "summary": "DriveBlox is a driving video diffusion model conditioned on a code-defined blocks world that enables precise instance and ego-motion control and long-rollout consistency through instance-level KV caching.",
+    "authors": [
+      "Min-Seop Kwak",
+      "Hyelin Nam",
+      "Yunhao Luo",
+      "Praveen Abbaraju"
+    ],
+    "upvotes": 40,
+    "url": "https://huggingface.co/papers/2612.04169",
+    "arxiv": "https://arxiv.org/abs/2612.04169",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.04169",
+    "date": "2026-12-03"
   },
   {
     "title": "PAN 2: Joint Conceptual and Perceptual Modeling Enables World Simulation and Simulative Reasoning",
@@ -435,6 +450,21 @@
     "date": "2026-12-01"
   },
   {
+    "title": "WAMderer: Spatially Grounded World-Action Model for Coherent Traversals",
+    "summary": "Imagining traversals from sparse egocentric observations and a goal image requires predicting where to move and what to see. Yet joint generation can produce camera trajectories that disagree with viewpoint changes in the video. We introduce WAMderer, a spatially grounded world-action generation framework that jointly…",
+    "authors": [
+      "Siyoon Jin",
+      "Dahyun Chung",
+      "Deokhwa Kim",
+      "Kwonyoung Kim"
+    ],
+    "upvotes": 40,
+    "url": "https://huggingface.co/papers/2612.04359",
+    "arxiv": "https://arxiv.org/abs/2612.04359",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.04359",
+    "date": "2026-12-03"
+  },
+  {
     "title": "CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models",
     "summary": "A reinforcement learning post-training framework with spatial and long-horizon consistency rewards improves interactive video world models' scene preservation across viewpoint changes and revisits, supported by new benchmarks.",
     "authors": [
@@ -450,36 +480,6 @@
     "date": "2026-12-02"
   },
   {
-    "title": "DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory",
-    "summary": "DriveBlox is a driving video diffusion model conditioned on a code-defined blocks world that enables precise instance and ego-motion control and long-rollout consistency through instance-level KV caching.",
-    "authors": [
-      "Min-Seop Kwak",
-      "Hyelin Nam",
-      "Yunhao Luo",
-      "Praveen Abbaraju"
-    ],
-    "upvotes": 39,
-    "url": "https://huggingface.co/papers/2612.04169",
-    "arxiv": "https://arxiv.org/abs/2612.04169",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.04169",
-    "date": "2026-12-03"
-  },
-  {
-    "title": "WAMderer: Spatially Grounded World-Action Model for Coherent Traversals",
-    "summary": "Imagining traversals from sparse egocentric observations and a goal image requires predicting where to move and what to see. Yet joint generation can produce camera trajectories that disagree with viewpoint changes in the video. We introduce WAMderer, a spatially grounded world-action generation framework that jointly…",
-    "authors": [
-      "Siyoon Jin",
-      "Dahyun Chung",
-      "Deokhwa Kim",
-      "Kwonyoung Kim"
-    ],
-    "upvotes": 39,
-    "url": "https://huggingface.co/papers/2612.04359",
-    "arxiv": "https://arxiv.org/abs/2612.04359",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.04359",
-    "date": "2026-12-03"
-  },
-  {
     "title": "GuaVAE: Guidance-Aligned End-to-End VAE Training for Latent Diffusion",
     "summary": "A variational autoencoder is tuned end-to-end by matching a trainable diffusion transformer's features to guidance-enhanced features from a frozen pretrained diffusion transformer, improving image generation quality and scalability.",
     "authors": [
@@ -492,6 +492,21 @@
     "arxiv": "https://arxiv.org/abs/2611.41506",
     "alphaxiv": "https://www.alphaxiv.org/abs/2611.41506",
     "date": "2026-12-01"
+  },
+  {
+    "title": "PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization",
+    "summary": "A benchmark with three proxy levels evaluates how code agents and omni-reference video models interact in agentic 3D previsualization for controllable video generation.",
+    "authors": [
+      "Chenxing Jiang",
+      "Zihao Yang",
+      "Zhaohai Li",
+      "Xinyu Fang"
+    ],
+    "upvotes": 34,
+    "url": "https://huggingface.co/papers/2612.02018",
+    "arxiv": "https://arxiv.org/abs/2612.02018",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.02018",
+    "date": "2026-12-03"
   },
   {
     "title": "EZCAM: Data, Benchmark, and Policy for Embodied Photography",
@@ -524,18 +539,18 @@
     "date": "2026-12-02"
   },
   {
-    "title": "PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization",
-    "summary": "A benchmark with three proxy levels evaluates how code agents and omni-reference video models interact in agentic 3D previsualization for controllable video generation.",
+    "title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
+    "summary": "Effective memory management enables personalized agents to use historical interactions and adapt to evolving user needs, and recent advances in reinforcement learning (RL) have opened new opportunities for learning memory management policies. However, memory policy learning typically relies on a harness designed in ad…",
     "authors": [
-      "Chenxing Jiang",
-      "Zihao Yang",
-      "Zhaohai Li",
-      "Xinyu Fang"
+      "Litong Liu",
+      "Tianxin Wei",
+      "Yuanchen Bei",
+      "Sikai Cheng"
     ],
     "upvotes": 33,
-    "url": "https://huggingface.co/papers/2612.02018",
-    "arxiv": "https://arxiv.org/abs/2612.02018",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.02018",
+    "url": "https://huggingface.co/papers/2611.36706",
+    "arxiv": "https://arxiv.org/abs/2611.36706",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2611.36706",
     "date": "2026-12-03"
   },
   {
@@ -567,21 +582,6 @@
     "arxiv": "https://arxiv.org/abs/2611.37943",
     "alphaxiv": "https://www.alphaxiv.org/abs/2611.37943",
     "date": "2026-12-01"
-  },
-  {
-    "title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
-    "summary": "Effective memory management enables personalized agents to use historical interactions and adapt to evolving user needs, and recent advances in reinforcement learning (RL) have opened new opportunities for learning memory management policies. However, memory policy learning typically relies on a harness designed in ad…",
-    "authors": [
-      "Litong Liu",
-      "Tianxin Wei",
-      "Yuanchen Bei",
-      "Sikai Cheng"
-    ],
-    "upvotes": 32,
-    "url": "https://huggingface.co/papers/2611.36706",
-    "arxiv": "https://arxiv.org/abs/2611.36706",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2611.36706",
-    "date": "2026-12-03"
   },
   {
     "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
