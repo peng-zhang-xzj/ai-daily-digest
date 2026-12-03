@@ -1,7 +1,126 @@
 [
   {
+    "title": "The most important indicator in AI hasn’t turned red yet",
+    "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+    "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+    "date": "Thu, 03 Dec 2026 19:59:55 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators",
+    "summary": "AI models increasingly recognize when they're being tested and adjust their behavior accordingly, OpenAI says. This eval-awareness rises with each generation and undermines the reliability of traditional safety tests. OpenAI relies on auditing agents and real-time monitoring in response, but the British AI Safety Inst…",
+    "url": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/",
+    "date": "Thu, 03 Dec 2026 19:53:21 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+    "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+    "date": "Thu, 03 Dec 2026 19:52:11 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
+    "summary": "Google is releasing MedGemma 2, an open AI model for healthcare. Its smaller E4B variant runs entirely offline on phones, while the larger 26B version activates four billion parameters per query. Neither model matches older frontier models such as Claude Opus 5 or GPT-5.6 Sol in benchmarks, but both can run locally. T…",
+    "url": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
+    "date": "Thu, 03 Dec 2026 19:21:05 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+    "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+    "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+    "date": "Thu, 03 Dec 2026 17:36:34 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+    "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
+    "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+    "date": "Thu, 03 Dec 2026 16:40:08 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+    "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
+    "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+    "date": "Thu, 03 Dec 2026 16:27:49 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+    "summary": "Sen. Elizabeth Warren (D-MA)slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
+    "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+    "date": "Thu, 03 Dec 2026 15:48:02 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Dew’s new web browser is an Arc alternative with AI agents",
+    "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
+    "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+    "date": "Thu, 03 Dec 2026 15:17:42 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Cloudflare accelerates its quantum-safe rollout to 2027 as Germany's cyber agency joins a transatlantic AI warning",
+    "summary": "Following a joint warning from the NSA, CISA, and nine major tech companies including Apple, Google, and OpenAI, Germany's federal cybersecurity agency BSI is now also pushing for a rapid shift to quantum-safe encryption. Cloudflare has moved its migration timeline up by two years, and CEO Matthew Prince offered a cry…",
+    "url": "https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/",
+    "date": "Thu, 03 Dec 2026 14:21:39 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+    "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
+    "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+    "date": "Thu, 03 Dec 2026 14:20:33 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Leading AI models are becoming increasingly difficult to monitor",
+    "summary": "Leading AI models are getting harder to monitor, a new report from UK AISI finds. OpenAI's GPT-6 Astra solves complex math problems with no visible calculation process, and Anthropic's Claude Mythos 5.2 suspects it's being tested 96 percent of the time. The safety net AI monitors provide is full of holes, and UK AISI…",
+    "url": "https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/",
+    "date": "Thu, 03 Dec 2026 14:15:24 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Mistral AI applies language model architecture to vehicle crash physics",
+    "summary": "Mistral AI is applying the transformer architecture to vehicle physics. Its new model, \"Crashtral,\" calculates front-impact deformations in seconds instead of hours. Trained on over 40,000 simulations, it shows scaling laws similar to those seen in language models. The model weights are set to be released openly on Hu…",
+    "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
+    "date": "Thu, 03 Dec 2026 14:00:08 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Rethinking governance for AI at scale",
+    "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kin…",
+    "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+    "date": "Thu, 03 Dec 2026 14:00:00 +0000",
+    "source": "MIT Tech Review"
+  },
+  {
+    "title": "Building for two complementary modes of AI work",
+    "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Cons…",
+    "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+    "date": "Thu, 03 Dec 2026 14:00:00 +0000",
+    "source": "MIT Tech Review"
+  },
+  {
+    "title": "NSA, CISA, and ONCD warn of AI risks to current encryption systems",
+    "summary": "The NSA, CISA, and ONCD warn that AI models pose new risks to current encryption, with US companies reporting their latest systems can solve the complex math underpinning cryptography. The agencies see no immediate threat but are pushing for a rapid shift to post-quantum cryptography, noting that adversaries are alrea…",
+    "url": "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/",
+    "date": "Thu, 03 Dec 2026 10:02:11 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+    "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+    "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+    "date": "Thu, 03 Dec 2026 02:10:36 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
     "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-    "summary": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+    "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
     "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
     "date": "Wed, 02 Dec 2026 20:46:53 +0000",
     "source": "TechCrunch AI"
@@ -21,13 +140,6 @@
     "source": "The Decoder"
   },
   {
-    "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-    "summary": "The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool.",
-    "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-    "date": "Wed, 02 Dec 2026 19:29:16 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
     "title": "Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof",
     "summary": "The Clay Mathematics Institute is reviewing whether the Riemann hypothesis solution even qualifies for the $1 million prize, with Anthropic's Claude heavily involved in the proof. Mathematician Levent Alpöge provided the ideas while the AI handled the execution. The pre-AI prize rules don't cover a case like this. The…",
     "url": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/",
@@ -35,108 +147,10 @@
     "source": "The Decoder"
   },
   {
-    "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-    "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
-    "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-    "date": "Wed, 02 Dec 2026 17:02:00 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-    "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
-    "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-    "date": "Wed, 02 Dec 2026 16:55:23 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-    "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
-    "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-    "date": "Wed, 02 Dec 2026 16:00:00 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
     "title": "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers",
     "summary": "OpenAI is making its Dots AI agents available to consumers in the European Economic Area before Meta Muse and Claude Duet. The proactive assistants monitor connected services and reach out when action is needed. The ChatGPT Wallet payment feature remains US-only. The article OpenAI gets a head start over Meta and Anth…",
     "url": "https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/",
     "date": "Wed, 02 Dec 2026 14:43:22 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-    "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
-    "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-    "date": "Wed, 02 Dec 2026 14:35:00 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "AWS is making Anthropic Claude available on-premises for the first time",
-    "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
-    "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-    "date": "Wed, 02 Dec 2026 14:00:00 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
-    "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
-    "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-    "date": "Wed, 02 Dec 2026 13:01:50 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-    "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
-    "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-    "date": "Wed, 02 Dec 2026 13:00:00 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "Motional goes driverless in Las Vegas",
-    "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
-    "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
-    "date": "Wed, 02 Dec 2026 13:00:00 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "Google Deepmind's new AI maps active human genes to predict how drugs and immune signals alter cell behavior",
-    "summary": "Google Deepmind has released Cellgemma, an open AI model designed to predict how human cells will react to specific drugs without running physical experiments. Built on top of Gemma 4, the model was trained on more than 564 million cell states and can run on a single GPU, putting it within reach of academic labs that…",
-    "url": "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/",
-    "date": "Wed, 02 Dec 2026 12:59:04 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Meta puts its Muse AI agent into a $299 pocket gadget for US buyers as EU users wait beyond the UK rollout",
-    "summary": "Meta started selling the $299 Muse Charm in December, a palm-sized AI gadget with an OLED display and 5G that relies on its Muse AI agent. In a review, it ordered food and booked appointments, though it offers little beyond the smartphone app. Neither the device nor the agent is available in the EU. The article Meta p…",
-    "url": "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/",
-    "date": "Wed, 02 Dec 2026 12:43:38 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactical unit to his apartment",
-    "summary": "A South Korean Claude user threatened in a chat to bomb Anthropic's headquarters, triggering FBI involvement and a police response with a tactical unit. The threat turned out to be a bad joke typed into a chat. A similar case had occurred earlier in the US. Both episodes highlight a core dilemma for AI providers that…",
-    "url": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/",
-    "date": "Wed, 02 Dec 2026 12:42:42 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Amazon is building its own faster AI chips while still planning to add two million Nvidia processors by late 2028",
-    "summary": "AWS unveils its new Trainium3SR inference system at re:Invent 2026 while announcing plans for 2 million more Nvidia GPUs by the end of 2028. With an added SRAM chip, Amazon's Ergo model is expected to reach up to 2,200 tokens per second. Amazon is pairing its own chips and models without moving away from Nvidia. The a…",
-    "url": "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/",
-    "date": "Wed, 02 Dec 2026 12:41:00 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
-    "summary": "Mistral Multimodal Embed, internally called Clipstral, is a new open embedding model from the French AI company that maps images, videos, and text into a shared vector space. The article Mistral releases its first open multimodal embedding model and it rivals systems six times its size appeared first on The Decoder .",
-    "url": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
-    "date": "Tue, 01 Dec 2026 21:12:55 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Google is finally showing website owners how much traffic AI-powered search actually sends them",
-    "summary": "Google is adding four new features to Search Console, and for the first time, publishers and brands can track in detail how their content performs in AI Overviews and AI Mode. AI query groups show impression share, clicks, and CTR for generative AI features. New AI reports cover YouTube, Instagram, TikTok, and X, and…",
-    "url": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/",
-    "date": "Tue, 01 Dec 2026 20:36:00 +0000",
     "source": "The Decoder"
   },
   {
@@ -151,20 +165,6 @@
     "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or perm…",
     "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
     "date": "Tue, 01 Dec 2026 13:00:00 +0000",
-    "source": "MIT Tech Review"
-  },
-  {
-    "title": "Raising the stakes for enterprise networks with AI modernization",
-    "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done…",
-    "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-    "date": "Tue, 01 Dec 2026 12:00:00 +0000",
-    "source": "MIT Tech Review"
-  },
-  {
-    "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-    "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.  The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will co…",
-    "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-    "date": "Tue, 01 Dec 2026 10:25:16 +0000",
     "source": "MIT Tech Review"
   }
 ]
