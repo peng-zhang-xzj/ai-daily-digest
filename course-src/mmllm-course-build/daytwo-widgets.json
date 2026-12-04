@@ -1,0 +1,8 @@
+{
+  "script": "daytwo-widgets.js",
+  "style": "daytwo-widgets.css",
+  "widgets": [
+    {"id": "qformer", "lecture": "l3", "description": "点不同 query，看它从视觉特征读取/抽取什么"},
+    {"id": "flamingo", "lecture": "l3", "description": "BLIP-2 视觉前缀 vs Flamingo 层内门控交叉注意力"}
+  ]
+}

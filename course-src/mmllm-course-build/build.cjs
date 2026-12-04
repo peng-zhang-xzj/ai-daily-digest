@@ -47,13 +47,14 @@ function injectJsBeforeMain(js,label){ tmpl=tmpl.replace(SCRIPT_ANCHOR, ()=>'<sc
 // 1) DayOne figure-theme.css (d1-* classes)
 const themeCss=path.join(DAYONE_FIGS,'figure-theme.css');
 if(fs.existsSync(themeCss)){ injectCss(fs.readFileSync(themeCss,'utf8'),'figure-theme.css'); console.log('injected figure-theme.css'); }
-// 2) DayOne interactive widgets (JS + CSS) via manifest -> window.COURSE_WIDGETS
-const wmanPath=path.join(BUILD,'dayone-widgets.json');
-if(fs.existsSync(wmanPath)){
+// 2) interactive widget bundles (JS + CSS) via manifests -> window.COURSE_WIDGETS
+for(const man of ['dayone-widgets.json','daytwo-widgets.json']){
+  const wmanPath=path.join(BUILD,man);
+  if(!fs.existsSync(wmanPath))continue;
   const wman=JSON.parse(fs.readFileSync(wmanPath,'utf8'));
-  if(wman.style&&fs.existsSync(path.join(BUILD,wman.style))) injectCss(fs.readFileSync(path.join(BUILD,wman.style),'utf8'),'dayone-widgets.css');
-  if(wman.script&&fs.existsSync(path.join(BUILD,wman.script))) injectJsBeforeMain(fs.readFileSync(path.join(BUILD,wman.script),'utf8'),'dayone-widgets.js');
-  console.log('injected dayone-widgets ('+(wman.widgets||[]).length+' widgets)');
+  if(wman.style&&fs.existsSync(path.join(BUILD,wman.style))) injectCss(fs.readFileSync(path.join(BUILD,wman.style),'utf8'),wman.style);
+  if(wman.script&&fs.existsSync(path.join(BUILD,wman.script))) injectJsBeforeMain(fs.readFileSync(path.join(BUILD,wman.script),'utf8'),wman.script);
+  console.log('injected '+man+' ('+(wman.widgets||[]).length+' widgets)');
 }
 const out=tmpl.replace('__LECTURES__', ()=>arr);
 const dst=path.join(ROOT,'mmllm-course-build/staged-index.html');
