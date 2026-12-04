@@ -31,8 +31,21 @@ function render(md, figs){
   while(i<lines.length){
     let l=lines[i];
     // fenced code
-    if(/^```/.test(l.trim())){flushP();i++;const buf=[];while(i<lines.length&&!/^```/.test(lines[i].trim())){buf.push(lines[i]);i++;}i++;
-      out.push('<div class="flow">'+esc(buf.join('\n'))+'</div>');continue;}
+    const fence=l.trim().match(/^```([\w-]*)$/);
+    if(fence){
+      flushP();
+      i++;
+      const buf=[];
+      while(i<lines.length&&!/^```/.test(lines[i].trim())){buf.push(lines[i]);i++;}
+      i++;
+      const code='<div class="flow">'+esc(buf.join('\n'))+'</div>';
+      if(['python','bash','json'].includes(fence[1])){
+        out.push('<div class="course-code" data-language="'+fence[1]+'">'+code+'</div>');
+      }else{
+        out.push(code);
+      }
+      continue;
+    }
     // widget token on its own line: known old widgets -> specific div id;
     // new widgets (dayone + my qformer/flamingo) -> generic data-widget host for COURSE_WIDGETS
     const wm=l.trim().match(/^\[\[widget:([\w-]+)\]\]$/);

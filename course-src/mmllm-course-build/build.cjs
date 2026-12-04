@@ -56,6 +56,8 @@ for(const man of ['dayone-widgets.json','daytwo-widgets.json']){
   if(wman.script&&fs.existsSync(path.join(BUILD,wman.script))) injectJsBeforeMain(fs.readFileSync(path.join(BUILD,wman.script),'utf8'),wman.script);
   console.log('injected '+man+' ('+(wman.widgets||[]).length+' widgets)');
 }
+injectCss(fs.readFileSync(path.join(BUILD,'code-terminal.css'),'utf8'),'code-terminal.css');
+injectJsBeforeMain(fs.readFileSync(path.join(BUILD,'code-terminal.js'),'utf8'),'code-terminal.js');
 const out=tmpl.replace('__LECTURES__', ()=>arr);
 const dst=path.join(ROOT,'mmllm-course-build/staged-index.html');
 fs.writeFileSync(dst,out);

@@ -660,6 +660,7 @@ function show(i){
   try{ if(location.hash!=='#'+id) location.hash=id; }catch(e){}
   LS.set('mmc_pos',id);
   mountWidgets();
+  window.mountCourseTerminals(sec);
 }
 /* theme + storage (localStorage guarded: file:// / opaque origins can throw) */
 const LS={get(k){try{return localStorage.getItem(k);}catch(e){return null;}},set(k,v){try{localStorage.setItem(k,v);}catch(e){}}};
