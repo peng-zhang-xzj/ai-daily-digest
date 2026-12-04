@@ -1,5 +1,13 @@
 [
   {
+    "title": "Building Agent Harnesses, Proving the Riemann Hypothesis, GPT-6.2 Astra, Java Security Holes, Video Model Physics",
+    "summary": "We just launched “Agent Harness Engineering” on DeepLearning.AI, a short course that teaches the basics of building an agent harness in about an hour. One new feature: This comes with a Practice Build environment (shown in the image below) in which you can prompt a coding agent to build an agent harness. As you build, a separate AI guide (the green area) wa…",
+    "image": "",
+    "url": "https://www.deeplearning.ai/the-batch/issue-382/",
+    "issue": 382,
+    "date": "2026-12-04T07:00:00.000-08:00"
+  },
+  {
     "title": "Google Orchestrator, llama.cpp 1.0, The \"Token Tax,\" and Agent Messaging",
     "summary": "I look forward to seeing many of you at AI Dev in New York City on Monday Nov 30th!",
     "image": "",
@@ -38,13 +46,5 @@
     "url": "https://www.deeplearning.ai/the-batch/issue-377/",
     "issue": 377,
     "date": "2026-10-30T07:00:00.000-07:00"
-  },
-  {
-    "title": "Meta’s Muse Wonder and Spark Open, Educational Use of ChatGPT, Reflection's Partnership with Nvidia",
-    "summary": "What should an engineering leader such as a VP Engineering or an Engineering manager do to help their team become more proficient in AI? I speak regularly with engineering leaders, and want to share some effective practices. If you’re starting a new team of 2-3 persons, you can start with exclusively AI-native people, but many large companies have to find w…",
-    "image": "",
-    "url": "https://www.deeplearning.ai/the-batch/issue-376/",
-    "issue": 376,
-    "date": "2026-10-23T07:00:00.000-07:00"
   }
 ]
