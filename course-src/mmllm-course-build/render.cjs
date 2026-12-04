@@ -33,9 +33,13 @@ function render(md, figs){
     // fenced code
     if(/^```/.test(l.trim())){flushP();i++;const buf=[];while(i<lines.length&&!/^```/.test(lines[i].trim())){buf.push(lines[i]);i++;}i++;
       out.push('<div class="flow">'+esc(buf.join('\n'))+'</div>');continue;}
-    // widget token on its own line
-    const wm=l.trim().match(/^\[\[widget:(\w+)\]\]$/);
-    if(wm){flushP();const id=WIDGETS[wm[1]];if(id)out.push('<div id="'+id+'"></div>');i++;continue;}
+    // widget token on its own line: known old widgets -> specific div id;
+    // new widgets (dayone + my qformer/flamingo) -> generic data-widget host for COURSE_WIDGETS
+    const wm=l.trim().match(/^\[\[widget:([\w-]+)\]\]$/);
+    if(wm){flushP();const id=WIDGETS[wm[1]];
+      if(id)out.push('<div id="'+id+'"></div>');
+      else out.push('<div class="cwidget" data-widget="'+wm[1]+'"></div>');
+      i++;continue;}
     // figure token on its own line: [[fig:id]] or [[figure:id]]
     const fm=l.trim().match(/^\[\[(?:fig|figure):([\w-]+)\]\]$/);
     if(fm){flushP();const f=figs[fm[1]];

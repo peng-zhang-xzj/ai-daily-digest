@@ -694,6 +694,15 @@ window.addEventListener('beforeprint',()=>{mountAll();});
 /* ============ WIDGETS ============ */
 function cssv(n){return getComputedStyle(document.documentElement).getPropertyValue(n).trim();}
 let mounted={};
+/* generic registry-widget mount (DayOne's siglip/respaths/ropetutor/vqtrain + my qformer/flamingo).
+   mount once per host; only mount a lecture's widgets when that lecture is visible (canvas sizing). */
+function mountGeneric(root){
+  (root||document).querySelectorAll('.cwidget[data-widget]').forEach(el=>{
+    if(el.dataset.mounted)return;
+    const fn=window.COURSE_WIDGETS&&window.COURSE_WIDGETS[el.dataset.widget];
+    if(fn){try{fn(el);}catch(e){console.error('widget '+el.dataset.widget,e);}el.dataset.mounted='1';}
+  });
+}
 function mountWidgets(){
   const id=LECTURES[cur].id;
   if(id==='l0'&&!mounted.tl){buildTimeline();mounted.tl=1;}
@@ -701,6 +710,7 @@ function mountWidgets(){
   if(id==='l6'){ if(!mounted.res){buildRes();mounted.res=1;} if(!mounted.rope){buildRope();mounted.rope=1;} }
   if(id==='l7'&&!mounted.vq){buildVQ();mounted.vq=1;}
   if(id==='lab'){ if(!mounted.chk){buildChecklist();mounted.chk=1;} if(!mounted.dl){buildLabDownloads();mounted.dl=1;} }
+  mountGeneric(document.querySelectorAll('.lec')[cur]);
 }
 function mountAll(){
   if(!mounted.tl){buildTimeline();mounted.tl=1;}
@@ -710,6 +720,7 @@ function mountAll(){
   if(!mounted.vq){buildVQ();mounted.vq=1;}
   if(!mounted.chk){buildChecklist();mounted.chk=1;}
   if(!mounted.dl){buildLabDownloads();mounted.dl=1;}
+  mountGeneric(document);
 }
 function redrawAll(){ if(window._res)window._res(); if(window._rope)window._rope(); if(window._vq)window._vq(); }
 

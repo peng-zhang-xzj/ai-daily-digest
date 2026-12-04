@@ -39,14 +39,23 @@ const objs=cfg.map(c=>{
 });
 const arr='[\n'+objs.join(',\n')+'\n]';
 let tmpl=fs.readFileSync(path.join(ROOT,'mmllm-course-build/template.html'),'utf8');
-// inject DayOne's figure-theme.css into <style> so his d1-* classes resolve
+const BUILD=path.join(ROOT,'mmllm-course-build');
+const SCRIPT_ANCHOR='<script>\n/* ============ COURSE CONTENT';
+// NOTE: all replacements use a FUNCTION replacement so `$` in content/JS (e.g. ${...}, $&) is inserted literally.
+function injectCss(css,label){ tmpl=tmpl.replace('</style>', ()=>'/* '+label+' */\n'+css+'\n</style>'); }
+function injectJsBeforeMain(js,label){ tmpl=tmpl.replace(SCRIPT_ANCHOR, ()=>'<script>/* '+label+' */\n'+js+'\n</script>\n'+SCRIPT_ANCHOR); }
+// 1) DayOne figure-theme.css (d1-* classes)
 const themeCss=path.join(DAYONE_FIGS,'figure-theme.css');
-if(fs.existsSync(themeCss)){
-  const css=fs.readFileSync(themeCss,'utf8');
-  tmpl=tmpl.replace('</style>', '/* DayOne figure-theme.css */\n'+css+'\n</style>');
-  console.log('injected figure-theme.css');
+if(fs.existsSync(themeCss)){ injectCss(fs.readFileSync(themeCss,'utf8'),'figure-theme.css'); console.log('injected figure-theme.css'); }
+// 2) DayOne interactive widgets (JS + CSS) via manifest -> window.COURSE_WIDGETS
+const wmanPath=path.join(BUILD,'dayone-widgets.json');
+if(fs.existsSync(wmanPath)){
+  const wman=JSON.parse(fs.readFileSync(wmanPath,'utf8'));
+  if(wman.style&&fs.existsSync(path.join(BUILD,wman.style))) injectCss(fs.readFileSync(path.join(BUILD,wman.style),'utf8'),'dayone-widgets.css');
+  if(wman.script&&fs.existsSync(path.join(BUILD,wman.script))) injectJsBeforeMain(fs.readFileSync(path.join(BUILD,wman.script),'utf8'),'dayone-widgets.js');
+  console.log('injected dayone-widgets ('+(wman.widgets||[]).length+' widgets)');
 }
-const out=tmpl.replace('__LECTURES__',arr);
+const out=tmpl.replace('__LECTURES__', ()=>arr);
 const dst=path.join(ROOT,'mmllm-course-build/staged-index.html');
 fs.writeFileSync(dst,out);
 console.log('staged ->',dst,'size',out.length,'lectures',cfg.length);
