@@ -1,0 +1,10 @@
+{
+  "script": "dayone-widgets.js",
+  "style": "dayone-widgets.css",
+  "widgets": [
+    {"id": "siglip", "lecture": "l2", "description": "调整负例数和 logit，对比 softmax、sigmoid、负例损失与偏置"},
+    {"id": "respaths", "lecture": "l6", "description": "对照固定输入、AnyRes、原生动态的处理画布及 token"},
+    {"id": "ropetutor", "lecture": "l6", "description": "验证 RoPE 共同平移及文本、图像和视频的 M-RoPE 位置"},
+    {"id": "vqtrain", "lecture": "l7", "description": "查看量化边界，逐步更新 EMA 码本"}
+  ]
+}

@@ -1,0 +1,102 @@
+.widget output {
+  min-width: 3.5em;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+.compare-bars > div {
+  display: grid;
+  grid-template-columns: minmax(9em, 1fr) minmax(3em, 2fr) auto;
+  align-items: center;
+  gap: 8px;
+  margin: 8px 0;
+  font-size: 13px;
+}
+.compare-bars meter { width: 100%; }
+.resolution-modes button {
+  background: var(--panel2);
+  color: var(--ink);
+  font: inherit;
+  font-size: 13px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+.resolution-modes button:disabled { opacity: .55; cursor: default; }
+.resolution-modes button[aria-pressed="true"] {
+  color: var(--acc);
+  border-color: var(--acc);
+  font-weight: 700;
+}
+.resolution-views {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  margin-top: 12px;
+}
+.resolution-views figure {
+  flex: 2 1 180px;
+  max-width: 320px;
+  margin: 0;
+}
+.resolution-views figure[data-thumbnail] { flex: 1 1 115px; max-width: 180px; }
+.resolution-views figcaption {
+  margin: 4px 0;
+  font-size: 13px;
+  color: var(--mut);
+}
+.resolution-frame {
+  position: relative;
+  background: var(--panel2);
+  outline: 1px solid var(--line);
+  overflow: hidden;
+}
+.resolution-paper {
+  position: absolute;
+  overflow: hidden;
+  display: grid;
+  align-content: space-around;
+  padding: 4%;
+  line-height: 1.25;
+  color: #17223b;
+  background: #eef3fa;
+  font-size: 13px;
+}
+.resolution-paper span {
+  width: 100%;
+  border-bottom: 1px solid #637490;
+  padding-block: 4px;
+}
+.resolution-paper i, .vq-boundary i {
+  position: absolute;
+  top: 65%;
+  width: 12px;
+  height: 12px;
+  background: #ae5400;
+  border: 2px solid white;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+.resolution-grid {
+  position: absolute;
+  inset: 0;
+  display: grid;
+}
+.resolution-grid div { border: 1px dashed #56627a; }
+.resolution-grid .selected { border: 3px solid #ae5400; }
+.vq-boundary {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  padding: 14px 9px 23px;
+  background: var(--panel2);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.vq-boundary::before {
+  content: "";
+  position: absolute;
+  inset: 0 50% 0 auto;
+  border-left: 2px dashed var(--mut);
+}
