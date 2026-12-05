@@ -1,5 +1,96 @@
 [
   {
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "date": "Sat, 05 Dec 2026 20:22:40 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
+    "summary": "In a joint statement, OpenAI and Anthropic have officially confirmed for the first time that their unreleased models found vulnerabilities in parts of internet encryption. What's new is a concrete deadline: both plan to transition their own systems to NIST post-quantum standards by mid-2027. Which algorithms are affec…",
+    "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
+    "date": "Sat, 05 Dec 2026 20:04:56 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
+    "summary": "Freehand gives language models a Bash shell and lets them manage their own memory. In tests with top models from OpenAI, Anthropic, and Google, it beat the developers’ own harnesses in all 11 comparisons at about half the average cost per task. Smaller models scored higher with fixed instructions. The article The \"Bit…",
+    "url": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
+    "date": "Sat, 05 Dec 2026 20:00:14 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+    "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+    "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+    "date": "Sat, 05 Dec 2026 18:51:03 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Jensen Huang does not recall",
+    "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+    "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+    "date": "Sat, 05 Dec 2026 16:45:11 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+    "summary": "Chinese AI developers are increasingly targeting Google’s new Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened safeguards on their latest models, The Information reports. The article Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI…",
+    "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+    "date": "Sat, 05 Dec 2026 16:07:52 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Doordash confirms hackers used AI tools to breach customer data across four countries",
+    "summary": "DoorDash has disclosed a breach in which hackers used AI tools to access user data in the US, Canada, Australia, and New Zealand. Names, email addresses, and delivery addresses were exposed, but payment data was not compromised, the company says. DoorDash plans to expand its own AI-driven vulnerability hunting in resp…",
+    "url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/",
+    "date": "Sat, 05 Dec 2026 15:36:48 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists",
+    "summary": "YouTube will exclude fully AI-generated songs from music subscription payouts going forward, so more money goes to human artists. A new tool also detects AI copies of participating artists' singing voices. Universal Music executive Michael Nash welcomes the move, saying fans buy subscriptions for the artists, not for…",
+    "url": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/",
+    "date": "Sat, 05 Dec 2026 14:01:59 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
+    "summary": "As OpenAI and Anthropic debate shared limits on increasingly powerful AI models, Anthropic has followed OpenAI in publishing its internal pretraining loss curve. It cautions that the metric alone can’t capture overall progress. The article Rival AI labs Anthropic and OpenAI are working together to figure out when new…",
+    "url": "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/",
+    "date": "Sat, 05 Dec 2026 13:32:45 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
+    "summary": "Chinese AI company Minimax released M4, a new AI model for text and images that matches Kimi K3.1 Pro in benchmarks at less than half the cost, and it runs on Huawei chips. The article Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half appeared first on The Decode…",
+    "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
+    "date": "Sat, 05 Dec 2026 13:10:04 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption",
+    "summary": "Martin Shkreli claims OpenAI reported a proof of P=BQP to US intelligence agencies, a result that could call the security of crypto markets into question. OpenAI researchers Dan Roberts and Mark Chen immediately denied the claim. The unsubstantiated rumors alone could put further pressure on an already battered Bitcoi…",
+    "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/",
+    "date": "Sat, 05 Dec 2026 10:50:03 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
+    "summary": "The UK AI Security Institute spent five months building its toughest simulated network yet. OpenAI’s GPT-6 Astra and GPT-6.2 Astra each breached it on the first try without human help. GPT-6.2 Astra succeeded in all 12 runs. Its fastest took just over five hours and cost about $50. GPT-5.6 Sol failed every time. The a…",
+    "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
+    "date": "Sat, 05 Dec 2026 10:29:04 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
+    "summary": "Anthropic refuses to give the UK Parliament an unredacted version of the METR safety report on AI acceleration, citing trade secrets that could benefit competitors. Committee chair Liam Byrne is requesting the report again on a confidential basis and sees the dispute as evidence that new AI safety laws are needed. The…",
+    "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
+    "date": "Sat, 05 Dec 2026 10:12:38 +0000",
+    "source": "The Decoder"
+  },
+  {
     "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
     "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
     "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
@@ -28,46 +119,11 @@
     "source": "TechCrunch AI"
   },
   {
-    "title": "World's wealthiest investors are putting AI at the center of their riskiest future bets",
-    "summary": "According to the UBS Billionaire Ambitions Report, global billionaire wealth rose nearly 25 percent to a record $19.7 trillion. 440 so-called \"moonshot\" billionaires are investing nearly 40 percent of their capital in AI. Their wealth is growing twice as fast as that of billionaires overall, and nearly three-quarters…",
-    "url": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/",
-    "date": "Fri, 04 Dec 2026 19:11:44 +0000",
-    "source": "The Decoder"
-  },
-  {
     "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
     "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
     "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
     "date": "Fri, 04 Dec 2026 18:52:15 +0000",
     "source": "TechCrunch AI"
-  },
-  {
-    "title": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
-    "summary": "Black Forest Labs says FLUX 3.1 Image can generate or edit a 1-megapixel image in three seconds and handle up to 16 megapixels in under 15 seconds. Its two modes start at 1.5 cents per 1-megapixel image. Advertisers can use masks for targeted edits and keep people looking consistent across images. The article Black Fo…",
-    "url": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
-    "date": "Fri, 04 Dec 2026 17:56:52 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
-    "summary": "Hugging Face's fall report puts open models two to five months behind proprietary rivals on benchmarks. Three of the platform's five most-liked models now come from China, with Alibaba's Qwen3.8-27B in first place. Coding agents created one in seven new repositories in September, and robotics dataset uploads are runni…",
-    "url": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/",
-    "date": "Fri, 04 Dec 2026 17:12:56 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China",
-    "summary": "At the Paris Tech Creators Summit, the EU and eight companies, including ASML, SAP, Siemens, and Mistral, announced eight chip and industrial AI projects. One, an industry-funded chipmaker, expects its first designs by 2028. Funding remains undisclosed, but participants project up to €150 billion in added annual outpu…",
-    "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
-    "date": "Fri, 04 Dec 2026 17:01:32 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them",
-    "summary": "AI-generated code will replace insecure human-written code within five to six years and restore stability to cybersecurity, Gates says. But until then, humanity has a problem. The article Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them appeared first o…",
-    "url": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/",
-    "date": "Fri, 04 Dec 2026 15:18:53 +0000",
-    "source": "The Decoder"
   },
   {
     "title": "The biggest obstacle to runaway AI is paying for compute",
@@ -77,66 +133,10 @@
     "source": "TechCrunch AI"
   },
   {
-    "title": "Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings",
-    "summary": "Starting March 15, 2027, Chrome plans to stop trusting certificate chains that use ECDSA P-256 keys in a root or intermediate certificate. Visitors to affected sites will see a full-page warning. Google says the change will speed up the shift to post-quantum cryptography. The NSA, CISA, and Germany’s BSI have warned t…",
-    "url": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/",
-    "date": "Fri, 04 Dec 2026 12:21:26 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform",
-    "summary": "Meta will block unlabeled, photorealistic AI content on Instagram from recommendations and is expanding its labeling requirement to AI-generated images. Repeat offenders will have their entire profile removed from recommendations. Meta acknowledges, however, that its own detection technology is error-prone. The articl…",
-    "url": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/",
-    "date": "Fri, 04 Dec 2026 11:38:39 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Confidential Anthropic and OpenAI research prompted the call to move to post-quantum cryptography",
-    "summary": "Unpublished research from OpenAI and Anthropic triggered the latest encryption warnings from US agencies, according to the Financial Times. AI could threaten existing cryptography standards sooner than expected. Widely used RSA-2048 hasn't been affected so far, the paper says, but the NSA asked both companies to pause…",
-    "url": "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/",
-    "date": "Fri, 04 Dec 2026 11:27:36 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says",
-    "summary": "OpenAI is missing its internal revenue forecast by nearly 20 percent. Its annualized revenue has stalled at $50 billion, mainly because of GPT-6.2's weak launch. Meanwhile, rival Anthropic raised $81 billion in its IPO. The article OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO…",
-    "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
-    "date": "Fri, 04 Dec 2026 11:23:35 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
-    "summary": "Qwen has released Qwen4-35B-A3B, an open language model with image processing that uses the flagship Qwen4-Max architecture with only 3 billion of its 35 billion parameters active. According to Artificial Analysis, it's the smartest model under 150 billion parameters and costs $0.55 per task, about 6 times less than Q…",
-    "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
-    "date": "Fri, 04 Dec 2026 10:17:36 +0000",
-    "source": "The Decoder"
-  },
-  {
     "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
     "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
     "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
     "date": "Fri, 04 Dec 2026 00:35:52 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-    "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
-    "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-    "date": "Fri, 04 Dec 2026 00:14:12 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-    "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-    "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-    "date": "Thu, 03 Dec 2026 22:22:38 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "The most important indicator in AI hasn’t turned red yet",
-    "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-    "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-    "date": "Thu, 03 Dec 2026 19:59:55 +0000",
     "source": "TechCrunch AI"
   },
   {
