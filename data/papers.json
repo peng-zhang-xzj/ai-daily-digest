@@ -8,7 +8,7 @@
       "Tonghan Wang",
       "Xiaoce Wang"
     ],
-    "upvotes": 243,
+    "upvotes": 265,
     "url": "https://huggingface.co/papers/2611.41659",
     "arxiv": "https://arxiv.org/abs/2611.41659",
     "alphaxiv": "https://www.alphaxiv.org/abs/2611.41659",
@@ -22,7 +22,7 @@
       "Haodong Wang",
       "Haojian Huang"
     ],
-    "upvotes": 231,
+    "upvotes": 232,
     "url": "https://huggingface.co/papers/2612.00725",
     "arxiv": "https://arxiv.org/abs/2612.00725",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.00725",
@@ -42,36 +42,6 @@
     "arxiv": "https://arxiv.org/abs/2612.04362",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.04362",
     "date": "2026-12-03"
-  },
-  {
-    "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
-    "summary": "A general-purpose agent harness that gives models a shell, memory, and a meter while minimizing preset decisions outperforms first-party and other harnesses across domains and frontier models, especially as models grow stronger.",
-    "authors": [
-      "Zezi Zeng",
-      "Yuke Zhao",
-      "Muzhao Tian",
-      "Yifan Yang"
-    ],
-    "upvotes": 176,
-    "url": "https://huggingface.co/papers/2612.02442",
-    "arxiv": "https://arxiv.org/abs/2612.02442",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.02442",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
-    "summary": "Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a video contains and how it unfolds are increasingly specified upstream -- through detailed prompts, reference images and c…",
-    "authors": [
-      "Xinye Li",
-      "Liuzhou Zhang",
-      "Te Sun",
-      "Shipeng Luo"
-    ],
-    "upvotes": 123,
-    "url": "https://huggingface.co/papers/2612.02428",
-    "arxiv": "https://arxiv.org/abs/2612.02428",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.02428",
-    "date": "2026-12-02"
   },
   {
     "title": "Recurloop Transformer: Superposition Across Depth and Tokens",
@@ -104,19 +74,19 @@
     "date": "2026-12-03"
   },
   {
-    "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
-    "summary": "A framework organizes environment evolution around traceable training targets to enable data-centric recursive self-improvement for tool-using agents, improving target model performance on several benchmarks.",
+    "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
+    "summary": "Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario implies at that location, and where and from what height to observe it. A flood spreading across a district is best seen from above; a tree falling onto a street, from the ground. A recent real-city…",
     "authors": [
-      "Zisu Huang",
-      "Zicong Zhang",
-      "Jingwen Xu",
-      "Rui Wang"
+      "Geon Yeong Park",
+      "Gayoung Lee",
+      "Jungho Lee",
+      "Minhyeok Heo"
     ],
-    "upvotes": 95,
-    "url": "https://huggingface.co/papers/2611.41901",
-    "arxiv": "https://arxiv.org/abs/2611.41901",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2611.41901",
-    "date": "2026-12-02"
+    "upvotes": 86,
+    "url": "https://huggingface.co/papers/2612.05086",
+    "arxiv": "https://arxiv.org/abs/2612.05086",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.05086",
+    "date": "2026-12-04"
   },
   {
     "title": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
@@ -132,36 +102,6 @@
     "arxiv": "https://arxiv.org/abs/2612.01618",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.01618",
     "date": "2026-12-03"
-  },
-  {
-    "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
-    "summary": "Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario implies at that location, and where and from what height to observe it. A flood spreading across a district is best seen from above; a tree falling onto a street, from the ground. A recent real-city…",
-    "authors": [
-      "Geon Yeong Park",
-      "Gayoung Lee",
-      "Jungho Lee",
-      "Minhyeok Heo"
-    ],
-    "upvotes": 83,
-    "url": "https://huggingface.co/papers/2612.05086",
-    "arxiv": "https://arxiv.org/abs/2612.05086",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.05086",
-    "date": "2026-12-04"
-  },
-  {
-    "title": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
-    "summary": "EvalOpt evolves task evaluators from human feedback with fixed base-model weights, using disagreement-based preference mining and depth-first search to better align evaluations with human preferences on open-ended outputs.",
-    "authors": [
-      "Muzhao Tian",
-      "Anzhe Cheng",
-      "Zezi Zeng",
-      "Yifan Yang"
-    ],
-    "upvotes": 70,
-    "url": "https://huggingface.co/papers/2612.02431",
-    "arxiv": "https://arxiv.org/abs/2612.02431",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.02431",
-    "date": "2026-12-02"
   },
   {
     "title": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
@@ -187,7 +127,7 @@
       "Abhishek Badki",
       "Hang Su"
     ],
-    "upvotes": 67,
+    "upvotes": 69,
     "url": "https://huggingface.co/papers/2612.06322",
     "arxiv": "https://arxiv.org/abs/2612.06322",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.06322",
@@ -209,21 +149,6 @@
     "date": "2026-12-03"
   },
   {
-    "title": "Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation",
-    "summary": "Sage-Interaction is an interaction omni-model that supports real-time full-duplex conversation while asynchronously delegating longer tasks to a backend, trained with a role-playing multi-agent system and asymmetric audio-video supervision.",
-    "authors": [
-      "Luxin Xu",
-      "Zhiqiu Zhang",
-      "Song Dai",
-      "Futing Wang"
-    ],
-    "upvotes": 59,
-    "url": "https://huggingface.co/papers/2612.02084",
-    "arxiv": "https://arxiv.org/abs/2612.02084",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.02084",
-    "date": "2026-12-02"
-  },
-  {
     "title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
     "summary": "A new full-cycle game-production benchmark evaluates large language models and multimodal generative systems across construction, asset generation, and playtesting, showing that current models cannot reliably produce complete complex games.",
     "authors": [
@@ -239,36 +164,6 @@
     "date": "2026-12-03"
   },
   {
-    "title": "VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation",
-    "summary": "Verifying generated 3D scene programs through a unified 4D state enables reliable self-improvement of an LLM director for realistic code-to-video generation.",
-    "authors": [
-      "Cheng Chen",
-      "Yi Tan",
-      "Tianrun Chen",
-      "Qi Guo"
-    ],
-    "upvotes": 55,
-    "url": "https://huggingface.co/papers/2611.38151",
-    "arxiv": "https://arxiv.org/abs/2611.38151",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2611.38151",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
-    "summary": "Sage-Med-Harness assembles and verifies reusable medical AI agents from a standardized component ecosystem and relation graph, enabling strong performance on viral genomics and pathology tasks.",
-    "authors": [
-      "Jiashi Lin",
-      "Jianghan Shen",
-      "Chenyu Wang",
-      "Jie Huang"
-    ],
-    "upvotes": 53,
-    "url": "https://huggingface.co/papers/2612.02356",
-    "arxiv": "https://arxiv.org/abs/2612.02356",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.02356",
-    "date": "2026-12-02"
-  },
-  {
     "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
     "summary": "We introduce Neso, a family of open-weight robot-use agent (RUA) with 4B and 27B variants for closed-loop robot manipulation. Both models issue end-effector commands directly from task instructions, visual observa- tions, and robot state. We train Neso-27B through simulated interaction on LIBERO-Spatial tasks, without…",
     "authors": [
@@ -277,7 +172,7 @@
       "Zesen Cheng",
       "Pengchong Qiao"
     ],
-    "upvotes": 47,
+    "upvotes": 48,
     "url": "https://huggingface.co/papers/2612.02557",
     "arxiv": "https://arxiv.org/abs/2612.02557",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.02557",
@@ -329,21 +224,6 @@
     "date": "2026-12-03"
   },
   {
-    "title": "CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models",
-    "summary": "A reinforcement learning post-training framework with spatial and long-horizon consistency rewards improves interactive video world models' scene preservation across viewpoint changes and revisits, supported by new benchmarks.",
-    "authors": [
-      "Junyuan Xiao",
-      "Yawen Shao",
-      "Siyu Ren",
-      "Xin Zhou"
-    ],
-    "upvotes": 39,
-    "url": "https://huggingface.co/papers/2612.02452",
-    "arxiv": "https://arxiv.org/abs/2612.02452",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.02452",
-    "date": "2026-12-02"
-  },
-  {
     "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
     "summary": "AnyFlow 2.0 uses distributional trajectory regression to jointly apply trajectory and distribution supervision on the same on-policy student states, improving diversity and stability in few-step diffusion distillation and achieving state-of-the-art data-free distillation across image, video, and omnimodal models.",
     "authors": [
@@ -352,7 +232,7 @@
       "Yiren Song",
       "Junyi Wu"
     ],
-    "upvotes": 38,
+    "upvotes": 39,
     "url": "https://huggingface.co/papers/2612.05524",
     "arxiv": "https://arxiv.org/abs/2612.05524",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.05524",
@@ -382,7 +262,7 @@
       "Zaijia Yang",
       "Lu Shi"
     ],
-    "upvotes": 37,
+    "upvotes": 38,
     "url": "https://huggingface.co/papers/2612.03411",
     "arxiv": "https://arxiv.org/abs/2612.03411",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.03411",
@@ -404,36 +284,6 @@
     "date": "2026-12-03"
   },
   {
-    "title": "EZCAM: Data, Benchmark, and Policy for Embodied Photography",
-    "summary": "Photography represents one of the largest consumer markets worldwide. However, capturing compelling photographs has long relied on human judgment to actively adjust 3D viewpoints and framing, giving rise to professional photographers. We introduce Embodied Photography, which delegates this decision-making processtoAI:…",
-    "authors": [
-      "Guanzhou Lan",
-      "Xukun Qin",
-      "Pingrui Zhang",
-      "Yuqi Yang"
-    ],
-    "upvotes": 33,
-    "url": "https://huggingface.co/papers/2611.40699",
-    "arxiv": "https://arxiv.org/abs/2611.40699",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2611.40699",
-    "date": "2026-12-02"
-  },
-  {
-    "title": "LIFE-VLR: Revisiting Formation, Evolution, and Readout in Visual Latent Reasoning",
-    "summary": "Visual latent reasoning uses continuous hidden states as intermediate representations and has shown promising gains on multimodal tasks. However, existing systems rely on untested assumptions about where latent states should be extracted, whether they need to change across steps, and what information the model can uti…",
-    "authors": [
-      "Hangui Lin",
-      "Yan Shu",
-      "Zequn Yang",
-      "Xuanming Shang"
-    ],
-    "upvotes": 33,
-    "url": "https://huggingface.co/papers/2611.39353",
-    "arxiv": "https://arxiv.org/abs/2611.39353",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2611.39353",
-    "date": "2026-12-02"
-  },
-  {
     "title": "Grounded Policy Learning for Computer Use Agents",
     "summary": "Grounded Policy Learning uses reinforcement learning with counterfactual screen pairs to make computer-use agents ground their actions in the current screen, improving task success and screen sensitivity.",
     "authors": [
@@ -449,21 +299,6 @@
     "date": "2026-12-04"
   },
   {
-    "title": "LeanWAM: Lean Imagination for Efficient World Action Model Training",
-    "summary": "World action models (WAMs) typically leverage pretrained video generation backbones to couple robot action prediction with future visual dynamics modeling, enabling policies to anticipate how the environment may evolve. Although WAMs differ in how predicted futures are used at inference, future visual prediction remai…",
-    "authors": [
-      "Ruonan Yu",
-      "Junyi Hu",
-      "Zigeng Chen",
-      "Zhenxiong Tan"
-    ],
-    "upvotes": 32,
-    "url": "https://huggingface.co/papers/2612.02077",
-    "arxiv": "https://arxiv.org/abs/2612.02077",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.02077",
-    "date": "2026-12-02"
-  },
-  {
     "title": "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research",
     "summary": "Large language models (LLMs) now make superhuman progress in fields with reliable verification, like mathematics and theoretical computer science. In empirical machine learning (ML), LLMs have not yet made such a breakthrough, because the field lacks trustworthy verification of progress. Benchmarks for AI-driven ML re…",
     "authors": [
@@ -477,21 +312,6 @@
     "arxiv": "https://arxiv.org/abs/2612.03329",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.03329",
     "date": "2026-12-03"
-  },
-  {
-    "title": "MemJev: Training Jev for Hierarchical Action Policy with Recurrent Visual Memory",
-    "summary": "History-dependent embodied tasks require robots to remember past observations when choosing the next subgoal and target object. Once such a decision is made, a pretrained action policy can execute it from the current observation without retraining. The remaining challenge is to maintain and efficiently query a compact…",
-    "authors": [
-      "Jangho Park",
-      "Beomsu Kim",
-      "Gihyun Kwon",
-      "Jong Chul Ye"
-    ],
-    "upvotes": 30,
-    "url": "https://huggingface.co/papers/2611.35688",
-    "arxiv": "https://arxiv.org/abs/2611.35688",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2611.35688",
-    "date": "2026-12-02"
   },
   {
     "title": "WBench-Long: Benchmarking Interactive World Models from Minute to Hour",
@@ -538,21 +358,6 @@
     "date": "2026-12-04"
   },
   {
-    "title": "DominoPlanner: Making Physical Dynamics Programmable in Video Generation",
-    "summary": "DominoPlanner composes code tools into executable plans and routes verified controls into frozen video generators, using supervised finetuning and reinforcement learning to improve physically grounded video generation and causal consistency.",
-    "authors": [
-      "Jinfa Huang",
-      "Yusheng Xie",
-      "Yipeng Gao",
-      "Junzhe Sun"
-    ],
-    "upvotes": 26,
-    "url": "https://huggingface.co/papers/2612.02403",
-    "arxiv": "https://arxiv.org/abs/2612.02403",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.02403",
-    "date": "2026-12-02"
-  },
-  {
     "title": "Rethinking Active Perception with Passive VLMs",
     "summary": "Pretrained vision-language models can actively explore to gather missing visual evidence, select actions, and decide when to answer, achieving near oracle-view accuracy without additional active perception training.",
     "authors": [
@@ -582,18 +387,210 @@
     "date": "2026-12-03"
   },
   {
-    "title": "Zero-Data On-Policy Self-Evolution of Large Language Models",
-    "summary": "On-policy self-distillation (OPSD) pairs training problems with privileged information to supervise a model's own rollouts. The learning value of each pair depends on the current model, making effective pairs difficult to curate. We introduce On-Policy Self-Evolution (OPSE), a zero-data method in which the model acts…",
+    "title": "JeVLM: System 1.5 Made Easy for VLMs",
+    "summary": "A single frozen vision-language model can interleave fast intuitive decisions with deliberate chain-of-thought reasoning to match stronger reasoning methods while substantially reducing computation.",
     "authors": [
-      "Jiashuo Sun",
-      "Xueqiang Xu",
-      "Hao Zhang",
-      "Chengsong Huang"
+      "Shihua Zhang",
+      "Haiquan Lu",
+      "Xinchao Wang"
     ],
-    "upvotes": 25,
-    "url": "https://huggingface.co/papers/2612.00577",
-    "arxiv": "https://arxiv.org/abs/2612.00577",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.00577",
-    "date": "2026-12-02"
+    "upvotes": 24,
+    "url": "https://huggingface.co/papers/2612.04177",
+    "arxiv": "https://arxiv.org/abs/2612.04177",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.04177",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
+    "summary": "A training-free role-aware acceleration framework reduces computation for video editing by separately optimizing source and target token processing, improving quality-compute trade-offs up to 10x FLOPs reduction.",
+    "authors": [
+      "Hao Phung",
+      "Matan Levy",
+      "Kfir Aberman",
+      "Hadar Averbuch-Elor"
+    ],
+    "upvotes": 23,
+    "url": "https://huggingface.co/papers/2612.06310",
+    "arxiv": "https://arxiv.org/abs/2612.06310",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.06310",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
+    "summary": "A new benchmark shows that frontier coding agents can predict protein structures reasonably well when allowed to use sequence and structure databases, but accuracy drops sharply without them and their ability to choose between attempts is barely better than chance.",
+    "authors": [
+      "Tong Zheng",
+      "Yanshuo Chen",
+      "Xidong Wu",
+      "Zheng Zhang"
+    ],
+    "upvotes": 23,
+    "url": "https://huggingface.co/papers/2612.05675",
+    "arxiv": "https://arxiv.org/abs/2612.05675",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.05675",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "AirViewCars: Aerial Views for Active Fine-Grained Vehicle Recognition",
+    "summary": "A multi-view drone dataset and reinforcement learning framework enable active viewpoint selection to improve fine-grained vehicle recognition under limited observation budgets.",
+    "authors": [
+      "Lan Luo",
+      "Haojia Wei",
+      "Jue Chen",
+      "Ziqi Ye"
+    ],
+    "upvotes": 22,
+    "url": "https://huggingface.co/papers/2612.05439",
+    "arxiv": "https://arxiv.org/abs/2612.05439",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.05439",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+    "summary": "The next frontier for interactive world models is not visual realism, but worlds whose physical consequences can be relied upon - governed by an unbroken Chain of Causation (CoC) in which every action alters scene state and shapes what follows. We present ABot-World-0.5, pairing Iris-5B for action-conditioned video wi…",
+    "authors": [
+      "Fan Jiang",
+      "Zhaoxu Sun",
+      "Mengchao Wang",
+      "Ziyu Zhu"
+    ],
+    "upvotes": 21,
+    "url": "https://huggingface.co/papers/2612.05986",
+    "arxiv": "https://arxiv.org/abs/2612.05986",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.05986",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
+    "summary": "Long-horizon reinforcement learning (RL) for Deep Research agents is challenging to scale. Repeated live web search API calls make long rollouts slow and costly, and synthesizing realistic tasks beyond entity-centric web questions remains difficult. Inspired by automatic environment construction for coding agents, we…",
+    "authors": [
+      "Zijian Chen",
+      "Gonçalo Faria",
+      "Jingming Zhuo",
+      "Rulin Shao"
+    ],
+    "upvotes": 21,
+    "url": "https://huggingface.co/papers/2612.02821",
+    "arxiv": "https://arxiv.org/abs/2612.02821",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.02821",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction",
+    "summary": "Feed-forward reconstruction of urban driving scenes must aggregate synchronized multi-camera observations over long temporal horizons while preserving moving traffic participants. Existing methods often rely on global cross-view attention, whose quadratic cost becomes prohibitive for long driving clips. We present TTT…",
+    "authors": [
+      "Duochao Shi",
+      "Weijie Wang",
+      "Donny Y. Chen",
+      "Huanyi Zheng"
+    ],
+    "upvotes": 17,
+    "url": "https://huggingface.co/papers/2612.04347",
+    "arxiv": "https://arxiv.org/abs/2612.04347",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.04347",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "EvoMA: Evolving Entity Memory Agent for Consistent Long Video Generation",
+    "summary": "Consistent long video generation requires preserving entity identity while tracking evolving states. Existing planning-based methods typically predefine entity-state trajectories and visual references, which can diverge from the actual content of generated clips and continuing user inputs. We introduce EvoMA, an Evolv…",
+    "authors": [
+      "Yifei Jia",
+      "Pengjun Fang",
+      "Yazhou Xing",
+      "Jingyi Fa"
+    ],
+    "upvotes": 16,
+    "url": "https://huggingface.co/papers/2612.00098",
+    "arxiv": "https://arxiv.org/abs/2612.00098",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.00098",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing",
+    "summary": "PaddleOCR-VL-1.8 keeps the two-stage design and the 0.9B recognition model of the PaddleOCR-VL series and targets the errors that remain: layout mistakes on photographed and deformed pages, and long-tail content the recognizer rarely sees. Its new layout model, PP-DocLayoutV4, predicts quadrilateral boxes, estimates p…",
+    "authors": [
+      "Cheng Cui",
+      "Zhichao Liu",
+      "Yubo Zhang",
+      "Mengjie Wang"
+    ],
+    "upvotes": 15,
+    "url": "https://huggingface.co/papers/2612.04209",
+    "arxiv": "https://arxiv.org/abs/2612.04209",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.04209",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "Compatible Multimodal Continual Learning Across Model Upgrades",
+    "summary": "A continual learning method stores task-specific bequests of retrieved images, generated questions, and model answers so that a new base model can replace an old one without original data, retain skills, and outperform the unadapted model.",
+    "authors": [
+      "Marco Garosi",
+      "Niccolò Biondi",
+      "Tatiana Tommasi",
+      "Massimiliano Mancini"
+    ],
+    "upvotes": 14,
+    "url": "https://huggingface.co/papers/2612.05233",
+    "arxiv": "https://arxiv.org/abs/2612.05233",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.05233",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "GameSWE: Evaluating Coding Agents in Live Game Runtimes",
+    "summary": "Coding agents are increasingly evaluated on repository-level tasks, where a change is judged by the repository's own tests. Yet much software runs inside a live host program, where correctness depends on runtime state, lifecycle events, and third-party components loaded alongside it. We introduce GameSWE, a benchmark…",
+    "authors": [
+      "Hui Shen",
+      "Zhihan Liu",
+      "Xingzhi Li",
+      "Sihan Xu"
+    ],
+    "upvotes": 14,
+    "url": "https://huggingface.co/papers/2611.39516",
+    "arxiv": "https://arxiv.org/abs/2611.39516",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2611.39516",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "KEEP: Dynamic Expert Sparsification for Mixture-of-Experts Models",
+    "summary": "Expert pruning, the process of removing a subset of routed experts from a Mixture-of-Experts (MoE) model, is a popular way to reduce the size of MoE models. However, currently, state-of-the-art methods fail to push beyond the 50% sparsity mark without significant accuracy degradation. Specifically, past this mark, mod…",
+    "authors": [
+      "Maximilian Kleinegger",
+      "Dan Alistarh"
+    ],
+    "upvotes": 14,
+    "url": "https://huggingface.co/papers/2611.36547",
+    "arxiv": "https://arxiv.org/abs/2611.36547",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2611.36547",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "Synchro: Learning a Unified Video World Model with View-Time Autoregression",
+    "summary": "Single-player, multi-player, and source-video-based world exploration share a common challenge in modeling and managing observation context across views and time. We introduce Synchro, a video world model that unifies these settings through view-time autoregression. Synchro generates one video chunk of any view at a t…",
+    "authors": [
+      "Zun Wang",
+      "Yicong Hong",
+      "Chongjian Ge",
+      "Jialu Li"
+    ],
+    "upvotes": 13,
+    "url": "https://huggingface.co/papers/2612.04228",
+    "arxiv": "https://arxiv.org/abs/2612.04228",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.04228",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "WASP: Continual Weight Adaptation for Streaming LLM Personalization",
+    "summary": "A recurrent framework generates personalized LoRA adapters from raw user interactions using a shared hypernetwork, enabling continual streaming personalization with update costs independent of history length.",
+    "authors": [
+      "Linxi Xie",
+      "Chonghua Liao",
+      "Mengxuan Wu",
+      "Guandao Yang"
+    ],
+    "upvotes": 13,
+    "url": "https://huggingface.co/papers/2611.30134",
+    "arxiv": "https://arxiv.org/abs/2611.30134",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2611.30134",
+    "date": "2026-12-03"
   }
 ]
