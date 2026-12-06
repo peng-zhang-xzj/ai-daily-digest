@@ -1,5 +1,82 @@
 [
   {
+    "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+    "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+    "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+    "date": "Sun, 06 Dec 2026 21:42:49 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+    "summary": "This was probably inevitable.",
+    "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+    "date": "Sun, 06 Dec 2026 21:03:40 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+    "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+    "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+    "date": "Sun, 06 Dec 2026 20:29:22 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Why you shouldn't blindly trust AI predictions from Silicon Valley",
+    "summary": "Geoffrey Hinton based his viral 2016 prediction that AI would replace radiologists on one former PhD student who spent most of his time looking at scans and didn't talk to patients. His offhand remark went around the world. It's a good example of why you shouldn't take every prediction from Silicon Valley's AI circles…",
+    "url": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/",
+    "date": "Sun, 06 Dec 2026 17:34:57 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+    "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+    "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+    "date": "Sun, 06 Dec 2026 16:32:36 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Less news coverage pushed Claude users to seek more voting guidance",
+    "summary": "About 10 percent of US conversations on Claude.ai touched on politics on Election Day, the highest share Anthropic had seen during a US election. The less news coverage a race or ballot measure received, the more often people asked Claude for help deciding how to vote. The article Less news coverage pushed Claude user…",
+    "url": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
+    "date": "Sun, 06 Dec 2026 14:01:43 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it",
+    "summary": "The Clay Mathematics Institute calls Anthropic researcher Levent Alpöge’s formally verified proof of the Riemann hypothesis historic but is holding off on awarding the $1 million prize. The institute says mathematicians must also understand and accept the proof. It describes the review process as having an \"unhurried…",
+    "url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
+    "date": "Sun, 06 Dec 2026 13:00:23 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Pangram's own CEO says people trust the AI detector more than they should",
+    "summary": "Even Pangram CEO Max Spero says the detector isn't perfectly accurate. Its weakest spot is mixed human-AI writing, where it got the classification right only 65 percent of the time in the company's own tests. That's a problem, because mixed writing is likely how most people use AI. The article Pangram's own CEO says p…",
+    "url": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/",
+    "date": "Sun, 06 Dec 2026 11:44:43 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "AI models may be building Plato's vision of one shared factual world",
+    "summary": "Stanford researchers transferred internal signals between 12 language models from eight families without retraining them. A simple mathematical transformation let one model use another's lookup keys and even regain access to facts it had stored. The findings support the hypothesis that all the models tested share a co…",
+    "url": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
+    "date": "Sun, 06 Dec 2026 11:10:17 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
+    "summary": "An OpenAI AI model reportedly disproved the generalized Poincaré conjecture, another Millennium Prize Problem. One proof approach has already been verified in the formal language Lean. Anthropic researcher Levent Alpöge appears to have reached similar results. The article An OpenAI model could close a chapter in mathe…",
+    "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+    "date": "Sun, 06 Dec 2026 09:57:43 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
+    "summary": "Ai2 trained its DR Tulu 2 research agent in a search environment that cost $17.52 to build instead of paying for a commercial search API. With just 4 billion parameters, the agent beat larger open rivals on nine of 10 tests and finished just behind Qwen3.5-397B, a model 100 times its size. The article A fake mini-inte…",
+    "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+    "date": "Sun, 06 Dec 2026 09:47:05 +0000",
+    "source": "The Decoder"
+  },
+  {
     "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
     "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
     "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
@@ -42,55 +119,6 @@
     "source": "The Decoder"
   },
   {
-    "title": "Doordash confirms hackers used AI tools to breach customer data across four countries",
-    "summary": "DoorDash has disclosed a breach in which hackers used AI tools to access user data in the US, Canada, Australia, and New Zealand. Names, email addresses, and delivery addresses were exposed, but payment data was not compromised, the company says. DoorDash plans to expand its own AI-driven vulnerability hunting in resp…",
-    "url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/",
-    "date": "Sat, 05 Dec 2026 15:36:48 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists",
-    "summary": "YouTube will exclude fully AI-generated songs from music subscription payouts going forward, so more money goes to human artists. A new tool also detects AI copies of participating artists' singing voices. Universal Music executive Michael Nash welcomes the move, saying fans buy subscriptions for the artists, not for…",
-    "url": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/",
-    "date": "Sat, 05 Dec 2026 14:01:59 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
-    "summary": "As OpenAI and Anthropic debate shared limits on increasingly powerful AI models, Anthropic has followed OpenAI in publishing its internal pretraining loss curve. It cautions that the metric alone can’t capture overall progress. The article Rival AI labs Anthropic and OpenAI are working together to figure out when new…",
-    "url": "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/",
-    "date": "Sat, 05 Dec 2026 13:32:45 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
-    "summary": "Chinese AI company Minimax released M4, a new AI model for text and images that matches Kimi K3.1 Pro in benchmarks at less than half the cost, and it runs on Huawei chips. The article Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half appeared first on The Decode…",
-    "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
-    "date": "Sat, 05 Dec 2026 13:10:04 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption",
-    "summary": "Martin Shkreli claims OpenAI reported a proof of P=BQP to US intelligence agencies, a result that could call the security of crypto markets into question. OpenAI researchers Dan Roberts and Mark Chen immediately denied the claim. The unsubstantiated rumors alone could put further pressure on an already battered Bitcoi…",
-    "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/",
-    "date": "Sat, 05 Dec 2026 10:50:03 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
-    "summary": "The UK AI Security Institute spent five months building its toughest simulated network yet. OpenAI’s GPT-6 Astra and GPT-6.2 Astra each breached it on the first try without human help. GPT-6.2 Astra succeeded in all 12 runs. Its fastest took just over five hours and cost about $50. GPT-5.6 Sol failed every time. The a…",
-    "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
-    "date": "Sat, 05 Dec 2026 10:29:04 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
-    "summary": "Anthropic refuses to give the UK Parliament an unredacted version of the METR safety report on AI acceleration, citing trade secrets that could benefit competitors. Committee chair Liam Byrne is requesting the report again on a confidential basis and sees the dispute as evidence that new AI safety laws are needed. The…",
-    "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
-    "date": "Sat, 05 Dec 2026 10:12:38 +0000",
-    "source": "The Decoder"
-  },
-  {
     "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
     "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
     "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
@@ -109,34 +137,6 @@
     "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
     "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
     "date": "Fri, 04 Dec 2026 22:07:35 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-    "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-    "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-    "date": "Fri, 04 Dec 2026 21:02:42 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-    "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
-    "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-    "date": "Fri, 04 Dec 2026 18:52:15 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "The biggest obstacle to runaway AI is paying for compute",
-    "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-    "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-    "date": "Fri, 04 Dec 2026 13:00:00 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-    "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-    "date": "Fri, 04 Dec 2026 00:35:52 +0000",
     "source": "TechCrunch AI"
   },
   {
