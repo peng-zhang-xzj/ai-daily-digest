@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-07T22:00:20.102581+00:00",
+  "updated_at": "2026-12-08T06:41:31.970387+00:00",
   "sources": {
     "papers": {
-      "count": 0,
+      "count": 40,
       "error": null
     },
     "news": {
@@ -10,8 +10,8 @@
       "error": null
     },
     "batch": {
-      "count": 6,
-      "error": null
+      "count": 0,
+      "error": "HTTP Error 401: Unauthorized"
     }
   }
 }
