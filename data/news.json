@@ -1,17 +1,129 @@
 [
   {
-    "title": "Instinct and DoorDash team up for agent-led deliveries",
-    "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
-    "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-    "date": "Mon, 07 Dec 2026 23:21:34 +0000",
+    "title": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory",
+    "summary": "Anthropic now bars the use of Claude for cryptanalysis after reports that AI models found a weakness in widely used internet encryption. It warns that its filters could also block number theory research. Meanwhile, Anthropic mathematician Levent Alpöge has announced more AI-assisted proofs, calling the result of his w…",
+    "url": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/",
+    "date": "Tue, 08 Dec 2026 21:03:07 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+    "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+    "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+    "date": "Tue, 08 Dec 2026 20:32:13 +0000",
     "source": "TechCrunch AI"
   },
   {
-    "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-    "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-    "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-    "date": "Mon, 07 Dec 2026 21:23:35 +0000",
+    "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+    "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+    "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+    "date": "Tue, 08 Dec 2026 20:08:46 +0000",
     "source": "TechCrunch AI"
+  },
+  {
+    "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+    "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+    "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+    "date": "Tue, 08 Dec 2026 19:45:07 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Google takes aim at Photoshop with its new Nano Banana 3 image model",
+    "summary": "Google is releasing Nano Banana 3, an image model that splits finished images into as many as six layers and exports editable SVG files. It supports native transparency and resolutions up to 8K. The model is rolling out worldwide across all Google services, as well as in Adobe Firefly, Figma Weave, and other image too…",
+    "url": "https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model/",
+    "date": "Tue, 08 Dec 2026 19:18:26 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+    "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+    "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+    "date": "Tue, 08 Dec 2026 18:04:02 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+    "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+    "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+    "date": "Tue, 08 Dec 2026 18:00:00 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+    "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
+    "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+    "date": "Tue, 08 Dec 2026 17:00:38 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+    "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
+    "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+    "date": "Tue, 08 Dec 2026 17:00:00 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+    "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Toda…",
+    "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+    "date": "Tue, 08 Dec 2026 17:00:00 +0000",
+    "source": "MIT Tech Review"
+  },
+  {
+    "title": "Nori launches an AI agent to help families manage their everyday lives",
+    "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+    "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+    "date": "Tue, 08 Dec 2026 16:00:00 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+    "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+    "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+    "date": "Tue, 08 Dec 2026 16:00:00 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Nvidia keeps finding out about chip diversion from journalists",
+    "summary": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
+    "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+    "date": "Tue, 08 Dec 2026 15:47:40 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
+    "summary": "Anthropic has published a practical guide to taking AI agents into production, based on its work with customers. Building a prototype takes a few days, but most of the effort goes into system access, security reviews, and approvals. The company recommends a five-phase process and says teams should first check whether…",
+    "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
+    "date": "Tue, 08 Dec 2026 13:11:17 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive",
+    "summary": "Harvard geneticist David Sinclair says longevity research is having its \"ChatGPT moment.\" Using AI, his lab screened 65 billion virtual molecules for rejuvenation compounds in just a few weeks instead of 160 years. But Sinclair is a controversial figure among his peers and has deep financial ties to the industry. The…",
+    "url": "https://the-decoder.com/ai-is-turning-the-search-for-anti-aging-pills-into-a-faster-cheaper-race-though-proof-remains-elusive/",
+    "date": "Tue, 08 Dec 2026 12:59:58 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "AI systems raise more money and collect more signatures than seasoned pros",
+    "summary": "The UK's AI Security Institute reviewed two years of research on AI influence involving more than 80,000 participants. Language models outperformed world champion debaters and professional fundraisers, and a 10-minute AI conversation doubled the share of people who signed a petition. In some cases, the models' edge ca…",
+    "url": "https://the-decoder.com/ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros/",
+    "date": "Tue, 08 Dec 2026 12:07:50 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "A Chinese policy voice wants Europe to see American AI dominance, not Chinese overcapacity, as the real threat",
+    "summary": "Chinese analyst Victor Gao sees open-source AI as the key weapon against American technology dominance. Countries that hand control of their AI to foreign players risk losing both sovereignty and cultural identity. Gao also took sharp aim at Germany's energy policy and warned that the US AI bubble could be headed for…",
+    "url": "https://the-decoder.com/a-chinese-policy-voice-wants-europe-to-see-american-ai-dominance-not-chinese-overcapacity-as-the-real-threat/",
+    "date": "Tue, 08 Dec 2026 12:00:06 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Suno wants to label AI music by human effort but won't explain how it measures creativity",
+    "summary": "Suno is rolling out new transparency features over the coming weeks. The article Suno wants to label AI music by human effort but won't explain how it measures creativity appeared first on The Decoder .",
+    "url": "https://the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity/",
+    "date": "Tue, 08 Dec 2026 08:52:05 +0000",
+    "source": "The Decoder"
   },
   {
     "title": "Sans AI font turns scraped web text into gibberish for AI bots",
@@ -19,13 +131,6 @@
     "url": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/",
     "date": "Mon, 07 Dec 2026 20:39:38 +0000",
     "source": "The Decoder"
-  },
-  {
-    "title": "Suno wants to redefine what counts as AI-generated music with new label",
-    "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
-    "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-    "date": "Mon, 07 Dec 2026 20:00:00 +0000",
-    "source": "TechCrunch AI"
   },
   {
     "title": "More US companies are blaming AI for layoffs, though economic conditions remain the top driver",
@@ -49,62 +154,6 @@
     "source": "MIT Tech Review"
   },
   {
-    "title": "Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules",
-    "summary": "Anthropic CEO Dario Amodei writes that an investor made \"mafia-style\" threats in 2024 to pressure the company to oppose California's SB 1047 outright. By his account, Anthropic pursued a compromise anyway and drew fire from both opponents of regulation and AI safety advocates. The article Anthropic CEO Amodei says an…",
-    "url": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/",
-    "date": "Mon, 07 Dec 2026 16:09:36 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-    "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
-    "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-    "date": "Mon, 07 Dec 2026 15:47:33 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check",
-    "summary": "Emaar founder Mohamed Ali Alabbar has AI agents conduct job interviews and check hotel renovations for unnecessary costs, and he recommends AI-driven employee reviews with \"shocking insights.\" At the same time, he complains of a wave of hostile AI cyberattacks on his companies and threatens to sue major AI providers i…",
-    "url": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/",
-    "date": "Mon, 07 Dec 2026 15:37:59 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-    "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
-    "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-    "date": "Mon, 07 Dec 2026 14:09:15 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "Cohere updates its open source transcription model, launches a nano version",
-    "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
-    "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-    "date": "Mon, 07 Dec 2026 14:00:00 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
-    "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
-    "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
-    "date": "Mon, 07 Dec 2026 13:00:00 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident",
-    "summary": "G42 CEO Peng Xiao says there's no reliable way to contain a new generation of autonomous AI systems and warns that a serious incident in cybersecurity or biotechnology is only a matter of time. Meanwhile, G42 is expanding its data center infrastructure in the United Arab Emirates to help make the country a global AI h…",
-    "url": "https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/",
-    "date": "Mon, 07 Dec 2026 12:04:44 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out",
-    "summary": "DigitalBridge CEO Marc Ganzi puts the global AI infrastructure market at $42 trillion and warns that the U.S. will be short about 20 gigawatts of electricity as early as 2027. Germany caught a stray in his critique of data center resistance, with Ganzi comparing the country to a \"runner with one leg\" over its renewabl…",
-    "url": "https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/",
-    "date": "Mon, 07 Dec 2026 11:30:28 +0000",
-    "source": "The Decoder"
-  },
-  {
     "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
     "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…",
     "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
@@ -112,58 +161,9 @@
     "source": "MIT Tech Review"
   },
   {
-    "title": "US intelligence wants new limits on AI research that could one day help crack the internet's encryption",
-    "summary": "The NSA is considering restrictions on AI-assisted cryptography research after Anthropic, OpenAI, and Google reported unexpectedly rapid progress on mathematical methods that could break encryption. According to a joint statement from OpenAI and Anthropic, there is no immediate threat, and the weaknesses discovered do…",
-    "url": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/",
-    "date": "Mon, 07 Dec 2026 09:37:20 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-    "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
-    "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-    "date": "Sun, 06 Dec 2026 21:42:49 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
-    "summary": "This was probably inevitable.",
-    "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
-    "date": "Sun, 06 Dec 2026 21:03:40 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-    "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
-    "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-    "date": "Sun, 06 Dec 2026 20:29:22 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "Why you shouldn't blindly trust AI predictions from Silicon Valley",
-    "summary": "Geoffrey Hinton based his viral 2016 prediction that AI would replace radiologists on one former PhD student who spent most of his time looking at scans and didn't talk to patients. His offhand remark went around the world. It's a good example of why you shouldn't take every prediction from Silicon Valley's AI circles…",
-    "url": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/",
-    "date": "Sun, 06 Dec 2026 17:34:57 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Less news coverage pushed Claude users to seek more voting guidance",
-    "summary": "About 10 percent of US conversations on Claude.ai touched on politics on Election Day, the highest share Anthropic had seen during a US election. The less news coverage a race or ballot measure received, the more often people asked Claude for help deciding how to vote. The article Less news coverage pushed Claude user…",
-    "url": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
-    "date": "Sun, 06 Dec 2026 14:01:43 +0000",
-    "source": "The Decoder"
-  },
-  {
     "title": "Rethinking governance for AI at scale",
     "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kin…",
     "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-    "date": "Thu, 03 Dec 2026 14:00:00 +0000",
-    "source": "MIT Tech Review"
-  },
-  {
-    "title": "Building for two complementary modes of AI work",
-    "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Cons…",
-    "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
     "date": "Thu, 03 Dec 2026 14:00:00 +0000",
     "source": "MIT Tech Review"
   }
