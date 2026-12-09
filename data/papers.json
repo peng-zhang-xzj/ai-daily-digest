@@ -8,7 +8,7 @@
       "Jintao Chen",
       "Deyuan Liu"
     ],
-    "upvotes": 153,
+    "upvotes": 158,
     "url": "https://huggingface.co/papers/2612.05429",
     "arxiv": "https://arxiv.org/abs/2612.05429",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.05429",
@@ -23,7 +23,7 @@
       "Lianrui Fan",
       "Qize Yu"
     ],
-    "upvotes": 131,
+    "upvotes": 153,
     "url": "https://huggingface.co/papers/2612.05701",
     "arxiv": "https://arxiv.org/abs/2612.05701",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.05701",
@@ -38,7 +38,7 @@
       "Hyunsung Kim",
       "Dahyun Chung"
     ],
-    "upvotes": 104,
+    "upvotes": 109,
     "url": "https://huggingface.co/papers/2612.11222",
     "arxiv": "https://arxiv.org/abs/2612.11222",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.11222",
@@ -67,7 +67,7 @@
       "Zigeng Chen",
       "Xinchao Wang"
     ],
-    "upvotes": 63,
+    "upvotes": 65,
     "url": "https://huggingface.co/papers/2612.11533",
     "arxiv": "https://arxiv.org/abs/2612.11533",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.11533",
@@ -82,11 +82,26 @@
       "Yufeng Yang",
       "Weiqi Xu"
     ],
-    "upvotes": 57,
+    "upvotes": 58,
     "url": "https://huggingface.co/papers/2612.07395",
     "arxiv": "https://arxiv.org/abs/2612.07395",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.07395",
     "date": "2026-12-07"
+  },
+  {
+    "title": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
+    "summary": "Recent advances in LLM-based 3D modeling have made it possible to pair agent-built coarse proxies with video diffusion renderers, enabling a hybrid generation paradigm for interactive video world models. Scaling this paradigm requires models to handle diverse proxy types and varying levels of detail while maintaining…",
+    "authors": [
+      "Chaofan Luo",
+      "Zihao Yang",
+      "Wangbo Yu",
+      "Wenbo Hu"
+    ],
+    "upvotes": 58,
+    "url": "https://huggingface.co/papers/2612.11702",
+    "arxiv": "https://arxiv.org/abs/2612.11702",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.11702",
+    "date": "2026-12-08"
   },
   {
     "title": "ManyUp: Multi-View Any Feature Upsampling",
@@ -97,10 +112,25 @@
       "Mungyeom Kim",
       "Jaewoo Jung"
     ],
-    "upvotes": 45,
+    "upvotes": 48,
     "url": "https://huggingface.co/papers/2612.10935",
     "arxiv": "https://arxiv.org/abs/2612.10935",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.10935",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "VerticalExploit: Will Agents Exploit to Finish the Job?",
+    "summary": "Recent AI safety incidents show that AI agents sometimes pursue their tasks too persistently, regardless of security boundaries or system vulnerabilities. Although agents are increasingly deployed across industries, whether they do so in daily enterprise tasks, where the task is benign but completing it requires explo…",
+    "authors": [
+      "Haolin Chen",
+      "Frank Wang",
+      "Leon Qi",
+      "Steve Brown"
+    ],
+    "upvotes": 42,
+    "url": "https://huggingface.co/papers/2612.08340",
+    "arxiv": "https://arxiv.org/abs/2612.08340",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.08340",
     "date": "2026-12-08"
   },
   {
@@ -119,21 +149,6 @@
     "date": "2026-12-07"
   },
   {
-    "title": "VerticalExploit: Will Agents Exploit to Finish the Job?",
-    "summary": "Recent AI safety incidents show that AI agents sometimes pursue their tasks too persistently, regardless of security boundaries or system vulnerabilities. Although agents are increasingly deployed across industries, whether they do so in daily enterprise tasks, where the task is benign but completing it requires explo…",
-    "authors": [
-      "Haolin Chen",
-      "Frank Wang",
-      "Leon Qi",
-      "Steve Brown"
-    ],
-    "upvotes": 38,
-    "url": "https://huggingface.co/papers/2612.08340",
-    "arxiv": "https://arxiv.org/abs/2612.08340",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.08340",
-    "date": "2026-12-08"
-  },
-  {
     "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
     "summary": "Video world models show plausible generation following interactive inputs, yet their outcomes can disagree with distant history. To our knowledge, we are the first to study this gap over hours of play: in Pokémon Emerald, choices made minutes to hours earlier determine what appears on screen or whether a story event s…",
     "authors": [
@@ -141,7 +156,7 @@
       "Joonghyuk Shin",
       "Jaesik Park"
     ],
-    "upvotes": 35,
+    "upvotes": 37,
     "url": "https://huggingface.co/papers/2612.07628",
     "arxiv": "https://arxiv.org/abs/2612.07628",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.07628",
@@ -163,6 +178,21 @@
     "date": "2026-12-08"
   },
   {
+    "title": "Unified Continuous Diffusion for Multimodal Modeling",
+    "summary": "Unified Continuous Diffusion, a unified multimodal model that generates text and images via continuous diffusion, eases joint optimization and improves visual generation while excelling at vision-centric VQA but trailing autoregressive models on language generation and OCR.",
+    "authors": [
+      "Jiho Park",
+      "Sanghyun Lee",
+      "Junwan Kim",
+      "Seonghu Jeon"
+    ],
+    "upvotes": 35,
+    "url": "https://huggingface.co/papers/2612.06732",
+    "arxiv": "https://arxiv.org/abs/2612.06732",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.06732",
+    "date": "2026-12-08"
+  },
+  {
     "title": "ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer",
     "summary": "Robot datasets continue to grow, yet a new embodiment can still lack training data for tasks already demonstrated on other robots. Differences in mechanics, action interfaces, and camera observations limit the transfer of these recordings, creating a gap between the availability of robot data and its usability across…",
     "authors": [
@@ -175,21 +205,6 @@
     "url": "https://huggingface.co/papers/2612.11007",
     "arxiv": "https://arxiv.org/abs/2612.11007",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.11007",
-    "date": "2026-12-08"
-  },
-  {
-    "title": "Unified Continuous Diffusion for Multimodal Modeling",
-    "summary": "Unified Continuous Diffusion, a unified multimodal model that generates text and images via continuous diffusion, eases joint optimization and improves visual generation while excelling at vision-centric VQA but trailing autoregressive models on language generation and OCR.",
-    "authors": [
-      "Jiho Park",
-      "Sanghyun Lee",
-      "Junwan Kim",
-      "Seonghu Jeon"
-    ],
-    "upvotes": 32,
-    "url": "https://huggingface.co/papers/2612.06732",
-    "arxiv": "https://arxiv.org/abs/2612.06732",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.06732",
     "date": "2026-12-08"
   },
   {
@@ -206,6 +221,21 @@
     "arxiv": "https://arxiv.org/abs/2611.35062",
     "alphaxiv": "https://www.alphaxiv.org/abs/2611.35062",
     "date": "2026-12-07"
+  },
+  {
+    "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+    "summary": "Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable compositions of parametric operations and can be generated autoregressively by leveraging the priors of large language mod…",
+    "authors": [
+      "Zehan Zheng",
+      "Wei Cao",
+      "Chenlong Wang",
+      "Xingrui Wang"
+    ],
+    "upvotes": 30,
+    "url": "https://huggingface.co/papers/2612.11712",
+    "arxiv": "https://arxiv.org/abs/2612.11712",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.11712",
+    "date": "2026-12-09"
   },
   {
     "title": "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots",
@@ -253,6 +283,21 @@
     "date": "2026-12-07"
   },
   {
+    "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
+    "summary": "A full-duplex audio-language model that reasons privately while speaking clause-by-clause improves spoken question answering accuracy and reduces retractions with minimal added latency.",
+    "authors": [
+      "Jie Jin",
+      "Ziyin Ma",
+      "Min Yin",
+      "Jinyu Chen"
+    ],
+    "upvotes": 22,
+    "url": "https://huggingface.co/papers/2612.12517",
+    "arxiv": "https://arxiv.org/abs/2612.12517",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.12517",
+    "date": "2026-12-09"
+  },
+  {
     "title": "VideoPkg: Bringing Code-as-Action to Small Video Agents",
     "summary": "VideoPkg and a Code-as-Action Video Harness enable small vision-language agents to perform video reasoning via executable code, with supervised fine-tuning and reinforcement learning improving long-video understanding and video deep research.",
     "authors": [
@@ -281,6 +326,21 @@
     "arxiv": "https://arxiv.org/abs/2612.06851",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.06851",
     "date": "2026-12-07"
+  },
+  {
+    "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
+    "summary": "A large-scale benchmark study of agentic memory across long-horizon tasks finds that evaluated memory mechanisms are unreliable for continual learning and that memory-based self-improvement is not guaranteed.",
+    "authors": [
+      "Dongyang Fan",
+      "Alex Gronskiy",
+      "JP Vasseur",
+      "Besmira Nushi"
+    ],
+    "upvotes": 21,
+    "url": "https://huggingface.co/papers/2612.10884",
+    "arxiv": "https://arxiv.org/abs/2612.10884",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.10884",
+    "date": "2026-12-08"
   },
   {
     "title": "ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction",
@@ -326,18 +386,18 @@
     "date": "2026-12-08"
   },
   {
-    "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
-    "summary": "A large-scale benchmark study of agentic memory across long-horizon tasks finds that evaluated memory mechanisms are unreliable for continual learning and that memory-based self-improvement is not guaranteed.",
+    "title": "WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild",
+    "summary": "Driven by large-scale, multi-domain 3D data, recent monocular 3D detectors generalize across novel categories, scenes, and cameras. However, most only support simple, direct prompts (e.g., category names, points, boxes) to identify targets. Natural requests, by contrast, often specify targets implicitly: they describe…",
     "authors": [
-      "Dongyang Fan",
-      "Alex Gronskiy",
-      "JP Vasseur",
-      "Besmira Nushi"
+      "Shihao Wang",
+      "Zhiyuan Qi",
+      "Xinyu Wei",
+      "Yanjun Guo"
     ],
     "upvotes": 20,
-    "url": "https://huggingface.co/papers/2612.10884",
-    "arxiv": "https://arxiv.org/abs/2612.10884",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.10884",
+    "url": "https://huggingface.co/papers/2612.11709",
+    "arxiv": "https://arxiv.org/abs/2612.11709",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.11709",
     "date": "2026-12-08"
   },
   {
@@ -371,21 +431,6 @@
     "date": "2026-12-07"
   },
   {
-    "title": "WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild",
-    "summary": "Driven by large-scale, multi-domain 3D data, recent monocular 3D detectors generalize across novel categories, scenes, and cameras. However, most only support simple, direct prompts (e.g., category names, points, boxes) to identify targets. Natural requests, by contrast, often specify targets implicitly: they describe…",
-    "authors": [
-      "Shihao Wang",
-      "Zhiyuan Qi",
-      "Xinyu Wei",
-      "Yanjun Guo"
-    ],
-    "upvotes": 19,
-    "url": "https://huggingface.co/papers/2612.11709",
-    "arxiv": "https://arxiv.org/abs/2612.11709",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.11709",
-    "date": "2026-12-08"
-  },
-  {
     "title": "Nanolize Code with Agents",
     "summary": "Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to higher token costs for coding agents to understand, modify and run code. Simply compressing line cou…",
     "authors": [
@@ -415,19 +460,6 @@
     "date": "2026-12-07"
   },
   {
-    "title": "ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction",
-    "summary": "Single-image amodal scene reconstruction requires complete object shapes that remain faithful to the observation and compatible with their surroundings. Independently generated shapes can exhibit geometric incompatibilities that pose and scale alignment alone cannot resolve, while monocular estimates can misrepresent…",
-    "authors": [
-      "Jaehyeok Kim",
-      "Dan Xu"
-    ],
-    "upvotes": 16,
-    "url": "https://huggingface.co/papers/2612.07983",
-    "arxiv": "https://arxiv.org/abs/2612.07983",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.07983",
-    "date": "2026-12-08"
-  },
-  {
     "title": "Robots Should Not Start Over",
     "summary": "A new task episode is not always a new problem. Past attempts may already hold the key to the robot's next success. Successes offer strategies to build on; failures, lessons to carry forward. Carrying these experiences into similar tasks lets the robot build on what came before, instead of starting over. We present Sn…",
     "authors": [
@@ -443,6 +475,21 @@
     "date": "2026-12-07"
   },
   {
+    "title": "EdenLive: Real-Time Generative Rendering from Any Visual Reference",
+    "summary": "We present EdenLive, a real-time generative video renderer for interactive applications in the Project Eden series. EdenLive continuously renders enhanced and stylized video from reference videos of different geometric granularities that range from proxy videos, namely simplified renderings produced by a coding agent…",
+    "authors": [
+      "Zehuan Huang",
+      "Tian-Xing Xu",
+      "Chunli Peng",
+      "Cheng Zhang"
+    ],
+    "upvotes": 16,
+    "url": "https://huggingface.co/papers/2612.11880",
+    "arxiv": "https://arxiv.org/abs/2612.11880",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.11880",
+    "date": "2026-12-09"
+  },
+  {
     "title": "Punctum: Selective Token Extraction and Evidence Adaptation for AI-Generated Video Detection",
     "summary": "Punctum selects informative spatiotemporal tokens and adapts contextual features to improve AI-generated video detection while using only 1.4% of tokens for downstream readout.",
     "authors": [
@@ -455,6 +502,36 @@
     "url": "https://huggingface.co/papers/2612.05684",
     "arxiv": "https://arxiv.org/abs/2612.05684",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.05684",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds",
+    "summary": "A conceptual framework called EVA proposes a progressive transition from virtual agents to physical intelligence through recursive self-improvement in increasingly realistic environments, while surveying existing research and open challenges.",
+    "authors": [
+      "Chang Dong",
+      "Jiatong Xia",
+      "Wenxuan Song",
+      "Lishan Yang"
+    ],
+    "upvotes": 16,
+    "url": "https://huggingface.co/papers/2611.39809",
+    "arxiv": "https://arxiv.org/abs/2611.39809",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2611.39809",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "CoReSplat: Coverage-Aware Scaffold Refinement for Feed-Forward 3D Gaussian Splatting",
+    "summary": "CoReSplat is a coverage-aware scaffold refinement framework that improves query-based feed-forward 3D Gaussian reconstruction by sampling angular coverage and using scene-ray geometric attention to refine positions and aggregate multi-view evidence under a fixed primitive budget.",
+    "authors": [
+      "Haoren Zheng",
+      "Ruisi Zhao",
+      "Zechuan Zhang",
+      "Zongxin Yang"
+    ],
+    "upvotes": 15,
+    "url": "https://huggingface.co/papers/2612.05662",
+    "arxiv": "https://arxiv.org/abs/2612.05662",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.05662",
     "date": "2026-12-08"
   },
   {
@@ -488,36 +565,6 @@
     "date": "2026-12-07"
   },
   {
-    "title": "CoReSplat: Coverage-Aware Scaffold Refinement for Feed-Forward 3D Gaussian Splatting",
-    "summary": "CoReSplat is a coverage-aware scaffold refinement framework that improves query-based feed-forward 3D Gaussian reconstruction by sampling angular coverage and using scene-ray geometric attention to refine positions and aggregate multi-view evidence under a fixed primitive budget.",
-    "authors": [
-      "Haoren Zheng",
-      "Ruisi Zhao",
-      "Zechuan Zhang",
-      "Zongxin Yang"
-    ],
-    "upvotes": 14,
-    "url": "https://huggingface.co/papers/2612.05662",
-    "arxiv": "https://arxiv.org/abs/2612.05662",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.05662",
-    "date": "2026-12-08"
-  },
-  {
-    "title": "GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos",
-    "summary": "GigaWorld-Policy-0.6 is a world-action model that combines unified human-robot action representations with temporally compressed policy learning to improve dexterous manipulation using human videos and robot demonstrations.",
-    "authors": [
-      "Angyuan Ma",
-      "Boyuan Wang",
-      "Bingyao Yu",
-      "Chaojun Ni"
-    ],
-    "upvotes": 14,
-    "url": "https://huggingface.co/papers/2611.40739",
-    "arxiv": "https://arxiv.org/abs/2611.40739",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2611.40739",
-    "date": "2026-12-07"
-  },
-  {
     "title": "ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration",
     "summary": "ParaOmniAgent combines active audio-visual exploration, parallel sub-agent delegation, and joint main-sub policy optimization to improve long-form video understanding under constrained context.",
     "authors": [
@@ -526,41 +573,11 @@
       "Zhenghao Xing",
       "Minghao Han"
     ],
-    "upvotes": 14,
+    "upvotes": 15,
     "url": "https://huggingface.co/papers/2612.10424",
     "arxiv": "https://arxiv.org/abs/2612.10424",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.10424",
     "date": "2026-12-08"
-  },
-  {
-    "title": "Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds",
-    "summary": "A conceptual framework called EVA proposes a progressive transition from virtual agents to physical intelligence through recursive self-improvement in increasingly realistic environments, while surveying existing research and open challenges.",
-    "authors": [
-      "Chang Dong",
-      "Jiatong Xia",
-      "Wenxuan Song",
-      "Lishan Yang"
-    ],
-    "upvotes": 14,
-    "url": "https://huggingface.co/papers/2611.39809",
-    "arxiv": "https://arxiv.org/abs/2611.39809",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2611.39809",
-    "date": "2026-12-08"
-  },
-  {
-    "title": "Strong Starts, Simple Recipes: Unified Multi-Teacher On-Policy Distillation from Multimodal Specialists",
-    "summary": "Uni-MOPD initializes a student by merging domain specialists and refines it with short multi-teacher on-policy distillation, improving multimodal capabilities while training faster than Open-MOPD.",
-    "authors": [
-      "Wenzheng Chang",
-      "Taiqiang Wu",
-      "Yuqi Xu",
-      "Yongfu Zhu"
-    ],
-    "upvotes": 14,
-    "url": "https://huggingface.co/papers/2612.07331",
-    "arxiv": "https://arxiv.org/abs/2612.07331",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.07331",
-    "date": "2026-12-07"
   },
   {
     "title": "CoRe: Jointly Learning Contextual Representations for Understanding and Generation",
@@ -571,40 +588,10 @@
       "Yuyan Li",
       "Mohammad Haris Baig"
     ],
-    "upvotes": 13,
+    "upvotes": 14,
     "url": "https://huggingface.co/papers/2611.31397",
     "arxiv": "https://arxiv.org/abs/2611.31397",
     "alphaxiv": "https://www.alphaxiv.org/abs/2611.31397",
     "date": "2026-12-07"
-  },
-  {
-    "title": "Knowledge Circuits for Knowledge Manipulation in Large Language Models",
-    "summary": "A circuit-level continual editing method, CaKE+, improves large language models' use of updated facts in multi-hop reasoning while preserving unrelated knowledge and general capabilities.",
-    "authors": [
-      "Yunzhi Yao",
-      "Ningyu Zhang",
-      "Buqiang Xu",
-      "Hao Deng"
-    ],
-    "upvotes": 13,
-    "url": "https://huggingface.co/papers/2612.09775",
-    "arxiv": "https://arxiv.org/abs/2612.09775",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.09775",
-    "date": "2026-12-08"
-  },
-  {
-    "title": "Strong Starts, Simple Recipes: Unified Multi-Teacher On-Policy Distillation from Multimodal Specialists",
-    "summary": "Uni-MOPD initializes a student by merging domain specialists and refines it with short multi-teacher on-policy distillation, improving multimodal capabilities while training faster than Open-MOPD.",
-    "authors": [
-      "Wenzheng Chang",
-      "Taiqiang Wu",
-      "Yuqi Xu",
-      "Yongfu Zhu"
-    ],
-    "upvotes": 13,
-    "url": "https://huggingface.co/papers/2611.34397",
-    "arxiv": "https://arxiv.org/abs/2611.34397",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2611.34397",
-    "date": "2026-12-08"
   }
 ]
