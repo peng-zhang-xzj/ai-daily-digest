@@ -1,17 +1,129 @@
 [
   {
-    "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-    "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
-    "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
-    "date": "Tue, 08 Dec 2026 23:54:44 +0000",
+    "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+    "summary": "n a 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+    "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+    "date": "Wed, 09 Dec 2026 21:48:56 +0000",
     "source": "TechCrunch AI"
   },
   {
-    "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
-    "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
-    "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-    "date": "Tue, 08 Dec 2026 23:06:51 +0000",
+    "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+    "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+    "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+    "date": "Wed, 09 Dec 2026 21:17:22 +0000",
     "source": "TechCrunch AI"
+  },
+  {
+    "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+    "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
+    "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+    "date": "Wed, 09 Dec 2026 20:53:13 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "OpenAI's ChatGPT text watermark is too unreliable for everyday use",
+    "summary": "OpenAI’s textGrain detects its watermark in about 90 percent of unedited, watermarked GPT-5.4 samples. Randomly deleting 20 percent of the words drops detection to 47 percent. Replacing about 6 percent with synonyms drops it to 80 percent. Those rates are probably too low for routine use, and OpenAI acknowledges a tra…",
+    "url": "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/",
+    "date": "Wed, 09 Dec 2026 20:27:00 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "AI’s Jevons paradox may be losing steam",
+    "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
+    "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+    "date": "Wed, 09 Dec 2026 20:04:30 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time",
+    "summary": "The CIA is sharing top-secret intelligence on China’s AI research with leading US companies like OpenAI, Anthropic, and Google, according to The Washington Post. A new unit was created specifically for the effort. The shift breaks with a longstanding rule against sharing espionage findings with private companies. The…",
+    "url": "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/",
+    "date": "Wed, 09 Dec 2026 19:14:55 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+    "summary": "Anthropic is also releasing a curated page of public artifacts.",
+    "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+    "date": "Wed, 09 Dec 2026 19:00:00 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "OpenAI says its internal model's compute-driven jump unlocks \"exciting frontier capabilities\"",
+    "summary": "OpenAI trained an internal AI model to optimize engineering designs autonomously in simulations of fluid mechanics, structural mechanics, and robotics. With more time to reason, its average score on previously unseen tasks doubled from 0.26 to 0.52. OpenAI sees the approach as a way to unlock \"exciting frontier capabi…",
+    "url": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/",
+    "date": "Wed, 09 Dec 2026 18:51:07 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates",
+    "summary": "Google is rolling out its Gemini agent to businesses worldwide, allowing it to use Anthropic's Claude and OpenAI models alongside its own. New \"Minis\" are designed to act as AI teammates with their own company email addresses. The article Google brings rival AI models into its Gemini business agent while launching \"Mi…",
+    "url": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/",
+    "date": "Wed, 09 Dec 2026 17:59:47 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+    "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
+    "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+    "date": "Wed, 09 Dec 2026 17:50:19 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+    "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+    "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+    "date": "Wed, 09 Dec 2026 17:47:47 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Gemini 4 Carbon nears human practice gains on Earthborne Rangers",
+    "summary": "According to Epoch AI, AI models are improving substantially through practice for the first time: Gemini 4 Carbon completes 7.2 additional objectives after eight practice rounds of the board game Earthborne Rangers, matching 80 percent of the human learning gain. However, the test measures accumulated factual knowledg…",
+    "url": "https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers/",
+    "date": "Wed, 09 Dec 2026 17:17:03 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+    "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+    "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+    "date": "Wed, 09 Dec 2026 17:00:00 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+    "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
+    "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+    "date": "Wed, 09 Dec 2026 16:30:00 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+    "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+    "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+    "date": "Wed, 09 Dec 2026 15:25:26 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+    "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attemp…",
+    "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+    "date": "Wed, 09 Dec 2026 14:54:05 +0000",
+    "source": "MIT Tech Review"
+  },
+  {
+    "title": "Fraud prevention as a catalyst for growth",
+    "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading documents, leading many to…",
+    "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+    "date": "Wed, 09 Dec 2026 14:22:13 +0000",
+    "source": "MIT Tech Review"
+  },
+  {
+    "title": "Unclear ownership and superficial security checks leave companies weeks behind AI-driven attackers, SACR finds",
+    "summary": "Autonomous AI agents have turned vulnerability discovery into a commodity, but companies are still weeks behind on fixes. An analysis by Software Analyst Cyber Research (SACR) traces the gap to unclear ownership, security checks that give companies a false sense of protection, and a fragmented security market. The art…",
+    "url": "https://the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds/",
+    "date": "Wed, 09 Dec 2026 09:49:28 +0000",
+    "source": "The Decoder"
   },
   {
     "title": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory",
@@ -21,27 +133,6 @@
     "source": "The Decoder"
   },
   {
-    "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-    "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
-    "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-    "date": "Tue, 08 Dec 2026 20:32:13 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
-    "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
-    "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
-    "date": "Tue, 08 Dec 2026 20:08:46 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-    "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
-    "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-    "date": "Tue, 08 Dec 2026 19:45:07 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
     "title": "Google takes aim at Photoshop with its new Nano Banana 3 image model",
     "summary": "Google is releasing Nano Banana 3, an image model that splits finished images into as many as six layers and exports editable SVG files. It supports native transparency and resolutions up to 8K. The model is rolling out worldwide across all Google services, as well as in Adobe Firefly, Figma Weave, and other image too…",
     "url": "https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model/",
@@ -49,46 +140,11 @@
     "source": "The Decoder"
   },
   {
-    "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
-    "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
-    "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
-    "date": "Tue, 08 Dec 2026 18:04:02 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-    "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
-    "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-    "date": "Tue, 08 Dec 2026 18:00:00 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-    "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
-    "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
-    "date": "Tue, 08 Dec 2026 17:00:38 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
-    "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
-    "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
-    "date": "Tue, 08 Dec 2026 17:00:00 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
     "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
     "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Toda…",
     "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
     "date": "Tue, 08 Dec 2026 17:00:00 +0000",
     "source": "MIT Tech Review"
-  },
-  {
-    "title": "Nori launches an AI agent to help families manage their everyday lives",
-    "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
-    "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-    "date": "Tue, 08 Dec 2026 16:00:00 +0000",
-    "source": "TechCrunch AI"
   },
   {
     "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
@@ -105,66 +161,10 @@
     "source": "The Decoder"
   },
   {
-    "title": "AI systems raise more money and collect more signatures than seasoned pros",
-    "summary": "The UK's AI Security Institute reviewed two years of research on AI influence involving more than 80,000 participants. Language models outperformed world champion debaters and professional fundraisers, and a 10-minute AI conversation doubled the share of people who signed a petition. In some cases, the models' edge ca…",
-    "url": "https://the-decoder.com/ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros/",
-    "date": "Tue, 08 Dec 2026 12:07:50 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "A Chinese policy voice wants Europe to see American AI dominance, not Chinese overcapacity, as the real threat",
-    "summary": "Chinese analyst Victor Gao sees open-source AI as the key weapon against American technology dominance. Countries that hand control of their AI to foreign players risk losing both sovereignty and cultural identity. Gao also took sharp aim at Germany's energy policy and warned that the US AI bubble could be headed for…",
-    "url": "https://the-decoder.com/a-chinese-policy-voice-wants-europe-to-see-american-ai-dominance-not-chinese-overcapacity-as-the-real-threat/",
-    "date": "Tue, 08 Dec 2026 12:00:06 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Suno wants to label AI music by human effort but won't explain how it measures creativity",
-    "summary": "Suno is rolling out new transparency features over the coming weeks. The article Suno wants to label AI music by human effort but won't explain how it measures creativity appeared first on The Decoder .",
-    "url": "https://the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity/",
-    "date": "Tue, 08 Dec 2026 08:52:05 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Sans AI font turns scraped web text into gibberish for AI bots",
-    "summary": "Australia's RMIT University developed Sans AI, a font that makes text unreadable to AI bots while people can still read it normally. A Chrome extension randomly swaps out the code behind each letter, so scrapers get gibberish. The tool can't protect text in screenshots, though. The article Sans AI font turns scraped w…",
-    "url": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/",
-    "date": "Mon, 07 Dec 2026 20:39:38 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "More US companies are blaming AI for layoffs, though economic conditions remain the top driver",
-    "summary": "US employers attributed nearly 21,000 planned job cuts to AI in November 2026, up from 1,265 in October, according to Challenger, Gray & Christmas. That sounds like a lot. But in a late 2025 survey, 59 percent of HR leaders said they had deliberately overstated AI's role in layoffs because stakeholders preferred that…",
-    "url": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/",
-    "date": "Mon, 07 Dec 2026 18:36:06 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks",
-    "summary": "With Transcribe 2 and Transcribe 2 Nano, Cohere has released two new open-weight models for automatic speech recognition (ASR). The article Cohere's Transcribe 2 tops open-weight speech recognition benchmarks appeared first on The Decoder .",
-    "url": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/",
-    "date": "Mon, 07 Dec 2026 18:34:50 +0000",
-    "source": "The Decoder"
-  },
-  {
     "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But…",
+    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But…",
     "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
     "date": "Mon, 07 Dec 2026 18:28:21 +0000",
-    "source": "MIT Tech Review"
-  },
-  {
-    "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-    "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…",
-    "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-    "date": "Mon, 07 Dec 2026 11:21:08 +0000",
-    "source": "MIT Tech Review"
-  },
-  {
-    "title": "Rethinking governance for AI at scale",
-    "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kin…",
-    "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-    "date": "Thu, 03 Dec 2026 14:00:00 +0000",
     "source": "MIT Tech Review"
   }
 ]
