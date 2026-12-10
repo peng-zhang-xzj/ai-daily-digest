@@ -1,7 +1,42 @@
 [
   {
+    "title": "Meta brings the foundation model approach behind modern AI to brain research",
+    "summary": "Meta FAIR is breaking down device silos in brain research with its new Universal Brain Model, a single foundation model that combines five previously separate recording methods. Trained on 113,100 hours of brain recordings, the generalist model beats specialized systems and, according to Meta, shows cross-device scali…",
+    "url": "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/",
+    "date": "Thu, 10 Dec 2026 08:32:45 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+    "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+    "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+    "date": "Thu, 10 Dec 2026 02:00:00 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Nvidia just issued a slew of new warnings about problems with its business",
+    "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+    "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+    "date": "Thu, 10 Dec 2026 00:38:14 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Former product chief at X launches trust infrastructure startup called Foil",
+    "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+    "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+    "date": "Wed, 09 Dec 2026 22:26:39 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+    "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+    "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+    "date": "Wed, 09 Dec 2026 22:19:32 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
     "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-    "summary": "n a 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+    "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
     "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
     "date": "Wed, 09 Dec 2026 21:48:56 +0000",
     "source": "TechCrunch AI"
@@ -70,39 +105,11 @@
     "source": "TechCrunch AI"
   },
   {
-    "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-    "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
-    "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-    "date": "Wed, 09 Dec 2026 17:47:47 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
     "title": "Gemini 4 Carbon nears human practice gains on Earthborne Rangers",
     "summary": "According to Epoch AI, AI models are improving substantially through practice for the first time: Gemini 4 Carbon completes 7.2 additional objectives after eight practice rounds of the board game Earthborne Rangers, matching 80 percent of the human learning gain. However, the test measures accumulated factual knowledg…",
     "url": "https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers/",
     "date": "Wed, 09 Dec 2026 17:17:03 +0000",
     "source": "The Decoder"
-  },
-  {
-    "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-    "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
-    "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-    "date": "Wed, 09 Dec 2026 17:00:00 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-    "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
-    "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
-    "date": "Wed, 09 Dec 2026 16:30:00 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-    "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
-    "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-    "date": "Wed, 09 Dec 2026 15:25:26 +0000",
-    "source": "TechCrunch AI"
   },
   {
     "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
@@ -151,13 +158,6 @@
     "summary": "Anthropic has published a practical guide to taking AI agents into production, based on its work with customers. Building a prototype takes a few days, but most of the effort goes into system access, security reviews, and approvals. The company recommends a five-phase process and says teams should first check whether…",
     "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
     "date": "Tue, 08 Dec 2026 13:11:17 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive",
-    "summary": "Harvard geneticist David Sinclair says longevity research is having its \"ChatGPT moment.\" Using AI, his lab screened 65 billion virtual molecules for rejuvenation compounds in just a few weeks instead of 160 years. But Sinclair is a controversial figure among his peers and has deep financial ties to the industry. The…",
-    "url": "https://the-decoder.com/ai-is-turning-the-search-for-anti-aging-pills-into-a-faster-cheaper-race-though-proof-remains-elusive/",
-    "date": "Tue, 08 Dec 2026 12:59:58 +0000",
     "source": "The Decoder"
   },
   {
