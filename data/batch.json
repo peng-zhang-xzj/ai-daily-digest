@@ -1,5 +1,13 @@
 [
   {
+    "title": "Amazon’s Open Model, A Cryptic Warning, Meta’s Latest AI Gadget, Research on Agentic Memory",
+    "summary": "AI chatbots are terrible for learning. Mainstream AI systems are great at giving you an answer and at completing tasks. But research shows that letting AI think for you means you learn and retain less. To complement all the work done making AI smarter, we need an equal effort to make people smarter. I spoke at Fortune AI Brainstorm about this on Tuesday, an…",
+    "image": "",
+    "url": "https://www.deeplearning.ai/the-batch/issue-383/",
+    "issue": 383,
+    "date": "2026-12-11T07:00:35.000-08:00"
+  },
+  {
     "title": "Building Agent Harnesses, Proving the Riemann Hypothesis, GPT-6.2 Astra, Java Security Holes, Video Model Physics",
     "summary": "We just launched “Agent Harness Engineering” on DeepLearning.AI, a short course that teaches the basics of building an agent harness in about an hour. One new feature: This comes with a Practice Build environment (shown in the image below) in which you can prompt a coding agent to build an agent harness. As you build, a separate AI guide (the green area) wa…",
     "image": "",
@@ -38,13 +46,5 @@
     "url": "https://www.deeplearning.ai/the-batch/issue-378/",
     "issue": 378,
     "date": "2026-11-06T07:00:00.000-08:00"
-  },
-  {
-    "title": "Zombie Agents, Vampire Models, Witch Hunts, and the Mummy's Curse: AI Fears for Halloween 2026",
-    "summary": "Following our annual tradition, this special Halloween edition of The Batch treats leading AI fears. AI’s potency means our community has real problems to solve. At the same time, fear-mongering has long been a tactic for drumming up publicity or influencing investors and politicians. So amidst all the exciting progress, fears about AI’s power have long bee…",
-    "image": "",
-    "url": "https://www.deeplearning.ai/the-batch/issue-377/",
-    "issue": 377,
-    "date": "2026-10-30T07:00:00.000-07:00"
   }
 ]
