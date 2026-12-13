@@ -1,5 +1,75 @@
 [
   {
+    "title": "Next year, Apple could launch smart glasses and so many iPhones",
+    "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+    "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+    "date": "Sun, 13 Dec 2026 21:51:05 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Claude users’ biggest request is AI safety",
+    "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+    "date": "Sun, 13 Dec 2026 19:33:17 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "People worry they'll forget how to think for themselves, Anthropic survey finds",
+    "summary": "Anthropic surveyed nearly 500,000 Claude users in 180 countries. About 215,000 brought up AI dependence unprompted. Of those, 62 percent said they'd already noticed that they or others relied too heavily on AI. For many, the biggest worry is losing the ability to think for themselves. The article People worry they'll…",
+    "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
+    "date": "Sun, 13 Dec 2026 19:15:52 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "There’s more to the AI viking slop that’s circulating the internet",
+    "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+    "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+    "date": "Sun, 13 Dec 2026 16:00:00 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
+    "summary": "Nvidia Research has introduced Nanolize, a method that uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while retaining full functionality. A firewall keeps the agent writing the code separate from the one designing the tests so the AI can't game them. The code is available on…",
+    "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+    "date": "Sun, 13 Dec 2026 15:08:42 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+    "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+    "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+    "date": "Sun, 13 Dec 2026 15:00:00 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
+    "summary": "In a test by historian Mark Humphries, OpenAI's GPT-6.3 Astra learned to operate a microfilm scanner on its own using Computer Use, from adjusting focus and zoom to naming files. The system took 3.7 seconds per page and cost about 50 cents per reel. AI agents are starting to take on hands-on work in archives. The arti…",
+    "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+    "date": "Sun, 13 Dec 2026 14:35:39 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Messy, open-ended tasks might not be the permanent wall for AI that critics expect",
+    "summary": "AI is improving rapidly even on hard-to-evaluate tasks like philosophical reasoning and legal analysis. The gains just arrive later, Benjamin Todd argues in a wide-ranging analysis. Data from METR shows the length of tasks AI can handle doubles every two to five months, and Todd thinks AI systems could speed up that p…",
+    "url": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/",
+    "date": "Sun, 13 Dec 2026 13:22:12 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+    "summary": "OpenAI has released 12 new math manuscripts, including a roughly 150-page proposed proof of the extended Riemann hypothesis. Math professor Abhishek Saha says the proof reads like \"a psychedelic dream conjured up by a superhuman AI, bearing little resemblance to recognisable human mathematics.\" MIT mathematician Andre…",
+    "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+    "date": "Sun, 13 Dec 2026 11:22:52 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "How decades of human management research could guide the design of AI agent teams",
+    "summary": "Stanford researchers want to apply decades of management research to AI agents. In early tests, an agent system designed around principles from organizational research solved 78 percent of a set of difficult math problems, compared with 35 percent for agents working entirely on their own. But it also cost nearly three…",
+    "url": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
+    "date": "Sun, 13 Dec 2026 10:41:16 +0000",
+    "source": "The Decoder"
+  },
+  {
     "title": "Google may have paused its work with data labeling startup Mercor",
     "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
     "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
@@ -49,20 +119,6 @@
     "source": "The Decoder"
   },
   {
-    "title": "Real-world business test shows leading AI agents still cannot turn a profit",
-    "summary": "Andon Labs gave three leading AI models—GPT-6.2 Astra, Claude Fable 5.2, and Gemini 4 Neon—$1,000 per venture to start real businesses. None of the 15 startups turned a profit. GPT cut spending but couldn't land a customer, Claude made the most sales, and Gemini misrepresented an account holder's identity. The article…",
-    "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
-    "date": "Sat, 12 Dec 2026 11:58:53 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO",
-    "summary": "OpenAI missed nearly all its quarterly targets in November, falling 42 percent short in its enterprise business, according to The Wall Street Journal. The main reason was a weak launch for GPT-6.2 Astra. Still, the company is sticking to plans for an IPO in the first half of 2027. It has to if it doesn't want Anthropi…",
-    "url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
-    "date": "Sat, 12 Dec 2026 11:01:38 +0000",
-    "source": "The Decoder"
-  },
-  {
     "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
     "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
     "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
@@ -77,27 +133,6 @@
     "source": "TechCrunch AI"
   },
   {
-    "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
-    "summary": "OpenAI is releasing GPT-6.3 Astra less than a month after its predecessor. It processes audio and video directly without relying on transcripts, and a new persistent mode lets it work on its own for more than a day. According to Artificial Analysis, Astra has an edge on cost per task but still narrowly trails Anthropi…",
-    "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
-    "date": "Fri, 11 Dec 2026 20:45:53 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Midjourney is back with a major V9 update to its AI image generator",
-    "summary": "Midjourney is moving all users to V9, an image model that handles longer prompts, generates typography and diagrams, and offers a Thinking mode for complex tasks. The update also includes a new 4K upscaler and an editing model that keeps faces consistent. A redesigned web interface with live previews launches alongsid…",
-    "url": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
-    "date": "Fri, 11 Dec 2026 19:43:33 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
-    "summary": "Anthropic economists and a Stanford professor used an economic model to study the recent acceleration in AI progress. Without targeted measures to slow things down, they found, AI models could far surpass human experts as early as the end of 2028. Even freezing computing power would do little to stop AI development on…",
-    "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
-    "date": "Fri, 11 Dec 2026 19:28:21 +0000",
-    "source": "The Decoder"
-  },
-  {
     "title": "Why dim software factories are the way forward",
     "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a bal…",
     "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
@@ -105,45 +140,10 @@
     "source": "MIT Tech Review"
   },
   {
-    "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
-    "summary": "Alibaba's Qwen team has unveiled Qwen-SVG, an AI model that generates cartoon scenes—complete with visuals, animation, subtitles, and sound—entirely in code. Instead of relying on internal numerical representations, it uses SVG and a custom audio format called CodeAudio. Every element remains editable. The team has ye…",
-    "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
-    "date": "Fri, 11 Dec 2026 17:47:29 +0000",
-    "source": "The Decoder"
-  },
-  {
     "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
     "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
     "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
     "date": "Fri, 11 Dec 2026 16:10:27 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-    "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
-    "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-    "date": "Fri, 11 Dec 2026 16:05:06 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "Jensen Huang had another bad day in Congress",
-    "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
-    "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-    "date": "Fri, 11 Dec 2026 15:59:27 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-    "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-    "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-    "date": "Fri, 11 Dec 2026 07:41:20 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "Nvidia’s stock gives back its Huang bump entirely",
-    "summary": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
-    "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-    "date": "Fri, 11 Dec 2026 00:55:42 +0000",
     "source": "TechCrunch AI"
   },
   {
