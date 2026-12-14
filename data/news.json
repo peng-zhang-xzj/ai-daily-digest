@@ -1,5 +1,117 @@
 [
   {
+    "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+    "summary": "Perplexity's pivot to enterprise AI is working.",
+    "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+    "date": "Mon, 14 Dec 2026 20:41:52 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+    "summary": "OpenAI's new \"Skydive\" adds much faster computer use to the ChatGPT app for macOS. Instead of analyzing one screenshot at a time, the AI watches a live feed of the screen. The article OpenAI launches Skydive to let ChatGPT control computers via live video appeared first on The Decoder .",
+    "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+    "date": "Mon, 14 Dec 2026 20:08:32 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "OpenAI is folding ChatGPT's \"Work\" agent mode into regular chat",
+    "summary": "OpenAI has scrapped its separate \"Work\" mode, bringing more sophisticated agent features directly into regular ChatGPT conversations. For complex tasks, ChatGPT automatically switches to a higher reasoning level or suggests doing so. ChatGPT and Codex will now share a token allowance. Text-only chats in \"Instant\" mode…",
+    "url": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/",
+    "date": "Mon, 14 Dec 2026 19:48:19 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+    "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+    "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+    "date": "Mon, 14 Dec 2026 19:38:11 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+    "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+    "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+    "date": "Mon, 14 Dec 2026 19:32:28 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
+    "summary": "Google is turning Gemini into an everyday assistant that can act on its own. The new Gemini agent brings questions, plans, and background tasks into one ongoing conversation, connects to Google apps, and checks in each morning without being asked. The agent is launching in four countries first, while Gemini 4 Live is…",
+    "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
+    "date": "Mon, 14 Dec 2026 18:52:49 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures",
+    "summary": "ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures. Users can choose from five levels of precision for tasks ranging from design sketches to 3D printing. The system also breaks complex objects into individually editable parts and produces simulation models for robot testing. The article ByteD…",
+    "url": "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/",
+    "date": "Mon, 14 Dec 2026 18:11:14 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "The AI clone economy",
+    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was…",
+    "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+    "date": "Mon, 14 Dec 2026 18:07:49 +0000",
+    "source": "MIT Tech Review"
+  },
+  {
+    "title": "Google’s new Gemini agent takes on Muse and Instinct",
+    "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+    "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+    "date": "Mon, 14 Dec 2026 17:00:00 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control",
+    "summary": "Deepseek is updating V4.1-Flash with parallel tool calls that it says should help agents complete tasks much faster. Despite a big jump in benchmark scores, the model still trails the leading proprietary models by a substantial margin, and the gap may even be widening a little. But Deepseek's prices remain well below…",
+    "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
+    "date": "Mon, 14 Dec 2026 16:07:19 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Blocking AI from cryptography research could backfire on cybersecurity, expert argues",
+    "summary": "After AI-powered attacks on widely used encryption came to light, OpenAI and Anthropic are blocking cryptography-related features in their models under pressure from the NSA. Cryptographer Paul Grubbs warns that the filters also affect legitimate research and give government agencies a dangerous knowledge advantage. F…",
+    "url": "https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues/",
+    "date": "Mon, 14 Dec 2026 15:19:57 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "South Korea launches free, government-backed AI service to rival ChatGPT",
+    "summary": "South Korea is launching a free, government-backed AI service as an alternative to foreign offerings like ChatGPT. The article South Korea launches free, government-backed AI service to rival ChatGPT appeared first on The Decoder .",
+    "url": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/",
+    "date": "Mon, 14 Dec 2026 14:31:53 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "How Meta's secret AI book project made scanners the next hardware casualty after GPUs and memory",
+    "summary": "Meta briefly bought up the world's supply of scanners for a secret AI book project. It was particularly interested in STEM textbooks. The article How Meta's secret AI book project made scanners the next hardware casualty after GPUs and memory appeared first on The Decoder .",
+    "url": "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/",
+    "date": "Mon, 14 Dec 2026 14:25:40 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them",
+    "summary": "Digital time sinks can slow down autonomous AI hackers, but stronger models can already get around some of these decoys. The article Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them appeared first on The Decoder .",
+    "url": "https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/",
+    "date": "Mon, 14 Dec 2026 11:25:38 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "What happened when Shanghai's AI industry grew too fast for the party to keep up",
+    "summary": "China's leaders are putting political control first, unsettling the country's AI companies by making it clear that they're not free to grow unchecked. The article What happened when Shanghai's AI industry grew too fast for the party to keep up appeared first on The Decoder .",
+    "url": "https://the-decoder.com/what-happened-when-shanghais-ai-industry-grew-too-fast-for-the-party-to-keep-up/",
+    "date": "Mon, 14 Dec 2026 10:25:27 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+    "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview do…",
+    "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+    "date": "Mon, 14 Dec 2026 10:00:00 +0000",
+    "source": "MIT Tech Review"
+  },
+  {
     "title": "In 2027, Apple could launch smart glasses and so many iPhones",
     "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
     "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
@@ -14,25 +126,11 @@
     "source": "TechCrunch AI"
   },
   {
-    "title": "People worry they'll forget how to think for themselves, Anthropic survey finds",
-    "summary": "Anthropic surveyed nearly 500,000 Claude users in 180 countries. About 215,000 brought up AI dependence unprompted. Of those, 62 percent said they'd already noticed that they or others relied too heavily on AI. For many, the biggest worry is losing the ability to think for themselves. The article People worry they'll…",
-    "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
-    "date": "Sun, 13 Dec 2026 19:15:52 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "There’s more to the AI viking slop that’s circulating the internet",
+    "title": "There’s more to the AI viking slop that’s circulating on the internet",
     "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-    "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+    "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
     "date": "Sun, 13 Dec 2026 16:00:00 +0000",
     "source": "TechCrunch AI"
-  },
-  {
-    "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
-    "summary": "Nvidia Research has introduced Nanolize, a method that uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while retaining full functionality. A firewall keeps the agent writing the code separate from the one designing the tests so the AI can't game them. The code is available on…",
-    "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
-    "date": "Sun, 13 Dec 2026 15:08:42 +0000",
-    "source": "The Decoder"
   },
   {
     "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
@@ -42,94 +140,17 @@
     "source": "TechCrunch AI"
   },
   {
-    "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
-    "summary": "In a test by historian Mark Humphries, OpenAI's GPT-6.3 Astra learned to operate a microfilm scanner on its own using Computer Use, from adjusting focus and zoom to naming files. The system took 3.7 seconds per page and cost about 50 cents per reel. AI agents are starting to take on hands-on work in archives. The arti…",
-    "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
-    "date": "Sun, 13 Dec 2026 14:35:39 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Messy, open-ended tasks might not be the permanent wall for AI that critics expect",
-    "summary": "AI is improving rapidly even on hard-to-evaluate tasks like philosophical reasoning and legal analysis. The gains just arrive later, Benjamin Todd argues in a wide-ranging analysis. Data from METR shows the length of tasks AI can handle doubles every two to five months, and Todd thinks AI systems could speed up that p…",
-    "url": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/",
-    "date": "Sun, 13 Dec 2026 13:22:12 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
-    "summary": "OpenAI has released 12 new math manuscripts, including a roughly 150-page proposed proof of the extended Riemann hypothesis. Math professor Abhishek Saha says the proof reads like \"a psychedelic dream conjured up by a superhuman AI, bearing little resemblance to recognisable human mathematics.\" MIT mathematician Andre…",
-    "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
-    "date": "Sun, 13 Dec 2026 11:22:52 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "How decades of human management research could guide the design of AI agent teams",
-    "summary": "Stanford researchers want to apply decades of management research to AI agents. In early tests, an agent system designed around principles from organizational research solved 78 percent of a set of difficult math problems, compared with 35 percent for agents working entirely on their own. But it also cost nearly three…",
-    "url": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
-    "date": "Sun, 13 Dec 2026 10:41:16 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Google may have paused its work with data labeling startup Mercor",
+    "title": "Google may have paused its work with data-labeling startup Mercor",
     "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
     "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
     "date": "Sat, 12 Dec 2026 20:50:56 +0000",
     "source": "TechCrunch AI"
   },
   {
-    "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
-    "summary": "OpenAI explains how Codex's Persistent Mode is designed to let GPT-6.3 Astra tackle multistep projects without repeated prompts. From app migrations to 3D scenes, Codex keeps refining its work on its own and uses no tokens while in the \"Resting\" state. The trade-off: users may hit their usage limits sooner on some tas…",
-    "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
-    "date": "Sat, 12 Dec 2026 18:41:18 +0000",
-    "source": "The Decoder"
-  },
-  {
     "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
     "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
     "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
     "date": "Sat, 12 Dec 2026 18:00:00 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "OpenAI reportedly sees major revenue slowdown",
-    "summary": "OpenAI reportedly missed most of its revenue targets in November.",
-    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-    "date": "Sat, 12 Dec 2026 17:27:55 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
-    "summary": "The UK's AI Security Institute has released its first three technical guidelines, outlining how frontier AI developers should monitor their systems, report on their research, and document risks. Anthropic, Google Deepmind, and OpenAI gave feedback on earlier drafts, but the institute says following the guidelines alon…",
-    "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
-    "date": "Sat, 12 Dec 2026 17:18:55 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
-    "summary": "The Allen Institute for AI has released Molmo 3, an open vision model that estimates distances, tells which way surfaces face, and detects objects in 3D. Its 4-billion- and 8-billion-parameter versions beat much larger API models like Gemini 4 Argon and GPT-6 Astra at estimating depth. It also shows clear advantages a…",
-    "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
-    "date": "Sat, 12 Dec 2026 12:41:15 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds",
-    "summary": "OpenAI, Google, and Anthropic get their training data from a surprisingly small group of shared suppliers, according to a study posted on arXiv. Researchers analyzed 1,950 supplier relationships and found that an outage or data tampering at a company like Scale AI could affect several competing developers at once. The…",
-    "url": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
-    "date": "Sat, 12 Dec 2026 12:20:45 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-    "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-    "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-    "date": "Sat, 12 Dec 2026 00:11:21 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-    "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-    "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-    "date": "Fri, 11 Dec 2026 20:57:05 +0000",
     "source": "TechCrunch AI"
   },
   {
@@ -140,31 +161,10 @@
     "source": "MIT Tech Review"
   },
   {
-    "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-    "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-    "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-    "date": "Fri, 11 Dec 2026 16:10:27 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
     "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
     "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attemp…",
     "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
     "date": "Wed, 09 Dec 2026 14:54:05 +0000",
-    "source": "MIT Tech Review"
-  },
-  {
-    "title": "Fraud prevention as a catalyst for growth",
-    "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading documents, leading many to…",
-    "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
-    "date": "Wed, 09 Dec 2026 14:22:13 +0000",
-    "source": "MIT Tech Review"
-  },
-  {
-    "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-    "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Toda…",
-    "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-    "date": "Tue, 08 Dec 2026 17:00:00 +0000",
     "source": "MIT Tech Review"
   }
 ]
