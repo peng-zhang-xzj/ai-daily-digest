@@ -1,6 +1,90 @@
 [
   {
-    "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+    "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+    "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+    "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+    "date": "Tue, 15 Dec 2026 14:00:00 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus",
+    "summary": "Claude Enterprise customers can now let an automatic router choose which model handles each chat. The article Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus appeared first on The Decoder .",
+    "url": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/",
+    "date": "Tue, 15 Dec 2026 13:13:57 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+    "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+    "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+    "date": "Tue, 15 Dec 2026 12:41:58 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Claude now lets you create widgets on iOS and Android",
+    "summary": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
+    "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+    "date": "Tue, 15 Dec 2026 12:24:20 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Claude's new widgets hint at a future where you prompt your own phone OS",
+    "summary": "Anthropic's Claude app can now turn a text prompt into a custom home screen widget for iPhone, iPad, or Android. The article Claude's new widgets hint at a future where you prompt your own phone OS appeared first on The Decoder .",
+    "url": "https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/",
+    "date": "Tue, 15 Dec 2026 12:11:59 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Nvidia halts shipments of four US-compliant AI chips to China",
+    "summary": "Nvidia has halted shipments of several AI chips to China even though the chips comply with US export rules. The article Nvidia halts shipments of four US-compliant AI chips to China appeared first on The Decoder .",
+    "url": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/",
+    "date": "Tue, 15 Dec 2026 12:10:55 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+    "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+    "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+    "date": "Tue, 15 Dec 2026 12:00:00 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Thick factory manuals were always out of date, so now AI just watches workers through head-mounted cameras",
+    "summary": "AI startups like Squint can turn footage of experienced factory workers into interactive training guides in minutes, solving a problem manufacturers struggled with for years. At ventilation equipment maker Nailor Industries, AI-guided changes to the production process alone raised daily output from 35 to 60 units. Mea…",
+    "url": "https://the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras/",
+    "date": "Tue, 15 Dec 2026 11:55:06 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks",
+    "summary": "A strong AI model that delegates subtasks to a cheaper one beats two automatic model routers on agent tasks, according to Perplexity. The article Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks appeared first on The Decoder .",
+    "url": "https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/",
+    "date": "Tue, 15 Dec 2026 11:45:18 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "This developer got a real college diploma while an AI agent handled his coursework and exams",
+    "summary": "Riley Walz enrolled an AI agent at Newlane University, an accredited school, and got a diploma after 22 courses and video exams without doing any studying himself. The agent turned in deliberately mediocre writing and fed him answers in real time during oral exams. Off-the-shelf cheating tools and agents like Muse now…",
+    "url": "https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams/",
+    "date": "Tue, 15 Dec 2026 11:37:14 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "AI taught robots to think. Now they need to learn to move.",
+    "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at…",
+    "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+    "date": "Tue, 15 Dec 2026 08:24:23 +0000",
+    "source": "MIT Tech Review"
+  },
+  {
+    "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+    "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+    "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+    "date": "Tue, 15 Dec 2026 00:46:47 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Perplexity raises at $35B valuation with participation from Nvidia",
     "summary": "Perplexity's pivot to enterprise AI is working.",
     "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
     "date": "Mon, 14 Dec 2026 20:41:52 +0000",
@@ -49,11 +133,18 @@
     "source": "The Decoder"
   },
   {
-    "title": "The AI clone economy",
+    "title": "We might be easier to clone than we think",
     "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was…",
     "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
     "date": "Mon, 14 Dec 2026 18:07:49 +0000",
     "source": "MIT Tech Review"
+  },
+  {
+    "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+    "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+    "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+    "date": "Mon, 14 Dec 2026 17:00:00 +0000",
+    "source": "TechCrunch AI"
   },
   {
     "title": "Google’s new Gemini agent takes on Muse and Instinct",
@@ -63,48 +154,6 @@
     "source": "TechCrunch AI"
   },
   {
-    "title": "DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control",
-    "summary": "Deepseek is updating V4.1-Flash with parallel tool calls that it says should help agents complete tasks much faster. Despite a big jump in benchmark scores, the model still trails the leading proprietary models by a substantial margin, and the gap may even be widening a little. But Deepseek's prices remain well below…",
-    "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
-    "date": "Mon, 14 Dec 2026 16:07:19 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Blocking AI from cryptography research could backfire on cybersecurity, expert argues",
-    "summary": "After AI-powered attacks on widely used encryption came to light, OpenAI and Anthropic are blocking cryptography-related features in their models under pressure from the NSA. Cryptographer Paul Grubbs warns that the filters also affect legitimate research and give government agencies a dangerous knowledge advantage. F…",
-    "url": "https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues/",
-    "date": "Mon, 14 Dec 2026 15:19:57 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "South Korea launches free, government-backed AI service to rival ChatGPT",
-    "summary": "South Korea is launching a free, government-backed AI service as an alternative to foreign offerings like ChatGPT. The article South Korea launches free, government-backed AI service to rival ChatGPT appeared first on The Decoder .",
-    "url": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/",
-    "date": "Mon, 14 Dec 2026 14:31:53 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "How Meta's secret AI book project made scanners the next hardware casualty after GPUs and memory",
-    "summary": "Meta briefly bought up the world's supply of scanners for a secret AI book project. It was particularly interested in STEM textbooks. The article How Meta's secret AI book project made scanners the next hardware casualty after GPUs and memory appeared first on The Decoder .",
-    "url": "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/",
-    "date": "Mon, 14 Dec 2026 14:25:40 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them",
-    "summary": "Digital time sinks can slow down autonomous AI hackers, but stronger models can already get around some of these decoys. The article Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them appeared first on The Decoder .",
-    "url": "https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/",
-    "date": "Mon, 14 Dec 2026 11:25:38 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "What happened when Shanghai's AI industry grew too fast for the party to keep up",
-    "summary": "China's leaders are putting political control first, unsettling the country's AI companies by making it clear that they're not free to grow unchecked. The article What happened when Shanghai's AI industry grew too fast for the party to keep up appeared first on The Decoder .",
-    "url": "https://the-decoder.com/what-happened-when-shanghais-ai-industry-grew-too-fast-for-the-party-to-keep-up/",
-    "date": "Mon, 14 Dec 2026 10:25:27 +0000",
-    "source": "The Decoder"
-  },
-  {
     "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
     "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview do…",
     "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
@@ -112,59 +161,10 @@
     "source": "MIT Tech Review"
   },
   {
-    "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-    "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-    "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-    "date": "Sun, 13 Dec 2026 21:51:05 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "Claude users’ biggest request is AI safety",
-    "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-    "date": "Sun, 13 Dec 2026 19:33:17 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "There’s more to the AI viking slop that’s circulating on the internet",
-    "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-    "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
-    "date": "Sun, 13 Dec 2026 16:00:00 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-    "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
-    "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-    "date": "Sun, 13 Dec 2026 15:00:00 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "Google may have paused its work with data-labeling startup Mercor",
-    "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-    "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-    "date": "Sat, 12 Dec 2026 20:50:56 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-    "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-    "date": "Sat, 12 Dec 2026 18:00:00 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
     "title": "Why dim software factories are the way forward",
     "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a bal…",
     "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
     "date": "Fri, 11 Dec 2026 18:23:07 +0000",
-    "source": "MIT Tech Review"
-  },
-  {
-    "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-    "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attemp…",
-    "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-    "date": "Wed, 09 Dec 2026 14:54:05 +0000",
     "source": "MIT Tech Review"
   }
 ]
