@@ -1,5 +1,75 @@
 [
   {
+    "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+    "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+    "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+    "date": "Tue, 15 Dec 2026 21:34:10 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "A new kind of cyberattack is targeting coding agents",
+    "summary": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
+    "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+    "date": "Tue, 15 Dec 2026 20:49:47 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Will a cuter robot get physical AI into homes faster?",
+    "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+    "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+    "date": "Tue, 15 Dec 2026 20:28:45 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Anthropic rejects UK Parliament's second request for unredacted AI safety report",
+    "summary": "Anthropic has twice refused to give the UK Parliament an unredacted copy of METR's safety report. The company declined even to let lawmakers review it in confidence, offering a meeting instead. METR says the redacted passages cover its most important findings about how much progress Anthropic has actually made. The ar…",
+    "url": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/",
+    "date": "Tue, 15 Dec 2026 19:56:35 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "AI agents are running into a busywork problem",
+    "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+    "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+    "date": "Tue, 15 Dec 2026 19:48:51 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Companies are using more AI, but the leaders are pulling further ahead, OpenAI says",
+    "summary": "The top 10 percent of companies generate 8.1 times as many output tokens per user as companies in the middle of the pack, up from 4.9 times as many in May, according to OpenAI. AI agents like Codex and Dots are the main drivers: their share of all enterprise AI output rose from 38 percent to 76 percent in six months.…",
+    "url": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/",
+    "date": "Tue, 15 Dec 2026 19:27:47 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Google opens background Computer Use to free Gemini Mac users",
+    "summary": "Google has opened up Computer Use in the free Gemini app for Mac. The AI can fill out web forms or edit photos in the background, leaving your screen and mouse free. The update also adds Apple Mail integration, file creation, and a Windows mini-chat you can open with Alt+G, all a day after OpenAI's Skydive. The articl…",
+    "url": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
+    "date": "Tue, 15 Dec 2026 19:20:13 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Deepseek's newest model beat rivals on hacking performance and price",
+    "summary": "Deepseek V4.1 Flash 1214 tops the Blackbox Arena leaderboard. The open-weights model solved 37 of 100 hacking tasks, beating Amazon's Ergo 1.0 and Anthropic's Claude Opus 5. At $1.08 per solution, it's also the cheapest model in the ranking. It didn't refuse a single request on safety grounds. The article Deepseek's n…",
+    "url": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
+    "date": "Tue, 15 Dec 2026 18:47:30 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
+    "summary": "Kling AI has released Kling 4.5 Preview. The new video model generates clips from 3 to 45 seconds long in a single pass, complete with lip-synced dialogue in dozens of languages, stereo music, and sound effects. The article Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass appeared f…",
+    "url": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
+    "date": "Tue, 15 Dec 2026 17:31:38 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Nvidia reportedly pauses AI chip shipments to China",
+    "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+    "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+    "date": "Tue, 15 Dec 2026 15:11:14 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
     "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
     "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
     "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
@@ -15,14 +85,14 @@
   },
   {
     "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-    "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+    "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
     "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
     "date": "Tue, 15 Dec 2026 12:41:58 +0000",
     "source": "TechCrunch AI"
   },
   {
     "title": "Claude now lets you create widgets on iOS and Android",
-    "summary": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
+    "summary": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
     "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
     "date": "Tue, 15 Dec 2026 12:24:20 +0000",
     "source": "TechCrunch AI"
@@ -63,13 +133,6 @@
     "source": "The Decoder"
   },
   {
-    "title": "This developer got a real college diploma while an AI agent handled his coursework and exams",
-    "summary": "Riley Walz enrolled an AI agent at Newlane University, an accredited school, and got a diploma after 22 courses and video exams without doing any studying himself. The agent turned in deliberately mediocre writing and fed him answers in real time during oral exams. Off-the-shelf cheating tools and agents like Muse now…",
-    "url": "https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams/",
-    "date": "Tue, 15 Dec 2026 11:37:14 +0000",
-    "source": "The Decoder"
-  },
-  {
     "title": "AI taught robots to think. Now they need to learn to move.",
     "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at…",
     "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
@@ -84,74 +147,11 @@
     "source": "TechCrunch AI"
   },
   {
-    "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-    "summary": "Perplexity's pivot to enterprise AI is working.",
-    "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-    "date": "Mon, 14 Dec 2026 20:41:52 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
-    "summary": "OpenAI's new \"Skydive\" adds much faster computer use to the ChatGPT app for macOS. Instead of analyzing one screenshot at a time, the AI watches a live feed of the screen. The article OpenAI launches Skydive to let ChatGPT control computers via live video appeared first on The Decoder .",
-    "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
-    "date": "Mon, 14 Dec 2026 20:08:32 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "OpenAI is folding ChatGPT's \"Work\" agent mode into regular chat",
-    "summary": "OpenAI has scrapped its separate \"Work\" mode, bringing more sophisticated agent features directly into regular ChatGPT conversations. For complex tasks, ChatGPT automatically switches to a higher reasoning level or suggests doing so. ChatGPT and Codex will now share a token allowance. Text-only chats in \"Instant\" mode…",
-    "url": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/",
-    "date": "Mon, 14 Dec 2026 19:48:19 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-    "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
-    "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-    "date": "Mon, 14 Dec 2026 19:38:11 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-    "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
-    "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-    "date": "Mon, 14 Dec 2026 19:32:28 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
-    "summary": "Google is turning Gemini into an everyday assistant that can act on its own. The new Gemini agent brings questions, plans, and background tasks into one ongoing conversation, connects to Google apps, and checks in each morning without being asked. The agent is launching in four countries first, while Gemini 4 Live is…",
-    "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
-    "date": "Mon, 14 Dec 2026 18:52:49 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures",
-    "summary": "ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures. Users can choose from five levels of precision for tasks ranging from design sketches to 3D printing. The system also breaks complex objects into individually editable parts and produces simulation models for robot testing. The article ByteD…",
-    "url": "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/",
-    "date": "Mon, 14 Dec 2026 18:11:14 +0000",
-    "source": "The Decoder"
-  },
-  {
     "title": "We might be easier to clone than we think",
     "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was…",
     "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
     "date": "Mon, 14 Dec 2026 18:07:49 +0000",
     "source": "MIT Tech Review"
-  },
-  {
-    "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-    "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
-    "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-    "date": "Mon, 14 Dec 2026 17:00:00 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "Google’s new Gemini agent takes on Muse and Instinct",
-    "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
-    "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-    "date": "Mon, 14 Dec 2026 17:00:00 +0000",
-    "source": "TechCrunch AI"
   },
   {
     "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
