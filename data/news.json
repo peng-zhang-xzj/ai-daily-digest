@@ -1,5 +1,33 @@
 [
   {
+    "title": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs",
+    "summary": "Google Deepmind has released Lyria 4, a new AI music model that lets users edit individual song sections, lyrics, and stems with text prompts without regenerating the entire track. Users can upload their own recordings, such as guitar riffs, as a starting point. Lyria 4 is rolling out across several Google services, b…",
+    "url": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
+    "date": "Wed, 16 Dec 2026 09:08:30 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+    "summary": "Muse app will be available only on iOS in India at launch",
+    "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+    "date": "Wed, 16 Dec 2026 03:42:00 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+    "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+    "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+    "date": "Tue, 15 Dec 2026 23:48:41 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+    "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+    "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+    "date": "Tue, 15 Dec 2026 23:35:00 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
     "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
     "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
     "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
@@ -8,7 +36,7 @@
   },
   {
     "title": "A new kind of cyberattack is targeting coding agents",
-    "summary": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
+    "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
     "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
     "date": "Tue, 15 Dec 2026 20:49:47 +0000",
     "source": "TechCrunch AI"
@@ -91,13 +119,6 @@
     "source": "TechCrunch AI"
   },
   {
-    "title": "Claude now lets you create widgets on iOS and Android",
-    "summary": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
-    "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-    "date": "Tue, 15 Dec 2026 12:24:20 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
     "title": "Claude's new widgets hint at a future where you prompt your own phone OS",
     "summary": "Anthropic's Claude app can now turn a text prompt into a custom home screen widget for iPhone, iPad, or Android. The article Claude's new widgets hint at a future where you prompt your own phone OS appeared first on The Decoder .",
     "url": "https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/",
@@ -112,24 +133,10 @@
     "source": "The Decoder"
   },
   {
-    "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-    "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
-    "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-    "date": "Tue, 15 Dec 2026 12:00:00 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
     "title": "Thick factory manuals were always out of date, so now AI just watches workers through head-mounted cameras",
     "summary": "AI startups like Squint can turn footage of experienced factory workers into interactive training guides in minutes, solving a problem manufacturers struggled with for years. At ventilation equipment maker Nailor Industries, AI-guided changes to the production process alone raised daily output from 35 to 60 units. Mea…",
     "url": "https://the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras/",
     "date": "Tue, 15 Dec 2026 11:55:06 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks",
-    "summary": "A strong AI model that delegates subtasks to a cheaper one beats two automatic model routers on agent tasks, according to Perplexity. The article Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks appeared first on The Decoder .",
-    "url": "https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/",
-    "date": "Tue, 15 Dec 2026 11:45:18 +0000",
     "source": "The Decoder"
   },
   {
@@ -138,13 +145,6 @@
     "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
     "date": "Tue, 15 Dec 2026 08:24:23 +0000",
     "source": "MIT Tech Review"
-  },
-  {
-    "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-    "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
-    "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-    "date": "Tue, 15 Dec 2026 00:46:47 +0000",
-    "source": "TechCrunch AI"
   },
   {
     "title": "We might be easier to clone than we think",
