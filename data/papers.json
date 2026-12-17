@@ -8,7 +8,7 @@
       "Bin Yu",
       "Haishan Liu"
     ],
-    "upvotes": 257,
+    "upvotes": 258,
     "url": "https://huggingface.co/papers/2612.22573",
     "arxiv": "https://arxiv.org/abs/2612.22573",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.22573",
@@ -23,7 +23,7 @@
       "Jingwen Chen",
       "Yang Chen"
     ],
-    "upvotes": 204,
+    "upvotes": 207,
     "url": "https://huggingface.co/papers/2612.22396",
     "arxiv": "https://arxiv.org/abs/2612.22396",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.22396",
@@ -53,7 +53,7 @@
       "Shujia Liang",
       "Bo Liu"
     ],
-    "upvotes": 152,
+    "upvotes": 153,
     "url": "https://huggingface.co/papers/2612.18501",
     "arxiv": "https://arxiv.org/abs/2612.18501",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.18501",
@@ -232,7 +232,7 @@
       "Yuhang Han",
       "Qinming Zhou"
     ],
-    "upvotes": 39,
+    "upvotes": 40,
     "url": "https://huggingface.co/papers/2612.21257",
     "arxiv": "https://arxiv.org/abs/2612.21257",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.21257",
@@ -367,7 +367,7 @@
       "Fangkai Yang",
       "Yuan Yao"
     ],
-    "upvotes": 26,
+    "upvotes": 27,
     "url": "https://huggingface.co/papers/2611.09218",
     "arxiv": "https://arxiv.org/abs/2611.09218",
     "alphaxiv": "https://www.alphaxiv.org/abs/2611.09218",
@@ -552,6 +552,21 @@
     "date": "2026-12-17"
   },
   {
+    "title": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
+    "summary": "We introduce Apriel Agent Preview, an open-weight enterprise agent post-trained from google/gemma4-26B-A4B-it. Our post-training recipe strengthens enterprise performance on a modest compute budget (approximately 12,500 GPU-hours) while retaining the base model's broader capabilities. Our approach focuses on choosing…",
+    "authors": [
+      "Shruthan Radhakrishna",
+      "Esakkivel Esakkiraja",
+      "Masoud Hashemi",
+      "Khalil Slimi"
+    ],
+    "upvotes": 14,
+    "url": "https://huggingface.co/papers/2612.25636",
+    "arxiv": "https://arxiv.org/abs/2612.25636",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.25636",
+    "date": "2026-12-17"
+  },
+  {
     "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
     "summary": "Causal PDD is a single-stage distillation method for autoregressive few-step video diffusion that improves quality and diversity while using a learnable KV compressor and selector to maintain long-horizon consistency in real time.",
     "authors": [
@@ -567,33 +582,16 @@
     "date": "2026-12-17"
   },
   {
-    "title": "MTVEdit-Bench: Benchmarking Editability and Audio-Visual Quality in Multi-Turn Video Editing",
-    "summary": "In multi-turn video editing, each edited clip becomes the input to the next edit. Even when individual edits succeed, brightness loss, visual artifacts, and audio distortion can accumulate until the clip is unsuitable for delivery. We use separate controls to probe how repeated variational autoencoder (VAE) reconstruc…",
+    "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+    "summary": "DeFormer separates a music mixture into 12 instrument-group stems and improves objective and subjective performance over baselines by combining cross-source interaction with training adapted to sparse and skewed supervision.",
     "authors": [
-      "Lovart Research",
-      "Haofan Wang",
-      "Song Wu",
-      "Tianyu Lao"
+      "Or Tal",
+      "Yossi Adi"
     ],
     "upvotes": 14,
-    "url": "https://huggingface.co/papers/2612.20174",
-    "arxiv": "https://arxiv.org/abs/2612.20174",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.20174",
-    "date": "2026-12-15"
-  },
-  {
-    "title": "Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video",
-    "summary": "Scaling dexterous robot manipulation from human egocentric video requires converting raw RGB recordings into frame-aligned supervision: metric 3D poses for both hands and the head camera, paired with per-hand action language on the same timeline. Existing multi-model pipelines chain independent detectors, SLAM, depth…",
-    "authors": [
-      "Pingxin Ku",
-      "Runze Lv",
-      "Siyuan Chen",
-      "Jiahong Zhang"
-    ],
-    "upvotes": 13,
-    "url": "https://huggingface.co/papers/2612.24835",
-    "arxiv": "https://arxiv.org/abs/2612.24835",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.24835",
-    "date": "2026-12-16"
+    "url": "https://huggingface.co/papers/2612.27220",
+    "arxiv": "https://arxiv.org/abs/2612.27220",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.27220",
+    "date": "2026-12-17"
   }
 ]
