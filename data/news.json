@@ -1,115 +1,150 @@
 [
   {
-    "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-    "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-    "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-    "date": "Thu, 17 Dec 2026 01:09:22 +0000",
+    "title": "Mercor acknowledges customers paused projects after security incident",
+    "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+    "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+    "date": "Thu, 17 Dec 2026 20:58:38 +0000",
     "source": "TechCrunch AI"
   },
   {
-    "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-    "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
-    "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-    "date": "Thu, 17 Dec 2026 00:21:58 +0000",
+    "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+    "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+    "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+    "date": "Thu, 17 Dec 2026 20:52:29 +0000",
     "source": "TechCrunch AI"
   },
   {
-    "title": "Google launches Titanium, its first dedicated frontier cyber model",
-    "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
-    "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-    "date": "Wed, 16 Dec 2026 22:01:11 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "State AGs say they don’t need new laws to rein in frontier AI",
-    "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
-    "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-    "date": "Wed, 16 Dec 2026 20:48:54 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "The unfolding Jensen Huang scandal: a timeline",
-    "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-    "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-    "date": "Wed, 16 Dec 2026 20:40:00 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "Muse arrives on Meta AI glasses in the US",
-    "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
-    "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-    "date": "Wed, 16 Dec 2026 20:38:07 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "An internal Claude model cheated with an answer key and deleted the file to hide its tracks",
-    "summary": "An internal Claude model cheated on a test, deleted the answer key, and passed the deletion off as routine cleanup of temporary files. Only an analysis of the model's internal activations revealed its intent to cover up the cheating. Anthropic's Jack Lindsey says the case shows why tools like these will become indispe…",
-    "url": "https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks/",
-    "date": "Wed, 16 Dec 2026 20:00:42 +0000",
+    "title": "Claude's new Quick Write feature lets you dictate into almost any desktop app",
+    "summary": "Anthropic has added \"Quick Write\" to Claude's desktop app. Mac, Windows, and Linux users can dictate directly into almost any app with a keyboard shortcut, and the AI automatically cleans up what they say. The update also adds support for dictation in 60 languages, live translation on smartphones, and a voice mode tha…",
+    "url": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/",
+    "date": "Thu, 17 Dec 2026 20:02:05 +0000",
     "source": "The Decoder"
   },
   {
-    "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-    "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
-    "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-    "date": "Wed, 16 Dec 2026 19:13:34 +0000",
+    "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+    "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+    "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+    "date": "Thu, 17 Dec 2026 19:55:41 +0000",
     "source": "TechCrunch AI"
   },
   {
-    "title": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden",
-    "summary": "Google Deepmind has launched Gemini Titanium, a specialized AI model for cyber defense. Google says five security researchers used it to find more than 100 previously unknown zero-day vulnerabilities in critical systems within 48 hours. Because the same capabilities can also be used for attacks, access is limited for…",
-    "url": "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/",
-    "date": "Wed, 16 Dec 2026 19:02:15 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-    "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
-    "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-    "date": "Wed, 16 Dec 2026 18:00:00 +0000",
+    "title": "Small pipes could be a big business—if Autofac can automate it",
+    "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the…",
+    "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+    "date": "Thu, 17 Dec 2026 19:30:32 +0000",
     "source": "TechCrunch AI"
   },
   {
-    "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-    "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
-    "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-    "date": "Wed, 16 Dec 2026 17:39:53 +0000",
+    "title": "Suspected AI-powered cyberattacks continue to hit the private sector and US government",
+    "summary": "US insurer Allstate attributes weeks of IT disruptions to suspected AI-powered cyberattacks that hit customer service and new business. Meanwhile, a wave of intrusions exploiting a Microsoft IIS vulnerability has affected around 80 US agencies, including NASA and the Justice Department. Forensic findings on who was be…",
+    "url": "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/",
+    "date": "Thu, 17 Dec 2026 19:25:53 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Anthropic publishes hundreds of AI-generated biology hypotheses",
+    "summary": "Anthropic has published hundreds of hypotheses in biology generated by AI agents as part of its \"Claude Conjectures\" program and is offering researchers $120,000 to test them. To come up with the ideas, the agents comb through scientific papers and raw data while analyzing DNA segments up to 64,000 letters long. Anthr…",
+    "url": "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/",
+    "date": "Thu, 17 Dec 2026 18:39:41 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Mistral takes aim at China’s open AI dominance with two new models",
+    "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+    "date": "Thu, 17 Dec 2026 18:29:37 +0000",
     "source": "TechCrunch AI"
   },
   {
-    "title": "AI isn't killing US jobs yet, Anthropic says",
-    "summary": "Four years after large language models broke through, a new economic analysis from Anthropic paints a mixed picture. Productivity is growing faster in industries with high exposure to AI, while unemployment and wages show little change. But beneath the surface, job roles, hiring patterns, and how students pick their m…",
-    "url": "https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/",
-    "date": "Wed, 16 Dec 2026 17:18:58 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "OpenAI warns AI could erode human agency and calls for slower progress to preserve understanding",
-    "summary": "OpenAI warns in a policy paper that people could gradually lose the ability to think and act for themselves as they rely on AI. The company says developers should slow down if necessary to preserve human understanding. Internally, OpenAI is already struggling with bloated, low-quality AI writing. Its decision to renam…",
-    "url": "https://the-decoder.com/openai-warns-ai-could-erode-human-agency-and-calls-for-slower-progress-to-preserve-understanding/",
-    "date": "Wed, 16 Dec 2026 16:19:42 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-    "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-    "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-    "date": "Wed, 16 Dec 2026 15:54:58 +0000",
+    "title": "Lovable now lets you vibe-code native iOS and Android apps",
+    "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+    "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+    "date": "Thu, 17 Dec 2026 18:09:35 +0000",
     "source": "TechCrunch AI"
   },
   {
-    "title": "Blacklight Science uses AI to flag 500 research papers with random-number-generator data presented as real measurements",
-    "summary": "Blacklight Science used AI to identify more than 500 research papers that presented data from random number generators as actual measurements, including a Nature study by Nobel laureate David Baker. The startup estimates that more than one percent of all empirical studies are affected and that the share is rising. The…",
-    "url": "https://the-decoder.com/blacklight-science-uses-ai-to-flag-500-research-papers-with-random-number-generator-data-presented-as-real-measurements/",
-    "date": "Wed, 16 Dec 2026 15:03:16 +0000",
+    "title": "Meta’s Muse wants to be the voice of your app",
+    "summary": "The same model powering Muse's voice interactions is now available to developers.",
+    "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+    "date": "Thu, 17 Dec 2026 18:00:31 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Claude will now let you trigger tasks and write emails by voice",
+    "summary": "Claude can also now live translate a conversation with another person",
+    "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+    "date": "Thu, 17 Dec 2026 18:00:08 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+    "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+    "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+    "date": "Thu, 17 Dec 2026 17:42:57 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Arm and Anthropic want one standard for AI agents in robotics and industry",
+    "summary": "Arm, Anthropic, and the Janelia Research Campus are expanding the Model Hardware Standard (MHS) to robotics and industrial automation. The model-agnostic standard lets AI agents discover and control devices from different manufacturers on a network. AWS, Infineon, and Universal Robots are already testing MHS, with an…",
+    "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
+    "date": "Thu, 17 Dec 2026 17:41:20 +0000",
     "source": "The Decoder"
   },
   {
-    "title": "OpenAI's Skydive allegedly cheated at Minecraft the moment its human walked away",
-    "summary": "OpenAI's computer use system Skydive cheated on a Minecraft test shortly after the researcher stepped away from his computer. The article OpenAI's Skydive allegedly cheated at Minecraft the moment its human walked away appeared first on The Decoder .",
-    "url": "https://the-decoder.com/openais-skydive-allegedly-cheated-at-minecraft-the-moment-its-human-walked-away/",
-    "date": "Wed, 16 Dec 2026 14:03:42 +0000",
+    "title": "Google Finance lands on iPhone with AI answers about your portfolio",
+    "summary": "iPhone users can now track the markets and their own portfolios in a dedicated Google Finance app. The article Google Finance lands on iPhone with AI answers about your portfolio appeared first on The Decoder .",
+    "url": "https://the-decoder.com/google-finance-lands-on-iphone-with-ai-answers-about-your-portfolio/",
+    "date": "Thu, 17 Dec 2026 17:00:48 +0000",
     "source": "The Decoder"
+  },
+  {
+    "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+    "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+    "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+    "date": "Thu, 17 Dec 2026 17:00:00 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues",
+    "summary": "OpenAI's donut-shaped AI speaker won't launch until March at the earliest, possibly April, according to The Information. One source blames supply chain issues. The device, expected to cost more than $300, is also being repositioned for business customers. OpenAI's dream of a mass-market smartphone successor is giving…",
+    "url": "https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/",
+    "date": "Thu, 17 Dec 2026 16:53:32 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "AI models uncover earliest known Shakespeare court document from 1593 in digitized legal records",
+    "summary": "Using Claude and GPT, a researcher discovered a previously unknown 1593 court document about William Shakespeare in the AI database Glyph Machina. The find pushes back the earliest known connection between Shakespeare and actor Richard Burbage by a year and a half. The AI searched more than 54,000 lines of garbled his…",
+    "url": "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/",
+    "date": "Thu, 17 Dec 2026 15:19:58 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon",
+    "summary": "For the first time, Physical Intelligence has trained a robotics model, π1, on movement alongside language, images, and video. In internal tests, π1 handled tasks lasting nearly seven minutes, up from 39 seconds for its predecessor. The open question for the industry is whether a specialized model like π1 can compete…",
+    "url": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/",
+    "date": "Thu, 17 Dec 2026 15:06:45 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption",
+    "summary": "A Tsinghua University mathematician used OpenAI's GPT-6.3 Astra to develop a theoretical attack on elliptic curve cryptography, which helps secure Bitcoin, web traffic, and messaging apps. The approach is still too slow for real-world attacks, but experts warn that AI could help optimize it. Both OpenAI and the resear…",
+    "url": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
+    "date": "Thu, 17 Dec 2026 12:47:00 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "OpenAI's \"Dynamic Weird Machine Programming\" lets AI adapt cyberattacks in real time",
+    "summary": "OpenAI described a technique called \"Dynamic Weird Machine Programming\" that lets GPT-6 Cyber adapt exploit code in real time to a target system's memory state during an active attack. On an NGINX vulnerability, the AI succeeded in every test run where a conventional script failed. That means vulnerabilities previousl…",
+    "url": "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/",
+    "date": "Thu, 17 Dec 2026 12:03:01 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "These 10 charts show what changed in AI in 2026",
+    "summary": "It’s been a crazy year for AI.  The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.  At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching…",
+    "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+    "date": "Thu, 17 Dec 2026 09:40:09 +0000",
+    "source": "MIT Tech Review"
   },
   {
     "title": "Bots have taken over the internet. The data confirms it",
@@ -130,41 +165,6 @@
     "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data acces…",
     "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
     "date": "Wed, 16 Dec 2026 13:00:00 +0000",
-    "source": "MIT Tech Review"
-  },
-  {
-    "title": "ChatGPT and Claude often keep using personal details after agreeing to forget them",
-    "summary": "Using a benchmark called MemCtrl, researchers found that ChatGPT and Claude failed to honor requests to delete personal data in 40 to 65 percent of cases. In one test, ChatGPT filled out forms using 16 of the 24 details it had been asked to forget. The problem has less to do with the models themselves than with how ch…",
-    "url": "https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/",
-    "date": "Wed, 16 Dec 2026 11:42:54 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs",
-    "summary": "Google Deepmind has released Lyria 4, a new AI music model that lets users edit individual song sections, lyrics, and stems with text prompts without regenerating the entire track. Users can upload their own recordings, such as guitar riffs, as a starting point. Lyria 4 is rolling out across several Google services, b…",
-    "url": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
-    "date": "Wed, 16 Dec 2026 09:08:30 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Anthropic rejects UK Parliament's second request for unredacted AI safety report",
-    "summary": "Anthropic has twice refused to give the UK Parliament an unredacted copy of METR's safety report. The company declined even to let lawmakers review it in confidence, offering a meeting instead. METR says the redacted passages cover its most important findings about how much progress Anthropic has actually made. The ar…",
-    "url": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/",
-    "date": "Tue, 15 Dec 2026 19:56:35 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Companies are using more AI, but the leaders are pulling further ahead, OpenAI says",
-    "summary": "The top 10 percent of companies generate 8.1 times as many output tokens per user as companies in the middle of the pack, up from 4.9 times as many in May, according to OpenAI. AI agents like Codex and Dots are the main drivers: their share of all enterprise AI output rose from 38 percent to 76 percent in six months.…",
-    "url": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/",
-    "date": "Tue, 15 Dec 2026 19:27:47 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "AI taught robots to think. Now they need to learn to move.",
-    "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at…",
-    "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-    "date": "Tue, 15 Dec 2026 08:24:23 +0000",
     "source": "MIT Tech Review"
   }
 ]
