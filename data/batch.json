@@ -1,5 +1,13 @@
 [
   {
+    "title": "OpenAI Bounces Back, Qwen4 Goes Local, Gemini's Live Model, RSI In Action",
+    "summary": "The open weight model movement is at a precarious moment. AI safety continues to be weaponized to stifle open models in ways that have nothing to do with safety. Please speak up in favor of open source and open weights, and against proposed legislation like the TRACE Act.",
+    "image": "",
+    "url": "https://www.deeplearning.ai/the-batch/issue-384/",
+    "issue": 384,
+    "date": "2026-12-18T07:00:00.000-08:00"
+  },
+  {
     "title": "Amazon’s Open Model, A Cryptic Warning, Meta’s Latest AI Gadget, Research on Agentic Memory",
     "summary": "AI chatbots are terrible for learning. Mainstream AI systems are great at giving you an answer and at completing tasks. But research shows that letting AI think for you means you learn and retain less. To complement all the work done making AI smarter, we need an equal effort to make people smarter. I spoke at Fortune AI Brainstorm about this on Tuesday, an…",
     "image": "",
@@ -38,13 +46,5 @@
     "url": "https://www.deeplearning.ai/the-batch/issue-379/",
     "issue": 379,
     "date": "2026-11-13T07:00:00.000-08:00"
-  },
-  {
-    "title": "Gemini 4 Carbon Heads Toward Wider Availability, What Anthropic's IPO Means for Developers, Genie 4 Combines with Gemini to Train Robots",
-    "summary": "LinkedIn data shows that AI has helped create 2 million jobs. Further, AI Engineer is among the top 10 fastest-growing jobs in seven major economies. I know many people are worried about job loss —and there have been painful layoffs. At the same time, the LinkedIn data undermines the jobpocalypse story that AI is leading to massive unemployment. Of the many…",
-    "image": "",
-    "url": "https://www.deeplearning.ai/the-batch/issue-378/",
-    "issue": 378,
-    "date": "2026-11-06T07:00:00.000-08:00"
   }
 ]
