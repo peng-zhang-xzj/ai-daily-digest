@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T22:00:14.959043+00:00",
+  "updated_at": "2026-12-18T23:26:06.921454+00:00",
   "sources": {
     "papers": {
       "count": 40,
@@ -10,8 +10,8 @@
       "error": null
     },
     "batch": {
-      "count": 6,
-      "error": null
+      "count": 0,
+      "error": "HTTP Error 401: Unauthorized"
     }
   }
 }
