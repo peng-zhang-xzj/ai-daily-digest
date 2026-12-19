@@ -53,7 +53,7 @@
       "Yixing Zhang",
       "Zhuoyu Wu"
     ],
-    "upvotes": 65,
+    "upvotes": 66,
     "url": "https://huggingface.co/papers/2612.29160",
     "arxiv": "https://arxiv.org/abs/2612.29160",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.29160",
@@ -538,6 +538,21 @@
     "date": "2026-12-17"
   },
   {
+    "title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
+    "summary": "Pelican-Sim 2.0 is a unified world model simulator that predicts visual outcomes of actions or instructions across navigation, driving, manipulation, and mobile manipulation using composable action videos, a three-stream diffusion transformer, staged training, and keyframe memory to achieve top benchmark results.",
+    "authors": [
+      "Shilong Zou",
+      "Qinghua Xing",
+      "Guoze Sun",
+      "Shilin Zhang"
+    ],
+    "upvotes": 14,
+    "url": "https://huggingface.co/papers/2612.28983",
+    "arxiv": "https://arxiv.org/abs/2612.28983",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.28983",
+    "date": "2026-12-18"
+  },
+  {
     "title": "ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree",
     "summary": "ARISE uses a vision-language model to rehearse and revise tool-center-point trajectories through a stage-structured skill tree evolved by offline recursive self-improvement, improving robot manipulation success and enabling zero-shot transfer to unseen action sources.",
     "authors": [
@@ -581,20 +596,5 @@
     "arxiv": "https://arxiv.org/abs/2612.10899",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.10899",
     "date": "2026-12-17"
-  },
-  {
-    "title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
-    "summary": "Pelican-Sim 2.0 is a unified world model simulator that predicts visual outcomes of actions or instructions across navigation, driving, manipulation, and mobile manipulation using composable action videos, a three-stream diffusion transformer, staged training, and keyframe memory to achieve top benchmark results.",
-    "authors": [
-      "Shilong Zou",
-      "Qinghua Xing",
-      "Guoze Sun",
-      "Shilin Zhang"
-    ],
-    "upvotes": 13,
-    "url": "https://huggingface.co/papers/2612.28983",
-    "arxiv": "https://arxiv.org/abs/2612.28983",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.28983",
-    "date": "2026-12-18"
   }
 ]
