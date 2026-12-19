@@ -2,7 +2,7 @@
 (() => {
   "use strict";
 
-  const TABS = ["papers", "news", "batch"];
+  const TABS = ["papers", "news", "batch", "videos", "community"];
   const LS_READ = "add_read", LS_STAR = "add_star", LS_THEME = "add_theme";
 
   const store = {
@@ -12,7 +12,8 @@
   let readSet = store.get(LS_READ);
   let starSet = store.get(LS_STAR);
 
-  const state = { tab: "papers", data: { papers: [], news: [], batch: [] },
+  const state = { tab: "papers",
+                  data: { papers: [], news: [], batch: [], videos: [], community: [] },
                   q: "", unreadOnly: false };
 
   const el = (s) => document.querySelector(s);
@@ -38,10 +39,16 @@
     let tag = "";
     if (tab === "papers") tag = it.upvotes ? `▲${it.upvotes}` : "paper";
     else if (tab === "news") tag = it.source || hostOf(it.url) || "news";
-    else tag = it.issue ? `Issue ${it.issue}` : "周刊";
+    else if (tab === "batch") tag = it.issue ? `Issue ${it.issue}` : "周刊";
+    else if (tab === "videos") tag = it.source || "YouTube";
+    else if (tab === "community") tag =
+      `▲${it.points || 0}${it.comments ? ` 💬${it.comments}` : ""}`;
 
+    const openLabel = tab === "videos" ? "▶ 观看 ↗"
+      : tab === "community" ? "原帖 ↗" : "原文 ↗";
     const links =
-      (it.url ? `<a href="${esc(it.url)}" target="_blank" rel="noopener">原文 ↗</a>` : "") +
+      (it.url ? `<a href="${esc(it.url)}" target="_blank" rel="noopener">${openLabel}</a>` : "") +
+      (it.discussion && it.discussion !== it.url ? `<a href="${esc(it.discussion)}" target="_blank" rel="noopener">💬 讨论 ↗</a>` : "") +
       (it.arxiv ? `<a href="${esc(it.arxiv)}" target="_blank" rel="noopener">arXiv ↗</a>` : "") +
       (it.alphaxiv ? `<a href="${esc(it.alphaxiv)}" target="_blank" rel="noopener">alphaXiv 💬 读+AI对话 ↗</a>` : "");
     const authors = (it.authors || []).join(", ");
@@ -145,9 +152,10 @@
       try { const r = await fetch(`data/${n}.json`, { cache: "no-store" }); return r.ok ? await r.json() : []; }
       catch { return []; }
     };
-    const [papers, news, batch, meta] = await Promise.all(
-      [grab("papers"), grab("news"), grab("batch"), grab("meta")]);
-    state.data = { papers, news, batch };
+    const [papers, news, batch, videos, community, meta] = await Promise.all(
+      [grab("papers"), grab("news"), grab("batch"),
+       grab("videos"), grab("community"), grab("meta")]);
+    state.data = { papers, news, batch, videos, community };
     if (meta && meta.updated_at) {
       const d = new Date(meta.updated_at);
       el("#updated").textContent = "更新于 " + (isNaN(d) ? meta.updated_at

@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "title": "OpenAI Bounces Back, Qwen4 Goes Local, Gemini's Live Model, RSI In Action",
+    "summary": "The open weight model movement is at a precarious moment. AI safety continues to be weaponized to stifle open models in ways that have nothing to do with safety. Please speak up in favor of open source and open weights, and against proposed legislation like the TRACE Act.",
+    "image": "",
+    "url": "https://www.deeplearning.ai/the-batch/issue-384/",
+    "issue": 384,
+    "date": "2026-12-18T07:00:00.000-08:00"
+  },
+  {
+    "title": "Amazon’s Open Model, A Cryptic Warning, Meta’s Latest AI Gadget, Research on Agentic Memory",
+    "summary": "AI chatbots are terrible for learning. Mainstream AI systems are great at giving you an answer and at completing tasks. But research shows that letting AI think for you means you learn and retain less. To complement all the work done making AI smarter, we need an equal effort to make people smarter. I spoke at Fortune AI Brainstorm about this on Tuesday, an…",
+    "image": "",
+    "url": "https://www.deeplearning.ai/the-batch/issue-383/",
+    "issue": 383,
+    "date": "2026-12-11T07:00:35.000-08:00"
+  },
+  {
+    "title": "Building Agent Harnesses, Proving the Riemann Hypothesis, GPT-6.2 Astra, Java Security Holes, Video Model Physics",
+    "summary": "We just launched “Agent Harness Engineering” on DeepLearning.AI, a short course that teaches the basics of building an agent harness in about an hour. One new feature: This comes with a Practice Build environment (shown in the image below) in which you can prompt a coding agent to build an agent harness. As you build, a separate AI guide (the green area) wa…",
+    "image": "",
+    "url": "https://www.deeplearning.ai/the-batch/issue-382/",
+    "issue": 382,
+    "date": "2026-12-04T07:00:00.000-08:00"
+  },
+  {
+    "title": "Google Orchestrator, llama.cpp 1.0, The \"Token Tax,\" and Agent Messaging",
+    "summary": "I look forward to seeing many of you at AI Dev in New York City on Monday Nov 30th!",
+    "image": "",
+    "url": "https://www.deeplearning.ai/the-batch/issue-381/",
+    "issue": 381,
+    "date": "2026-11-27T07:00:00.000-08:00"
+  },
+  {
+    "title": "Jensen Huang’s Nvidia legacy, Claude Fable 5.2 and Anthropic’s IPO, World Labs Releases Atlas to Developers",
+    "summary": "I was saddened to hear about Jensen Huang resigning from Nvidia last week. Yes, Jensen made serious mistakes. At the same time, he is a brilliant leader that has done tremendous work growing AI — providing compute to power training and inference, championing open source, and more — while turning Nvidia into one of the most valuable companies in the world.",
+    "image": "",
+    "url": "https://www.deeplearning.ai/the-batch/issue-380/",
+    "issue": 380,
+    "date": "2026-11-20T07:00:00.000-08:00"
+  },
+  {
+    "title": "GPT-6 Cyber Versus Linux, The Problem With LLM-Powered Search, LLMs Edit Model Weights, Agentic Doc Retrieval",
+    "summary": "Building an agent harness has been a rapidly growing method to build an AI agent. The OpenWorkerproject just released the open source OpenWorker Agent Harness SDK, which I invite you to check out. If you have not built an agent harness before, I encourage you to do so. (This skill is reflected in the AI Engineering Skills Map, and job interviews increasingl…",
+    "image": "",
+    "url": "https://www.deeplearning.ai/the-batch/issue-379/",
+    "issue": 379,
+    "date": "2026-11-13T07:00:00.000-08:00"
+  }
+]

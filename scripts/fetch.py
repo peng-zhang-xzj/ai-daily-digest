@@ -15,6 +15,7 @@ import re
 import sys
 import urllib.request
 import urllib.error
+import urllib.parse
 from datetime import datetime, timezone, timedelta
 from html import unescape
 from pathlib import Path
@@ -197,6 +198,124 @@ def fetch_batch(limit=6):
 
 
 # --------------------------------------------------------------------------- #
+# 4. YouTube — curated AI channels via per-channel RSS (no API key needed).
+#    channel_id feeds are stable; the channel NAME is read from the feed itself,
+#    so a mislabeled id still shows the correct author.
+# --------------------------------------------------------------------------- #
+YT_CHANNELS = [
+    "UCZHmQk67mSJgfCCTn7xBfew",  # Yannic Kilcher
+    "UCbfYPyITQ-7l4upoX8nvctg",  # Two Minute Papers
+    "UCPk8m_r6fkUSYmvgCBwq-sw",  # Andrej Karpathy
+    "UCNJ1Ymd5yFuUPtn21xtRbbw",  # AI Explained
+    "UCawZsQWqfGSbCI5yjkdVkTA",  # Matthew Berman
+    "UCfzlCWGWYyIQ0aLC5w48gBQ",  # sentdex
+]
+YT_NS = {"a": "http://www.w3.org/2005/Atom",
+         "yt": "http://www.youtube.com/xml/schemas/2015",
+         "media": "http://search.yahoo.com/mrss/"}
+
+
+def fetch_youtube(limit=12, per_channel=3, days_back=14):
+    cutoff = datetime.now(timezone.utc) - timedelta(days=days_back)
+    items = []
+    for cid in YT_CHANNELS:
+        url = f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}"
+        try:
+            root = ET.fromstring(get(url))
+        except Exception as e:
+            print(f"[videos] {cid}: {e}", file=sys.stderr)
+            continue
+        channel = (root.findtext("a:title", default="", namespaces=YT_NS) or "").strip()
+        kept = 0
+        for e in root.findall("a:entry", YT_NS):
+            if kept >= per_channel:
+                break
+            title = (e.findtext("a:title", default="", namespaces=YT_NS) or "").strip()
+            link_el = e.find("a:link", YT_NS)
+            link = link_el.get("href") if link_el is not None else ""
+            if "/shorts/" in link:          # skip low-substance Shorts
+                continue
+            pub = (e.findtext("a:published", default="", namespaces=YT_NS) or "").strip()
+            try:
+                ts = datetime.fromisoformat(pub.replace("Z", "+00:00"))
+            except Exception:
+                ts = datetime(1970, 1, 1, tzinfo=timezone.utc)
+            if ts < cutoff:
+                continue
+            desc = ""
+            grp = e.find("media:group", YT_NS)
+            if grp is not None:
+                desc = (grp.findtext("media:description", default="", namespaces=YT_NS) or "")
+            if not title or not link:
+                continue
+            items.append({
+                "title": strip_html(title),
+                "summary": clamp(strip_html(desc), 240),
+                "url": link,
+                "source": channel or "YouTube",
+                "date": pub,
+                "_ts": ts,
+            })
+            kept += 1
+    items.sort(key=lambda x: x["_ts"], reverse=True)
+    for it in items:
+        it.pop("_ts", None)
+    return items[:limit]
+
+
+# --------------------------------------------------------------------------- #
+# 5. Community buzz — Hacker News (Algolia API, no key). The signal for which
+#    new models / techniques people are actually discussing right now; the
+#    comment count is a proxy for discussion intensity.
+# --------------------------------------------------------------------------- #
+HN_QUERIES = ["LLM", "GPT", "AI agent", "open weights model", "fine-tuning",
+              "Claude", "Gemini", "DeepSeek", "Qwen", "Llama", "OpenAI", "Anthropic"]
+# Light relevance gate: a hit is kept only if its title looks AI/ML-related,
+# so broad queries (e.g. "transformer", "model") don't pull in off-topic noise.
+HN_RELEVANT = re.compile(
+    r"\b(ai|a\.i\.|llm|llms|gpt|chatgpt|claude|opus|sonnet|haiku|gemini|qwen|deepseek|"
+    r"mistral|llama|anthropic|openai|grok|codex|copilot|cursor|sora|veo|nano|"
+    r"model|models|agent|agents|agentic|transformer|diffusion|embedding\w*|rag|"
+    r"inference|fine-?tun\w*|pretrain\w*|neural|machine learning|ml|dataset|benchmark|"
+    r"reasoning|multimodal|vision-language|prompt\w*|hugging ?face|ollama|vllm)\b", re.I)
+
+
+def fetch_community(limit=12, min_points=40, days_back=3):
+    since = int((datetime.now(timezone.utc) - timedelta(days=days_back)).timestamp())
+    by_id = {}
+    for q in HN_QUERIES:
+        qq = urllib.parse.quote(q)
+        url = (f"https://hn.algolia.com/api/v1/search_by_date?query={qq}"
+               f"&tags=story&numericFilters=points>{min_points},created_at_i>{since}"
+               f"&hitsPerPage=30")
+        try:
+            hits = json.loads(get(url)).get("hits", [])
+        except Exception as e:
+            print(f"[community] {q}: {e}", file=sys.stderr)
+            continue
+        for h in hits:
+            oid = h.get("objectID")
+            if not oid or oid in by_id:
+                continue
+            title = (h.get("title") or "").strip()
+            if not title or not HN_RELEVANT.search(title):
+                continue
+            hn_url = f"https://news.ycombinator.com/item?id={oid}"
+            by_id[oid] = {
+                "title": strip_html(title),
+                "summary": "",
+                "url": h.get("url") or hn_url,
+                "discussion": hn_url,
+                "source": "Hacker News",
+                "points": h.get("points", 0),
+                "comments": h.get("num_comments", 0),
+                "date": h.get("created_at", ""),
+            }
+    out = sorted(by_id.values(), key=lambda x: (-(x["points"] or 0), -(x["comments"] or 0)))
+    return out[:limit]
+
+
+# --------------------------------------------------------------------------- #
 try:
     from enrich import enrich
 except Exception:
@@ -204,25 +323,41 @@ except Exception:
         return items
 
 
-def run_one(name, fn):
+def run_one(name, fn, keep_on_empty=False):
+    """Fetch one source. If keep_on_empty and the fetch yields nothing (or
+    throws), keep the previous data file instead of clobbering it with []."""
+    path = DATA / f"{name}.json"
     try:
-        data = fn()
-        data = enrich(data)
-        (DATA / f"{name}.json").write_text(
-            json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8"
-        )
-        print(f"[{name}] ok: {len(data)} items")
-        return len(data), None
+        data = enrich(fn())
     except Exception as e:
-        (DATA / f"{name}.json").write_text("[]", encoding="utf-8")
+        data, err = [], str(e)
         print(f"[{name}] FAILED: {e}", file=sys.stderr)
-        return 0, str(e)
+    else:
+        err = None
+    if not data and keep_on_empty and path.exists():
+        try:
+            prev = json.loads(path.read_text(encoding="utf-8"))
+        except Exception:
+            prev = []
+        if prev:
+            print(f"[{name}] empty fetch -> kept previous {len(prev)} items")
+            return len(prev), (err or "empty-fetch-kept-previous")
+    path.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"[{name}] {'ok' if err is None else 'wrote'}: {len(data)} items")
+    return len(data), err
 
 
 def main():
     meta = {"updated_at": datetime.now(timezone.utc).isoformat(), "sources": {}}
-    for name, fn in (("papers", fetch_hf), ("news", fetch_news), ("batch", fetch_batch)):
-        count, err = run_one(name, fn)
+    jobs = (
+        ("papers", fetch_hf, False),
+        ("news", fetch_news, False),
+        ("batch", fetch_batch, True),       # batch source is flaky -> keep last good
+        ("videos", fetch_youtube, True),
+        ("community", fetch_community, True),
+    )
+    for name, fn, keep in jobs:
+        count, err = run_one(name, fn, keep_on_empty=keep)
         meta["sources"][name] = {"count": count, "error": err}
     (DATA / "meta.json").write_text(
         json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8"

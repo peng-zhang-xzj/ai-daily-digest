@@ -1,0 +1,122 @@
+[
+  {
+    "title": "I don't want your Claude output",
+    "summary": "",
+    "url": "https://news.ycombinator.com/item?id=50927814",
+    "discussion": "https://news.ycombinator.com/item?id=50927814",
+    "source": "Hacker News",
+    "points": 1899,
+    "comments": 847,
+    "date": "2026-12-16T23:28:40Z"
+  },
+  {
+    "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+    "summary": "",
+    "url": "https://twitter.com/mark_k/status/2134189805395120497",
+    "discussion": "https://news.ycombinator.com/item?id=50965083",
+    "source": "Hacker News",
+    "points": 1796,
+    "comments": 659,
+    "date": "2026-12-19T14:06:24Z"
+  },
+  {
+    "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+    "summary": "",
+    "url": "https://github.com/the-shop/mitnc",
+    "discussion": "https://news.ycombinator.com/item?id=50966598",
+    "source": "Hacker News",
+    "points": 1520,
+    "comments": 385,
+    "date": "2026-12-19T16:14:51Z"
+  },
+  {
+    "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+    "summary": "",
+    "url": "https://news.ycombinator.com/item?id=50968353",
+    "discussion": "https://news.ycombinator.com/item?id=50968353",
+    "source": "Hacker News",
+    "points": 880,
+    "comments": 302,
+    "date": "2026-12-19T18:29:30Z"
+  },
+  {
+    "title": "Gemini Helium",
+    "summary": "",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "discussion": "https://news.ycombinator.com/item?id=50953587",
+    "source": "Hacker News",
+    "points": 806,
+    "comments": 658,
+    "date": "2026-12-18T16:33:12Z"
+  },
+  {
+    "title": "Anthropic's Rattle Language",
+    "summary": "",
+    "url": "https://github.com/anthropics/rattle",
+    "discussion": "https://news.ycombinator.com/item?id=50953345",
+    "source": "Hacker News",
+    "points": 791,
+    "comments": 440,
+    "date": "2026-12-18T16:15:01Z"
+  },
+  {
+    "title": "Expanding our safeguards on AI research",
+    "summary": "",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "discussion": "https://news.ycombinator.com/item?id=50960304",
+    "source": "Hacker News",
+    "points": 744,
+    "comments": 759,
+    "date": "2026-12-19T01:45:19Z"
+  },
+  {
+    "title": "Claude Conjectures",
+    "summary": "",
+    "url": "https://www.anthropic.com/conjectures",
+    "discussion": "https://news.ycombinator.com/item?id=50938868",
+    "source": "Hacker News",
+    "points": 673,
+    "comments": 406,
+    "date": "2026-12-17T17:05:34Z"
+  },
+  {
+    "title": "Three bugs in Anthropic's verified Rattle parser",
+    "summary": "",
+    "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+    "discussion": "https://news.ycombinator.com/item?id=50958822",
+    "source": "Hacker News",
+    "points": 557,
+    "comments": 148,
+    "date": "2026-12-18T23:17:24Z"
+  },
+  {
+    "title": "GPT‑Live‑1.2 with full-duplex video",
+    "summary": "",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+    "discussion": "https://news.ycombinator.com/item?id=50953208",
+    "source": "Hacker News",
+    "points": 468,
+    "comments": 207,
+    "date": "2026-12-18T16:04:39Z"
+  },
+  {
+    "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+    "summary": "",
+    "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+    "discussion": "https://news.ycombinator.com/item?id=50938539",
+    "source": "Hacker News",
+    "points": 459,
+    "comments": 199,
+    "date": "2026-12-17T16:45:43Z"
+  },
+  {
+    "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+    "summary": "",
+    "url": "https://github.com/V3sr/chonk.cpp",
+    "discussion": "https://news.ycombinator.com/item?id=50956530",
+    "source": "Hacker News",
+    "points": 408,
+    "comments": 116,
+    "date": "2026-12-18T19:57:18Z"
+  }
+]
