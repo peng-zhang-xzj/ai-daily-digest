@@ -8,7 +8,7 @@
       "Vasilii Kudryavtsev",
       "German Berezin"
     ],
-    "upvotes": 97,
+    "upvotes": 101,
     "url": "https://huggingface.co/papers/2612.23279",
     "arxiv": "https://arxiv.org/abs/2612.23279",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.23279",
@@ -38,7 +38,7 @@
       "Yixing Zhang",
       "Zhuoyu Wu"
     ],
-    "upvotes": 68,
+    "upvotes": 69,
     "url": "https://huggingface.co/papers/2612.29160",
     "arxiv": "https://arxiv.org/abs/2612.29160",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.29160",
@@ -68,7 +68,7 @@
       "Xueying Ding",
       "Harish Adsule"
     ],
-    "upvotes": 52,
+    "upvotes": 53,
     "url": "https://huggingface.co/papers/2612.25628",
     "arxiv": "https://arxiv.org/abs/2612.25628",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.25628",
@@ -83,7 +83,7 @@
       "Hangyu Ran",
       "Shuangjie Fan"
     ],
-    "upvotes": 51,
+    "upvotes": 52,
     "url": "https://huggingface.co/papers/2612.29132",
     "arxiv": "https://arxiv.org/abs/2612.29132",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.29132",
@@ -180,6 +180,21 @@
     "date": "2026-12-18"
   },
   {
+    "title": "Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models",
+    "summary": "AudioGram benchmark evaluates whether large language models can read spectrograms and write executable programs to synthesize sound, revealing domain-specific asymmetries and gaps between acoustic modeling and semantic recovery.",
+    "authors": [
+      "Changhao Pan",
+      "Xueyi Pu",
+      "Yifu Chen",
+      "Ruiqi Li"
+    ],
+    "upvotes": 21,
+    "url": "https://huggingface.co/papers/2612.22854",
+    "arxiv": "https://arxiv.org/abs/2612.22854",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.22854",
+    "date": "2026-12-18"
+  },
+  {
     "title": "SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos",
     "summary": "Answering spatial questions from monocular video requires inferring 3D relationships from a sequence of partial 2D views. The evidence for a question is scattered across time and viewpoints, so a model must identify the relevant observations and relate them in a common reference frame. Processing the entire video to g…",
     "authors": [
@@ -192,21 +207,6 @@
     "url": "https://huggingface.co/papers/2612.26210",
     "arxiv": "https://arxiv.org/abs/2612.26210",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.26210",
-    "date": "2026-12-18"
-  },
-  {
-    "title": "Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models",
-    "summary": "AudioGram benchmark evaluates whether large language models can read spectrograms and write executable programs to synthesize sound, revealing domain-specific asymmetries and gaps between acoustic modeling and semantic recovery.",
-    "authors": [
-      "Changhao Pan",
-      "Xueyi Pu",
-      "Yifu Chen",
-      "Ruiqi Li"
-    ],
-    "upvotes": 20,
-    "url": "https://huggingface.co/papers/2612.22854",
-    "arxiv": "https://arxiv.org/abs/2612.22854",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.22854",
     "date": "2026-12-18"
   },
   {
@@ -300,6 +300,21 @@
     "date": "2026-12-18"
   },
   {
+    "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+    "summary": "A 35B-parameter search agent is trained with self-generated questions and asynchronous reinforcement learning in a local web-like corpus, improving long-horizon search accuracy and achieving strong benchmark results.",
+    "authors": [
+      "Siqi Miao",
+      "Xuehan Xiong",
+      "Youbao Tang",
+      "Bo Wu"
+    ],
+    "upvotes": 14,
+    "url": "https://huggingface.co/papers/2612.28290",
+    "arxiv": "https://arxiv.org/abs/2612.28290",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.28290",
+    "date": "2026-12-18"
+  },
+  {
     "title": "ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree",
     "summary": "ARISE uses a vision-language model to rehearse and revise tool-center-point trajectories through a stage-structured skill tree evolved by offline recursive self-improvement, improving robot manipulation success and enabling zero-shot transfer to unseen action sources.",
     "authors": [
@@ -327,21 +342,6 @@
     "url": "https://huggingface.co/papers/2612.27713",
     "arxiv": "https://arxiv.org/abs/2612.27713",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.27713",
-    "date": "2026-12-18"
-  },
-  {
-    "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
-    "summary": "A 35B-parameter search agent is trained with self-generated questions and asynchronous reinforcement learning in a local web-like corpus, improving long-horizon search accuracy and achieving strong benchmark results.",
-    "authors": [
-      "Siqi Miao",
-      "Xuehan Xiong",
-      "Youbao Tang",
-      "Bo Wu"
-    ],
-    "upvotes": 13,
-    "url": "https://huggingface.co/papers/2612.28290",
-    "arxiv": "https://arxiv.org/abs/2612.28290",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.28290",
     "date": "2026-12-18"
   },
   {
