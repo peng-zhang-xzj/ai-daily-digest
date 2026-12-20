@@ -1,22 +1,12 @@
 [
   {
-    "title": "I don't want your Claude output",
-    "summary": "",
-    "url": "https://news.ycombinator.com/item?id=50927814",
-    "discussion": "https://news.ycombinator.com/item?id=50927814",
-    "source": "Hacker News",
-    "points": 1899,
-    "comments": 847,
-    "date": "2026-12-16T23:28:40Z"
-  },
-  {
     "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
     "summary": "",
     "url": "https://twitter.com/mark_k/status/2134189805395120497",
     "discussion": "https://news.ycombinator.com/item?id=50965083",
     "source": "Hacker News",
-    "points": 1796,
-    "comments": 659,
+    "points": 2833,
+    "comments": 934,
     "date": "2026-12-19T14:06:24Z"
   },
   {
@@ -25,19 +15,39 @@
     "url": "https://github.com/the-shop/mitnc",
     "discussion": "https://news.ycombinator.com/item?id=50966598",
     "source": "Hacker News",
-    "points": 1520,
-    "comments": 385,
+    "points": 2067,
+    "comments": 497,
     "date": "2026-12-19T16:14:51Z"
   },
   {
-    "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+    "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
     "summary": "",
     "url": "https://news.ycombinator.com/item?id=50968353",
     "discussion": "https://news.ycombinator.com/item?id=50968353",
     "source": "Hacker News",
-    "points": 880,
-    "comments": 302,
+    "points": 1786,
+    "comments": 534,
     "date": "2026-12-19T18:29:30Z"
+  },
+  {
+    "title": "Block Anthropic traffic from your websites",
+    "summary": "",
+    "url": "https://github.com/LEXUGE/robotic",
+    "discussion": "https://news.ycombinator.com/item?id=50976255",
+    "source": "Hacker News",
+    "points": 1295,
+    "comments": 550,
+    "date": "2026-12-20T12:37:23Z"
+  },
+  {
+    "title": "Don't pay Claude API rates",
+    "summary": "",
+    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+    "discussion": "https://news.ycombinator.com/item?id=50971112",
+    "source": "Hacker News",
+    "points": 948,
+    "comments": 429,
+    "date": "2026-12-19T22:47:07Z"
   },
   {
     "title": "Gemini Helium",
@@ -45,8 +55,8 @@
     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
     "discussion": "https://news.ycombinator.com/item?id=50953587",
     "source": "Hacker News",
-    "points": 806,
-    "comments": 658,
+    "points": 825,
+    "comments": 671,
     "date": "2026-12-18T16:33:12Z"
   },
   {
@@ -55,8 +65,8 @@
     "url": "https://github.com/anthropics/rattle",
     "discussion": "https://news.ycombinator.com/item?id=50953345",
     "source": "Hacker News",
-    "points": 791,
-    "comments": 440,
+    "points": 810,
+    "comments": 458,
     "date": "2026-12-18T16:15:01Z"
   },
   {
@@ -65,19 +75,9 @@
     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
     "discussion": "https://news.ycombinator.com/item?id=50960304",
     "source": "Hacker News",
-    "points": 744,
-    "comments": 759,
+    "points": 807,
+    "comments": 818,
     "date": "2026-12-19T01:45:19Z"
-  },
-  {
-    "title": "Claude Conjectures",
-    "summary": "",
-    "url": "https://www.anthropic.com/conjectures",
-    "discussion": "https://news.ycombinator.com/item?id=50938868",
-    "source": "Hacker News",
-    "points": 673,
-    "comments": 406,
-    "date": "2026-12-17T17:05:34Z"
   },
   {
     "title": "Three bugs in Anthropic's verified Rattle parser",
@@ -85,8 +85,8 @@
     "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
     "discussion": "https://news.ycombinator.com/item?id=50958822",
     "source": "Hacker News",
-    "points": 557,
-    "comments": 148,
+    "points": 579,
+    "comments": 154,
     "date": "2026-12-18T23:17:24Z"
   },
   {
@@ -95,28 +95,28 @@
     "url": "https://openai.com/index/introducing-gpt-live-1-2/",
     "discussion": "https://news.ycombinator.com/item?id=50953208",
     "source": "Hacker News",
-    "points": 468,
-    "comments": 207,
+    "points": 480,
+    "comments": 213,
     "date": "2026-12-18T16:04:39Z"
   },
   {
-    "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+    "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
     "summary": "",
-    "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
-    "discussion": "https://news.ycombinator.com/item?id=50938539",
+    "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+    "discussion": "https://news.ycombinator.com/item?id=50972876",
     "source": "Hacker News",
-    "points": 459,
-    "comments": 199,
-    "date": "2026-12-17T16:45:43Z"
+    "points": 467,
+    "comments": 223,
+    "date": "2026-12-20T02:44:21Z"
   },
   {
-    "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+    "title": "Ask HN: How can one help improve open models?",
     "summary": "",
-    "url": "https://github.com/V3sr/chonk.cpp",
-    "discussion": "https://news.ycombinator.com/item?id=50956530",
+    "url": "https://news.ycombinator.com/item?id=50960937",
+    "discussion": "https://news.ycombinator.com/item?id=50960937",
     "source": "Hacker News",
-    "points": 408,
-    "comments": 116,
-    "date": "2026-12-18T19:57:18Z"
+    "points": 438,
+    "comments": 163,
+    "date": "2026-12-19T03:07:18Z"
   }
 ]
