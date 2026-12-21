@@ -1,5 +1,12 @@
 [
   {
+    "title": "Claude Opus 5.6 Is the Most Confusing AI I’ve Ever Used",
+    "summary": "Try JetBrains Junie Eco Mode and use fewer tokens on coding tasks 👉 https://jb.gg/f8l6l6 Thanks to JetBrains for sponsoring this video. Claude Opus 5.6 built a 3-on-3 arena game in three prompts. Then I put it to work on Scarlet, my AI vid…",
+    "url": "https://www.youtube.com/watch?v=8uLH3ik23T0",
+    "source": "Matthew Berman",
+    "date": "2026-12-21T19:56:42+00:00"
+  },
+  {
     "title": "Anthropic Massively Broadens Claude's AI Research Blocks",
     "summary": "Anthropic news post: https://www.anthropic.com/news/expanding-safeguards-ai-research Neural Networks from Scratch book: https://nnfs.io Channel membership: https://www.youtube.com/channel/UCfzlCWGWYyIQ0aLC5w48gBQ/join Twitter: https://twit…",
     "url": "https://www.youtube.com/watch?v=l_d4oNpXy7I",
@@ -49,24 +56,10 @@
     "date": "2026-12-15T12:39:27+00:00"
   },
   {
-    "title": "What xQc Gets Right About AI",
-    "summary": "Get 1,000 free credits from today’s sponsor, Firecrawl 👉 https://firecrawl.dev/ff The code FORWARDFUTURE is applied automatically when you sign up through that link. xQc is building his own games with AI. He tells agents to “swarm,” builds…",
-    "url": "https://www.youtube.com/watch?v=I_DQY3v5Hfo",
-    "source": "Matthew Berman",
-    "date": "2026-12-15T06:37:02+00:00"
-  },
-  {
     "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
     "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers My earlier interviews with the creators: Demis Hassabis: https://www.youtube.com/watch?v=huAwzBR8WM John Jumper: https://www.youtube.com/watch?v=Vhcwjzeukt…",
     "url": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
     "source": "Two Minute Papers",
     "date": "2026-12-14T08:23:10+00:00"
-  },
-  {
-    "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
-    "summary": "Frontier models are now being paused at the discretion of the NSA, while labs debate the best mechanisms for ensuring humans control the future. From Anthropic’s proposal and Dario’s new essay, to OpenAI’s bold move and TheInformation leak…",
-    "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
-    "source": "AI Explained",
-    "date": "2026-12-07T15:40:40+00:00"
   }
 ]

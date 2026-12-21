@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-21T06:07:16.061372+00:00",
+  "updated_at": "2026-12-21T22:00:41.995228+00:00",
   "sources": {
     "papers": {
-      "count": 12,
+      "count": 35,
       "error": null
     },
     "news": {
@@ -14,7 +14,7 @@
       "error": null
     },
     "videos": {
-      "count": 10,
+      "count": 9,
       "error": null
     },
     "community": {

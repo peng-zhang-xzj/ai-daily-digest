@@ -5,8 +5,8 @@
     "url": "https://twitter.com/mark_k/status/2134189805395120497",
     "discussion": "https://news.ycombinator.com/item?id=50965083",
     "source": "Hacker News",
-    "points": 2883,
-    "comments": 942,
+    "points": 2926,
+    "comments": 961,
     "date": "2026-12-19T14:06:24Z"
   },
   {
@@ -15,8 +15,8 @@
     "url": "https://github.com/the-shop/mitnc",
     "discussion": "https://news.ycombinator.com/item?id=50966598",
     "source": "Hacker News",
-    "points": 2098,
-    "comments": 510,
+    "points": 2147,
+    "comments": 528,
     "date": "2026-12-19T16:14:51Z"
   },
   {
@@ -25,9 +25,19 @@
     "url": "https://news.ycombinator.com/item?id=50968353",
     "discussion": "https://news.ycombinator.com/item?id=50968353",
     "source": "Hacker News",
-    "points": 1844,
-    "comments": 547,
+    "points": 1877,
+    "comments": 559,
     "date": "2026-12-19T18:29:30Z"
+  },
+  {
+    "title": "Goodbye, Anthropic",
+    "summary": "",
+    "url": "https://verne.sh/goodbye-anthropic/",
+    "discussion": "https://news.ycombinator.com/item?id=50983207",
+    "source": "Hacker News",
+    "points": 1685,
+    "comments": 888,
+    "date": "2026-12-20T23:50:36Z"
   },
   {
     "title": "Block Anthropic traffic from your websites",
@@ -35,8 +45,8 @@
     "url": "https://github.com/LEXUGE/robotic",
     "discussion": "https://news.ycombinator.com/item?id=50976255",
     "source": "Hacker News",
-    "points": 1495,
-    "comments": 613,
+    "points": 1622,
+    "comments": 654,
     "date": "2026-12-20T12:37:23Z"
   },
   {
@@ -45,49 +55,19 @@
     "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
     "discussion": "https://news.ycombinator.com/item?id=50971112",
     "source": "Hacker News",
-    "points": 970,
-    "comments": 438,
+    "points": 985,
+    "comments": 449,
     "date": "2026-12-19T22:47:07Z"
   },
   {
-    "title": "Goodbye, Anthropic",
+    "title": "I hope Anthropic don’t bring an end to our luck",
     "summary": "",
-    "url": "https://verne.sh/goodbye-anthropic/",
-    "discussion": "https://news.ycombinator.com/item?id=50983207",
+    "url": "https://simmsreeve.com/blog/lucky/",
+    "discussion": "https://news.ycombinator.com/item?id=50991352",
     "source": "Hacker News",
-    "points": 921,
-    "comments": 442,
-    "date": "2026-12-20T23:50:36Z"
-  },
-  {
-    "title": "Gemini Helium",
-    "summary": "",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-    "discussion": "https://news.ycombinator.com/item?id=50953587",
-    "source": "Hacker News",
-    "points": 826,
-    "comments": 671,
-    "date": "2026-12-18T16:33:12Z"
-  },
-  {
-    "title": "Expanding our safeguards on AI research",
-    "summary": "",
-    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-    "discussion": "https://news.ycombinator.com/item?id=50960304",
-    "source": "Hacker News",
-    "points": 812,
-    "comments": 823,
-    "date": "2026-12-19T01:45:19Z"
-  },
-  {
-    "title": "Anthropic's Rattle Language",
-    "summary": "",
-    "url": "https://github.com/anthropics/rattle",
-    "discussion": "https://news.ycombinator.com/item?id=50953345",
-    "source": "Hacker News",
-    "points": 810,
-    "comments": 466,
-    "date": "2026-12-18T16:15:01Z"
+    "points": 845,
+    "comments": 438,
+    "date": "2026-12-21T14:47:45Z"
   },
   {
     "title": "I got a live feed of everyone's Gemini chat titles",
@@ -95,9 +75,39 @@
     "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
     "discussion": "https://news.ycombinator.com/item?id=50980867",
     "source": "Hacker News",
-    "points": 615,
-    "comments": 173,
+    "points": 843,
+    "comments": 238,
     "date": "2026-12-20T19:52:05Z"
+  },
+  {
+    "title": "Expanding our safeguards on AI research",
+    "summary": "",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "discussion": "https://news.ycombinator.com/item?id=50960304",
+    "source": "Hacker News",
+    "points": 824,
+    "comments": 826,
+    "date": "2026-12-19T01:45:19Z"
+  },
+  {
+    "title": "Opus 5.6 and Sonnet 5.6",
+    "summary": "",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "discussion": "https://news.ycombinator.com/item?id=50995718",
+    "source": "Hacker News",
+    "points": 680,
+    "comments": 635,
+    "date": "2026-12-21T19:36:02Z"
+  },
+  {
+    "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+    "summary": "",
+    "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+    "discussion": "https://news.ycombinator.com/item?id=50983657",
+    "source": "Hacker News",
+    "points": 594,
+    "comments": 217,
+    "date": "2026-12-21T00:41:17Z"
   },
   {
     "title": "Three bugs in Anthropic's verified Rattle parser",
@@ -105,18 +115,8 @@
     "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
     "discussion": "https://news.ycombinator.com/item?id=50958822",
     "source": "Hacker News",
-    "points": 581,
-    "comments": 155,
+    "points": 584,
+    "comments": 157,
     "date": "2026-12-18T23:17:24Z"
-  },
-  {
-    "title": "GPT‑Live‑1.2 with full-duplex video",
-    "summary": "",
-    "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-    "discussion": "https://news.ycombinator.com/item?id=50953208",
-    "source": "Hacker News",
-    "points": 480,
-    "comments": 213,
-    "date": "2026-12-18T16:04:39Z"
   }
 ]
