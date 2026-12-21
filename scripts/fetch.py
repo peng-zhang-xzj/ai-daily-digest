@@ -350,9 +350,9 @@ def run_one(name, fn, keep_on_empty=False):
 def main():
     meta = {"updated_at": datetime.now(timezone.utc).isoformat(), "sources": {}}
     jobs = (
-        ("papers", fetch_hf, False),
-        ("news", fetch_news, False),
-        ("batch", fetch_batch, True),       # batch source is flaky -> keep last good
+        ("papers", fetch_hf, True),
+        ("news", fetch_news, True),
+        ("batch", fetch_batch, True),       # flaky sources -> keep last good on empty/error
         ("videos", fetch_youtube, True),
         ("community", fetch_community, True),
     )

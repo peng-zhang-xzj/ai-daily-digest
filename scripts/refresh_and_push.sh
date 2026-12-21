@@ -26,12 +26,14 @@ trap 'rm -rf "$TMP_DATA"' EXIT
 cp -f data/*.json "$TMP_DATA/"
 
 if ! git fetch -q "$REMOTE" main >/dev/null 2>&1; then
-  echo "[refresh] fetch failed (token revoked/network?) — data refreshed locally, digest still OK"
+  echo "[refresh] WARNING: fetch failed (token revoked/network?) — data refreshed locally, online dashboard NOT synced"
   exit 0
 fi
 
-# Temporarily reset working-tree data/*.json so rebase onto FETCH_HEAD never conflicts on data/.
-git checkout -- data/*.json >/dev/null 2>&1 || true
+# Reset working-tree data/ to HEAD (handles both modified and newly added untracked data/*.json)
+# so rebase onto FETCH_HEAD never fails on data/.
+rm -f data/*.json
+git checkout -- data/ >/dev/null 2>&1 || true
 
 if ! git rebase -q FETCH_HEAD >/dev/null 2>&1; then
   git rebase --abort >/dev/null 2>&1 || true
@@ -41,7 +43,7 @@ if ! git rebase -q FETCH_HEAD >/dev/null 2>&1; then
     git reset --hard -q FETCH_HEAD
   else
     cp -f "$TMP_DATA"/*.json data/
-    echo "[refresh] rebase conflict or dirty worktree outside data/ — data refreshed locally, push skipped"
+    echo "[refresh] WARNING: rebase conflict or unpushed/dirty changes outside data/ — data refreshed locally, online dashboard NOT synced"
     exit 0
   fi
 fi
@@ -60,6 +62,6 @@ git -c user.name="daily-digest-bot" -c user.email="noreply@local" \
 if git push "$REMOTE" main >/dev/null 2>&1; then
   echo "[refresh] pushed OK"
 else
-  echo "[refresh] push failed (token revoked/network?) — data refreshed locally, digest still OK"
+  echo "[refresh] WARNING: push failed (token revoked/network?) — data refreshed locally, online dashboard NOT synced"
 fi
 exit 0
