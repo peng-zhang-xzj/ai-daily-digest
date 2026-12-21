@@ -17,6 +17,37 @@ if [ ! -s "$TOKEN_FILE" ]; then
   exit 0
 fi
 TOKEN="$(tr -d '\r\n' < "$TOKEN_FILE")"
+REMOTE="https://peng-zhang-xzj:${TOKEN}@github.com/peng-zhang-xzj/ai-daily-digest.git"
+
+# Snapshot freshly fetched data/*.json BEFORE syncing with remote so remote stale/empty
+# data commits (or 3-way JSON merges) can never overwrite or corrupt local fresh data.
+TMP_DATA="$(mktemp -d)"
+trap 'rm -rf "$TMP_DATA"' EXIT
+cp -f data/*.json "$TMP_DATA/"
+
+if ! git fetch -q "$REMOTE" main >/dev/null 2>&1; then
+  echo "[refresh] fetch failed (token revoked/network?) — data refreshed locally, digest still OK"
+  exit 0
+fi
+
+# Temporarily reset working-tree data/*.json so rebase onto FETCH_HEAD never conflicts on data/.
+git checkout -- data/*.json >/dev/null 2>&1 || true
+
+if ! git rebase -q FETCH_HEAD >/dev/null 2>&1; then
+  git rebase --abort >/dev/null 2>&1 || true
+  if [ -z "$(git status --porcelain -- . ':!data/*.json')" ] && \
+     git diff --quiet HEAD FETCH_HEAD -- . ':!data/*.json'; then
+    # Only unpushed data commits differed from remote and worktree outside data/ is clean.
+    git reset --hard -q FETCH_HEAD
+  else
+    cp -f "$TMP_DATA"/*.json data/
+    echo "[refresh] rebase conflict or dirty worktree outside data/ — data refreshed locally, push skipped"
+    exit 0
+  fi
+fi
+
+# Always lay freshly fetched local data/*.json cleanly on top of latest remote main.
+cp -f "$TMP_DATA"/*.json data/
 
 git add data/*.json
 if git diff --cached --quiet; then
@@ -26,8 +57,6 @@ fi
 git -c user.name="daily-digest-bot" -c user.email="noreply@local" \
     commit -q -m "data: auto refresh $(date -u +%Y-%m-%dT%H:%MZ)"
 
-REMOTE="https://peng-zhang-xzj:${TOKEN}@github.com/peng-zhang-xzj/ai-daily-digest.git"
-git -c pull.rebase=true pull --rebase -X theirs "$REMOTE" main >/dev/null 2>&1
 if git push "$REMOTE" main >/dev/null 2>&1; then
   echo "[refresh] pushed OK"
 else
