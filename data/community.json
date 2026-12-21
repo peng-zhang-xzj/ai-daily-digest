@@ -5,8 +5,8 @@
     "url": "https://twitter.com/mark_k/status/2134189805395120497",
     "discussion": "https://news.ycombinator.com/item?id=50965083",
     "source": "Hacker News",
-    "points": 2844,
-    "comments": 935,
+    "points": 2882,
+    "comments": 942,
     "date": "2026-12-19T14:06:24Z"
   },
   {
@@ -15,8 +15,8 @@
     "url": "https://github.com/the-shop/mitnc",
     "discussion": "https://news.ycombinator.com/item?id=50966598",
     "source": "Hacker News",
-    "points": 2072,
-    "comments": 499,
+    "points": 2095,
+    "comments": 509,
     "date": "2026-12-19T16:14:51Z"
   },
   {
@@ -25,8 +25,8 @@
     "url": "https://news.ycombinator.com/item?id=50968353",
     "discussion": "https://news.ycombinator.com/item?id=50968353",
     "source": "Hacker News",
-    "points": 1807,
-    "comments": 540,
+    "points": 1844,
+    "comments": 547,
     "date": "2026-12-19T18:29:30Z"
   },
   {
@@ -35,8 +35,8 @@
     "url": "https://github.com/LEXUGE/robotic",
     "discussion": "https://news.ycombinator.com/item?id=50976255",
     "source": "Hacker News",
-    "points": 1332,
-    "comments": 567,
+    "points": 1491,
+    "comments": 613,
     "date": "2026-12-20T12:37:23Z"
   },
   {
@@ -45,9 +45,19 @@
     "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
     "discussion": "https://news.ycombinator.com/item?id=50971112",
     "source": "Hacker News",
-    "points": 951,
-    "comments": 429,
+    "points": 970,
+    "comments": 438,
     "date": "2026-12-19T22:47:07Z"
+  },
+  {
+    "title": "Goodbye, Anthropic",
+    "summary": "",
+    "url": "https://verne.sh/goodbye-anthropic/",
+    "discussion": "https://news.ycombinator.com/item?id=50983207",
+    "source": "Hacker News",
+    "points": 887,
+    "comments": 420,
+    "date": "2026-12-20T23:50:36Z"
   },
   {
     "title": "Gemini Helium",
@@ -55,9 +65,19 @@
     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
     "discussion": "https://news.ycombinator.com/item?id=50953587",
     "source": "Hacker News",
-    "points": 825,
+    "points": 826,
     "comments": 671,
     "date": "2026-12-18T16:33:12Z"
+  },
+  {
+    "title": "Expanding our safeguards on AI research",
+    "summary": "",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "discussion": "https://news.ycombinator.com/item?id=50960304",
+    "source": "Hacker News",
+    "points": 812,
+    "comments": 823,
+    "date": "2026-12-19T01:45:19Z"
   },
   {
     "title": "Anthropic's Rattle Language",
@@ -66,18 +86,18 @@
     "discussion": "https://news.ycombinator.com/item?id=50953345",
     "source": "Hacker News",
     "points": 810,
-    "comments": 458,
+    "comments": 465,
     "date": "2026-12-18T16:15:01Z"
   },
   {
-    "title": "Expanding our safeguards on AI research",
+    "title": "I got a live feed of everyone's Gemini chat titles",
     "summary": "",
-    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-    "discussion": "https://news.ycombinator.com/item?id=50960304",
+    "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+    "discussion": "https://news.ycombinator.com/item?id=50980867",
     "source": "Hacker News",
-    "points": 809,
-    "comments": 818,
-    "date": "2026-12-19T01:45:19Z"
+    "points": 607,
+    "comments": 173,
+    "date": "2026-12-20T19:52:05Z"
   },
   {
     "title": "Three bugs in Anthropic's verified Rattle parser",
@@ -86,7 +106,7 @@
     "discussion": "https://news.ycombinator.com/item?id=50958822",
     "source": "Hacker News",
     "points": 581,
-    "comments": 154,
+    "comments": 155,
     "date": "2026-12-18T23:17:24Z"
   },
   {
@@ -98,25 +118,5 @@
     "points": 480,
     "comments": 213,
     "date": "2026-12-18T16:04:39Z"
-  },
-  {
-    "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-    "summary": "",
-    "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-    "discussion": "https://news.ycombinator.com/item?id=50972876",
-    "source": "Hacker News",
-    "points": 467,
-    "comments": 224,
-    "date": "2026-12-20T02:44:21Z"
-  },
-  {
-    "title": "Ask HN: How can one help improve open models?",
-    "summary": "",
-    "url": "https://news.ycombinator.com/item?id=50960937",
-    "discussion": "https://news.ycombinator.com/item?id=50960937",
-    "source": "Hacker News",
-    "points": 440,
-    "comments": 163,
-    "date": "2026-12-19T03:07:18Z"
   }
 ]
