@@ -23,10 +23,25 @@
       "Chen Zhong",
       "Zhenhang Weng"
     ],
-    "upvotes": 14,
+    "upvotes": 15,
     "url": "https://huggingface.co/papers/2612.10994",
     "arxiv": "https://arxiv.org/abs/2612.10994",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.10994",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+    "summary": "Web2LongTraj mines natural web corpora into source-grounded long-horizon agent trajectories and expands them with AnchorStretch and ArtifactStitch, enabling mid-training of Olmo-3 models that improves tool calling, multi-step interaction, long-horizon memory, and coding while preserving general capabilities.",
+    "authors": [
+      "Weize Liu",
+      "Yunhao Wang",
+      "Zongxia Li",
+      "Chen Qian"
+    ],
+    "upvotes": 10,
+    "url": "https://huggingface.co/papers/2612.29491",
+    "arxiv": "https://arxiv.org/abs/2612.29491",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.29491",
     "date": "2026-12-21"
   },
   {
@@ -42,21 +57,6 @@
     "url": "https://huggingface.co/papers/2612.11317",
     "arxiv": "https://arxiv.org/abs/2612.11317",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.11317",
-    "date": "2026-12-21"
-  },
-  {
-    "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
-    "summary": "Web2LongTraj mines natural web corpora into source-grounded long-horizon agent trajectories and expands them with AnchorStretch and ArtifactStitch, enabling mid-training of Olmo-3 models that improves tool calling, multi-step interaction, long-horizon memory, and coding while preserving general capabilities.",
-    "authors": [
-      "Weize Liu",
-      "Yunhao Wang",
-      "Zongxia Li",
-      "Chen Qian"
-    ],
-    "upvotes": 8,
-    "url": "https://huggingface.co/papers/2612.29491",
-    "arxiv": "https://arxiv.org/abs/2612.29491",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.29491",
     "date": "2026-12-21"
   },
   {
@@ -83,7 +83,7 @@
       "Xiaohao Liu",
       "Jiaheng Wei"
     ],
-    "upvotes": 6,
+    "upvotes": 7,
     "url": "https://huggingface.co/papers/2612.30448",
     "arxiv": "https://arxiv.org/abs/2612.30448",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.30448",
@@ -102,6 +102,21 @@
     "url": "https://huggingface.co/papers/2612.30215",
     "arxiv": "https://arxiv.org/abs/2612.30215",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.30215",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "Demystifying Thinking With Images",
+    "summary": "Systematic ablations reveal that Thinking With Images functions primarily as a learned resolution gap-filling strategy rather than a general reasoning scaffold, with gains tied to resolution mismatch and crop feedback.",
+    "authors": [
+      "Bingyang Wang",
+      "Xinyan Velocity Yu",
+      "Yunjie Tian",
+      "Haozheng Luo"
+    ],
+    "upvotes": 1,
+    "url": "https://huggingface.co/papers/2612.12272",
+    "arxiv": "https://arxiv.org/abs/2612.12272",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.12272",
     "date": "2026-12-21"
   },
   {
@@ -150,18 +165,18 @@
     "date": "2026-12-21"
   },
   {
-    "title": "Demystifying Thinking With Images",
-    "summary": "Systematic ablations reveal that Thinking With Images functions primarily as a learned resolution gap-filling strategy rather than a general reasoning scaffold, with gains tied to resolution mismatch and crop feedback.",
+    "title": "TurboReflect: Infrastructure Optimization for Efficient Agentic Reflection",
+    "summary": "Agentic reflection improves the reliability of large language models (LLMs) by chaining generation, feedback, and refinement stages over a shared context, while multiplying their inference cost. However, efficient agentic reflection faces two coupled challenges: inference engines run each stage as an independent reque…",
     "authors": [
-      "Bingyang Wang",
-      "Xinyan Velocity Yu",
-      "Yunjie Tian",
-      "Haozheng Luo"
+      "Ruixuan An",
+      "Zeyu Zhang",
+      "Xinxin Tang",
+      "Dong Gong"
     ],
     "upvotes": 0,
-    "url": "https://huggingface.co/papers/2612.12272",
-    "arxiv": "https://arxiv.org/abs/2612.12272",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.12272",
+    "url": "https://huggingface.co/papers/2612.27680",
+    "arxiv": "https://arxiv.org/abs/2612.27680",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.27680",
     "date": "2026-12-21"
   }
 ]
