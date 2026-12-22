@@ -5,8 +5,8 @@
     "url": "https://twitter.com/mark_k/status/2134189805395120497",
     "discussion": "https://news.ycombinator.com/item?id=50965083",
     "source": "Hacker News",
-    "points": 2926,
-    "comments": 961,
+    "points": 2931,
+    "comments": 962,
     "date": "2026-12-19T14:06:24Z"
   },
   {
@@ -15,7 +15,7 @@
     "url": "https://github.com/the-shop/mitnc",
     "discussion": "https://news.ycombinator.com/item?id=50966598",
     "source": "Hacker News",
-    "points": 2147,
+    "points": 2148,
     "comments": 528,
     "date": "2026-12-19T16:14:51Z"
   },
@@ -25,7 +25,7 @@
     "url": "https://news.ycombinator.com/item?id=50968353",
     "discussion": "https://news.ycombinator.com/item?id=50968353",
     "source": "Hacker News",
-    "points": 1877,
+    "points": 1882,
     "comments": 559,
     "date": "2026-12-19T18:29:30Z"
   },
@@ -35,8 +35,8 @@
     "url": "https://verne.sh/goodbye-anthropic/",
     "discussion": "https://news.ycombinator.com/item?id=50983207",
     "source": "Hacker News",
-    "points": 1685,
-    "comments": 888,
+    "points": 1712,
+    "comments": 895,
     "date": "2026-12-20T23:50:36Z"
   },
   {
@@ -45,8 +45,8 @@
     "url": "https://github.com/LEXUGE/robotic",
     "discussion": "https://news.ycombinator.com/item?id=50976255",
     "source": "Hacker News",
-    "points": 1622,
-    "comments": 654,
+    "points": 1632,
+    "comments": 652,
     "date": "2026-12-20T12:37:23Z"
   },
   {
@@ -55,9 +55,19 @@
     "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
     "discussion": "https://news.ycombinator.com/item?id=50971112",
     "source": "Hacker News",
-    "points": 985,
-    "comments": 449,
+    "points": 987,
+    "comments": 451,
     "date": "2026-12-19T22:47:07Z"
+  },
+  {
+    "title": "Opus 5.6 and Sonnet 5.6",
+    "summary": "",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "discussion": "https://news.ycombinator.com/item?id=50995718",
+    "source": "Hacker News",
+    "points": 979,
+    "comments": 1152,
+    "date": "2026-12-21T19:36:02Z"
   },
   {
     "title": "I hope Anthropic don’t bring an end to our luck",
@@ -65,8 +75,8 @@
     "url": "https://simmsreeve.com/blog/lucky/",
     "discussion": "https://news.ycombinator.com/item?id=50991352",
     "source": "Hacker News",
-    "points": 845,
-    "comments": 438,
+    "points": 864,
+    "comments": 453,
     "date": "2026-12-21T14:47:45Z"
   },
   {
@@ -75,29 +85,19 @@
     "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
     "discussion": "https://news.ycombinator.com/item?id=50980867",
     "source": "Hacker News",
-    "points": 843,
-    "comments": 238,
+    "points": 846,
+    "comments": 240,
     "date": "2026-12-20T19:52:05Z"
   },
   {
-    "title": "Expanding our safeguards on AI research",
+    "title": "Opus 5.6 can't write a tokenizer",
     "summary": "",
-    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-    "discussion": "https://news.ycombinator.com/item?id=50960304",
+    "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+    "discussion": "https://news.ycombinator.com/item?id=50999227",
     "source": "Hacker News",
-    "points": 824,
-    "comments": 826,
-    "date": "2026-12-19T01:45:19Z"
-  },
-  {
-    "title": "Opus 5.6 and Sonnet 5.6",
-    "summary": "",
-    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-    "discussion": "https://news.ycombinator.com/item?id=50995718",
-    "source": "Hacker News",
-    "points": 680,
-    "comments": 635,
-    "date": "2026-12-21T19:36:02Z"
+    "points": 771,
+    "comments": 249,
+    "date": "2026-12-21T23:34:20Z"
   },
   {
     "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
@@ -105,18 +105,18 @@
     "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
     "discussion": "https://news.ycombinator.com/item?id=50983657",
     "source": "Hacker News",
-    "points": 594,
+    "points": 597,
     "comments": 217,
     "date": "2026-12-21T00:41:17Z"
   },
   {
-    "title": "Three bugs in Anthropic's verified Rattle parser",
+    "title": "Anthropic's developer backlash has officially broken a GitHub record",
     "summary": "",
-    "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-    "discussion": "https://news.ycombinator.com/item?id=50958822",
+    "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+    "discussion": "https://news.ycombinator.com/item?id=50983734",
     "source": "Hacker News",
-    "points": 584,
-    "comments": 157,
-    "date": "2026-12-18T23:17:24Z"
+    "points": 572,
+    "comments": 273,
+    "date": "2026-12-21T00:50:08Z"
   }
 ]

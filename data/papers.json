@@ -8,7 +8,7 @@
       "Yunjie Tian",
       "Haozheng Luo"
     ],
-    "upvotes": 132,
+    "upvotes": 136,
     "url": "https://huggingface.co/papers/2612.12272",
     "arxiv": "https://arxiv.org/abs/2612.12272",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.12272",
@@ -38,7 +38,7 @@
       "Chen Zhong",
       "Zhenhang Weng"
     ],
-    "upvotes": 61,
+    "upvotes": 66,
     "url": "https://huggingface.co/papers/2612.10994",
     "arxiv": "https://arxiv.org/abs/2612.10994",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.10994",
@@ -83,7 +83,7 @@
       "Zongxia Li",
       "Chen Qian"
     ],
-    "upvotes": 35,
+    "upvotes": 36,
     "url": "https://huggingface.co/papers/2612.29491",
     "arxiv": "https://arxiv.org/abs/2612.29491",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.29491",
@@ -209,6 +209,20 @@
     "date": "2026-12-21"
   },
   {
+    "title": "Privacy-Preserving Video Understanding with Small Vision-Language Models",
+    "summary": "A privacy-preserving framework trains an on-device VLM encoder with a Linkability Suppression Loss to produce video embeddings for a frozen cloud VLM decoder, reducing identification and recording linkage while maintaining action and object question accuracy.",
+    "authors": [
+      "Carlos Hinojosa",
+      "Jhon Lopez",
+      "Bernard Ghanem"
+    ],
+    "upvotes": 7,
+    "url": "https://huggingface.co/papers/2612.08468",
+    "arxiv": "https://arxiv.org/abs/2612.08468",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.08468",
+    "date": "2026-12-21"
+  },
+  {
     "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
     "summary": "ActionMeshV2 animates a 3D asset by separating its identity from pose and generating compact pose sequences with a video-conditioned motion diffusion model, enabling fast, stable animation for meshes and 3D Gaussians.",
     "authors": [
@@ -221,20 +235,6 @@
     "url": "https://huggingface.co/papers/2612.29558",
     "arxiv": "https://arxiv.org/abs/2612.29558",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.29558",
-    "date": "2026-12-21"
-  },
-  {
-    "title": "Privacy-Preserving Video Understanding with Small Vision-Language Models",
-    "summary": "A privacy-preserving framework trains an on-device VLM encoder with a Linkability Suppression Loss to produce video embeddings for a frozen cloud VLM decoder, reducing identification and recording linkage while maintaining action and object question accuracy.",
-    "authors": [
-      "Carlos Hinojosa",
-      "Jhon Lopez",
-      "Bernard Ghanem"
-    ],
-    "upvotes": 6,
-    "url": "https://huggingface.co/papers/2612.08468",
-    "arxiv": "https://arxiv.org/abs/2612.08468",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.08468",
     "date": "2026-12-21"
   },
   {
@@ -362,6 +362,21 @@
     "url": "https://huggingface.co/papers/2612.30215",
     "arxiv": "https://arxiv.org/abs/2612.30215",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.30215",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities",
+    "summary": "Two omni-modal embedding models for text, image, documents, video, and audio improve multimodal benchmark performance while preserving multilingual text and visual document retrieval and supporting efficient embedding compression.",
+    "authors": [
+      "Florian Hönicke",
+      "Saba Sturua",
+      "Quentin Herreros",
+      "Michael Günther"
+    ],
+    "upvotes": 2,
+    "url": "https://huggingface.co/papers/2612.31221",
+    "arxiv": "https://arxiv.org/abs/2612.31221",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.31221",
     "date": "2026-12-21"
   },
   {
@@ -495,18 +510,18 @@
     "date": "2026-12-21"
   },
   {
-    "title": "jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities",
-    "summary": "Two omni-modal embedding models for text, image, documents, video, and audio improve multimodal benchmark performance while preserving multilingual text and visual document retrieval and supporting efficient embedding compression.",
+    "title": "Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness",
+    "summary": "Etak combines pretrained vision-language and VLN models with Evolving Associative Memory, an agentic navigation harness, and multi-level verification to achieve training-free embodied navigation that outperforms baselines.",
     "authors": [
-      "Florian Hönicke",
-      "Saba Sturua",
-      "Quentin Herreros",
-      "Michael Günther"
+      "Yuxuan Yan",
+      "Shiqi Jiang",
+      "Siru Chen",
+      "Ruichun Ma"
     ],
-    "upvotes": 1,
-    "url": "https://huggingface.co/papers/2612.31221",
-    "arxiv": "https://arxiv.org/abs/2612.31221",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.31221",
+    "upvotes": 0,
+    "url": "https://huggingface.co/papers/2612.30218",
+    "arxiv": "https://arxiv.org/abs/2612.30218",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.30218",
     "date": "2026-12-21"
   }
 ]
