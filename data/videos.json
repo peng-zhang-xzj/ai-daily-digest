@@ -1,5 +1,26 @@
 [
   {
+    "title": "Native Position Reindexing for Sparse Attention [Paper Review]",
+    "summary": "https://arxiv.org/abs/2611.37952 Abstract: Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these en…",
+    "url": "https://www.youtube.com/watch?v=VkgAyJrsYdA",
+    "source": "Yannic Kilcher",
+    "date": "2026-12-22T20:26:15+00:00"
+  },
+  {
+    "title": "What the Hell Is Anthropic Doing?",
+    "summary": "Try Grok Bot, the sponsor of this video 👉 https://tinyurl.com/2enztd3d Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻…",
+    "url": "https://www.youtube.com/watch?v=eDYEtCdAZlA",
+    "source": "Matthew Berman",
+    "date": "2026-12-22T19:24:21+00:00"
+  },
+  {
+    "title": "OpenAI's Million Dollar Proof Is Stranger Than You Think",
+    "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper iis available here: https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-D…",
+    "url": "https://www.youtube.com/watch?v=DUvM458rSL4",
+    "source": "Two Minute Papers",
+    "date": "2026-12-22T17:09:08+00:00"
+  },
+  {
     "title": "Claude Opus 5.6 Is the Most Confusing AI I’ve Ever Used",
     "summary": "Try JetBrains Junie Eco Mode and use fewer tokens on coding tasks 👉 https://jb.gg/f8l6l6 Thanks to JetBrains for sponsoring this video. Claude Opus 5.6 built a 3-on-3 arena game in three prompts. Then I put it to work on Scarlet, my AI vid…",
     "url": "https://www.youtube.com/watch?v=8uLH3ik23T0",
@@ -35,13 +56,6 @@
     "date": "2026-12-17T16:44:07+00:00"
   },
   {
-    "title": "Open Source AI Just Got Scary Good",
-    "summary": "Automate your workflows with DeepSeek and today’s sponsor, Zapier 👉 https://zapier.com DeepSeek just released V4.1 Flash 1214. I’ll walk you through the Blender and Photoshop demos, see how close Flash gets to Claude Opus 5.5 on the benchm…",
-    "url": "https://www.youtube.com/watch?v=RsK_2eLVZH8",
-    "source": "Matthew Berman",
-    "date": "2026-12-16T15:46:13+00:00"
-  },
-  {
     "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
     "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 DeepSeek V4.1 Flash 1214: https://api-docs.deepseek.com/news/news261214/ Sources: https://x.com/stevibe/status/2132463675219091664 https://x.com/Dav33887…",
     "url": "https://www.youtube.com/watch?v=WsdgTvE8N4A",
@@ -54,12 +68,5 @@
     "url": "https://www.youtube.com/watch?v=OvlxQGTuwow",
     "source": "Two Minute Papers",
     "date": "2026-12-15T12:39:27+00:00"
-  },
-  {
-    "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
-    "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers My earlier interviews with the creators: Demis Hassabis: https://www.youtube.com/watch?v=huAwzBR8WM John Jumper: https://www.youtube.com/watch?v=Vhcwjzeukt…",
-    "url": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
-    "source": "Two Minute Papers",
-    "date": "2026-12-14T08:23:10+00:00"
   }
 ]
