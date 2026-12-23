@@ -5,7 +5,7 @@
     "url": "https://verne.sh/goodbye-anthropic/",
     "discussion": "https://news.ycombinator.com/item?id=50983207",
     "source": "Hacker News",
-    "points": 1780,
+    "points": 1781,
     "comments": 914,
     "date": "2026-12-20T23:50:36Z"
   },
@@ -15,8 +15,8 @@
     "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
     "discussion": "https://news.ycombinator.com/item?id=51002442",
     "source": "Hacker News",
-    "points": 1658,
-    "comments": 503,
+    "points": 1672,
+    "comments": 508,
     "date": "2026-12-22T06:05:14Z"
   },
   {
@@ -35,19 +35,9 @@
     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
     "discussion": "https://news.ycombinator.com/item?id=50995718",
     "source": "Hacker News",
-    "points": 1280,
-    "comments": 1374,
+    "points": 1283,
+    "comments": 1380,
     "date": "2026-12-21T19:36:02Z"
-  },
-  {
-    "title": "I'm canceling my Anthropic Max subscription",
-    "summary": "",
-    "url": "https://news.ycombinator.com/item?id=51002983",
-    "discussion": "https://news.ycombinator.com/item?id=51002983",
-    "source": "Hacker News",
-    "points": 1239,
-    "comments": 345,
-    "date": "2026-12-22T07:34:38Z"
   },
   {
     "title": "Ask HN: Where did you move to from Claude Code",
@@ -55,9 +45,19 @@
     "url": "https://news.ycombinator.com/item?id=51002896",
     "discussion": "https://news.ycombinator.com/item?id=51002896",
     "source": "Hacker News",
-    "points": 1197,
-    "comments": 492,
+    "points": 1254,
+    "comments": 514,
     "date": "2026-12-22T07:21:28Z"
+  },
+  {
+    "title": "I'm canceling my Anthropic Max subscription",
+    "summary": "",
+    "url": "https://news.ycombinator.com/item?id=51002983",
+    "discussion": "https://news.ycombinator.com/item?id=51002983",
+    "source": "Hacker News",
+    "points": 1250,
+    "comments": 348,
+    "date": "2026-12-22T07:34:38Z"
   },
   {
     "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
@@ -65,19 +65,9 @@
     "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
     "discussion": "https://news.ycombinator.com/item?id=51000839",
     "source": "Hacker News",
-    "points": 1172,
-    "comments": 620,
+    "points": 1182,
+    "comments": 627,
     "date": "2026-12-22T02:18:16Z"
-  },
-  {
-    "title": "Don't pay Claude API rates",
-    "summary": "",
-    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-    "discussion": "https://news.ycombinator.com/item?id=50971112",
-    "source": "Hacker News",
-    "points": 991,
-    "comments": 455,
-    "date": "2026-12-19T22:47:07Z"
   },
   {
     "title": "Upload your agent logs to accelerate open-source LLM research",
@@ -85,7 +75,7 @@
     "url": "https://commontraces.org/",
     "discussion": "https://news.ycombinator.com/item?id=50996047",
     "source": "Hacker News",
-    "points": 926,
+    "points": 928,
     "comments": 266,
     "date": "2026-12-21T19:52:37Z"
   },
@@ -95,8 +85,8 @@
     "url": "https://simmsreeve.com/blog/lucky/",
     "discussion": "https://news.ycombinator.com/item?id=50991352",
     "source": "Hacker News",
-    "points": 913,
-    "comments": 473,
+    "points": 914,
+    "comments": 475,
     "date": "2026-12-21T14:47:45Z"
   },
   {
@@ -115,8 +105,18 @@
     "url": "https://news.ycombinator.com/item?id=51000903",
     "discussion": "https://news.ycombinator.com/item?id=51000903",
     "source": "Hacker News",
-    "points": 830,
-    "comments": 127,
+    "points": 834,
+    "comments": 130,
     "date": "2026-12-22T02:25:42Z"
+  },
+  {
+    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+    "summary": "",
+    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+    "discussion": "https://news.ycombinator.com/item?id=50999634",
+    "source": "Hacker News",
+    "points": 700,
+    "comments": 111,
+    "date": "2026-12-22T00:09:39Z"
   }
 ]
