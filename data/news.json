@@ -1,5 +1,75 @@
 [
   {
+    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+    "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+    "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    "date": "Thu, 24 Dec 2026 22:32:42 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Why tech made us feel insane this year",
+    "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+    "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+    "date": "Thu, 24 Dec 2026 16:01:28 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
+    "summary": "Claude Code creator Boris Cherny does 95% of his work in the cloud. Instead of spelling out every step, he hands off entire chunks of work to independent sessions running in auto mode. At Anthropic, Claude now handles most code reviews and even approves pull requests. The article How Claude Code's creator Boris Cherny…",
+    "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
+    "date": "Thu, 24 Dec 2026 15:01:33 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Popular to-do app Things now works with ChatGPT and Claude",
+    "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+    "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+    "date": "Thu, 24 Dec 2026 15:00:00 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
+    "summary": "Google's new AI model for cyber defense, Gemini Helium for cyber, is designed to coordinate multiple subagents in parallel. Google says it patched security vulnerabilities nearly as well as the larger Neon model on CWE-Bench v2 at half the cost. Access is limited to the Fairwind Program. The article Gemini Helium for…",
+    "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+    "date": "Thu, 24 Dec 2026 11:46:27 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
+    "summary": "Anthropic's Exploration Grant Program requires applicants to waive any claim arising from similarities with research the company pursues independently. Nothing in the terms obliges Anthropic to hold back from independent work in any field. The provisions feed into a broader debate over trust that intensified after a r…",
+    "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
+    "date": "Thu, 24 Dec 2026 11:23:16 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "AI is giving people an extreme case of future shock",
+    "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI…",
+    "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+    "date": "Thu, 24 Dec 2026 10:00:00 +0000",
+    "source": "MIT Tech Review"
+  },
+  {
+    "title": "OpenAI is pushing for a federal agency to oversee the world's most powerful AI",
+    "summary": "OpenAI CEO Sam Altman is calling for a federal agency to oversee powerful AI systems and require companies to demonstrate that their models are safe. The agency would regulate only the handful of companies whose models could cause catastrophic harm. In the long run, Altman also wants limits on how smart AI can get rel…",
+    "url": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
+    "date": "Thu, 24 Dec 2026 09:55:58 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as \"Leanslop\"",
+    "summary": "Mathematicians are calling for a boycott of Anthropic researcher Levent Alpöge in an open letter with 547 signatures. They accuse him of submitting 14.58 million lines of deliberately obfuscated Lean code for what he claims are landmark proofs of the abc conjecture, the extended Riemann hypothesis, and more. The lette…",
+    "url": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
+    "date": "Thu, 24 Dec 2026 09:45:30 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks",
+    "summary": "ChatGPT and Codex can now generate stereo audio tracks for videos, games, and animations, complete with sound effects, ambient sounds, instrumental music, and synthetic speech. Users can control timing and volume right in the prompt. Songs, singing, and voice cloning are still off-limits. The article ChatGPT and Codex…",
+    "url": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
+    "date": "Thu, 24 Dec 2026 08:50:06 +0000",
+    "source": "The Decoder"
+  },
+  {
     "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
     "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
     "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
@@ -18,6 +88,13 @@
     "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
     "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
     "date": "Wed, 23 Dec 2026 18:51:10 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+    "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+    "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+    "date": "Wed, 23 Dec 2026 18:12:10 +0000",
     "source": "TechCrunch AI"
   },
   {
@@ -63,20 +140,6 @@
     "source": "The Decoder"
   },
   {
-    "title": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
-    "summary": "Independent auditors at METR spent more than 10 weeks examining Anthropic's internal AI systems and sifting through more than 100 million work logs. They found no serious safety risk, but plenty of chaos: paranoid agents, made-up restrictions, and some 600,000 words of unsolicited confessions. As AI systems get harder…",
-    "url": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
-    "date": "Wed, 23 Dec 2026 11:25:58 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses",
-    "summary": "A Stanford researcher used Lean 4 to formally verify his interpretation of Anthropic's first \"Claude Conjecture\" without running a single lab experiment. The trick was how Tuomo Kiiskinen defined the word \"may.\" Under his definition of epistemic possibility, he could verify the claim through computation alone. His sat…",
-    "url": "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/",
-    "date": "Wed, 23 Dec 2026 08:35:56 +0000",
-    "source": "The Decoder"
-  },
-  {
     "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
     "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
     "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
@@ -91,27 +154,6 @@
     "source": "TechCrunch AI"
   },
   {
-    "title": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports",
-    "summary": "ECB banking supervisor Anneli Tuominen wants a dedicated EU agency to tackle systemic cyberattacks, but her proposal has drawn little support so far. Banks reported twice as many cyber incidents in 2026, bringing the total to 90. The increase has been particularly sharp since April. The article European banks are gett…",
-    "url": "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/",
-    "date": "Tue, 22 Dec 2026 19:33:21 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Anthropic says AI agents now handle roughly half of its AI research work",
-    "summary": "New internal data from Anthropic shows that AI agents now handle roughly half of its research work. Code output per person has jumped 150-fold. According to the Financial Times, the lab expects recursive self-improvement as early as next summer and is slowing down its next major training run as a result. The article A…",
-    "url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
-    "date": "Tue, 22 Dec 2026 19:28:55 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
-    "summary": "OpenAI's new GPT-6.2 Cyber model can find and fix security flaws in compiled software and device firmware with little human guidance, sometimes without readable source code. It scored 82.7 percent on ExploitBench Plus, well ahead of Gemini Titanium and Mythos 5.2. For now, only select companies have access through Ope…",
-    "url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
-    "date": "Tue, 22 Dec 2026 19:11:10 +0000",
-    "source": "The Decoder"
-  },
-  {
     "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
     "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
     "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
@@ -119,52 +161,10 @@
     "source": "TechCrunch AI"
   },
   {
-    "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-    "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-    "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-    "date": "Tue, 22 Dec 2026 15:45:15 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "Are we in the middle of the next crypto war?",
-    "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
-    "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-    "date": "Tue, 22 Dec 2026 15:00:00 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "Anthropic filters out select training data that could turn Claude against the company",
-    "summary": "Anthropic says in its own system card that it filters out training data that \"could turn Claude against Anthropic.\" That includes criticism of the company's stance on model welfare. Anthropic researcher Samuel Marks says the filters are meant to catch only AI-generated attempts to manipulate future models, not critici…",
-    "url": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
-    "date": "Tue, 22 Dec 2026 14:47:18 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-    "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-    "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-    "date": "Tue, 22 Dec 2026 13:33:18 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
     "title": "AI in science: 5 existential questions, answered",
     "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It…",
     "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
     "date": "Tue, 22 Dec 2026 10:00:00 +0000",
-    "source": "MIT Tech Review"
-  },
-  {
-    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-    "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-    "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-    "date": "Mon, 21 Dec 2026 21:55:48 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "Why biologists sense an AI reckoning ahead",
-    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Cl…",
-    "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-    "date": "Mon, 21 Dec 2026 19:26:41 +0000",
     "source": "MIT Tech Review"
   }
 ]
