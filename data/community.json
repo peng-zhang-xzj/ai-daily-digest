@@ -1,43 +1,13 @@
 [
   {
-    "title": "Goodbye, Anthropic",
+    "title": "Tell HN: Claude is stopping my everything",
     "summary": "",
-    "url": "https://verne.sh/goodbye-anthropic/",
-    "discussion": "https://news.ycombinator.com/item?id=50983207",
+    "url": "https://news.ycombinator.com/item?id=51019938",
+    "discussion": "https://news.ycombinator.com/item?id=51019938",
     "source": "Hacker News",
-    "points": 1781,
-    "comments": 914,
-    "date": "2026-12-20T23:50:36Z"
-  },
-  {
-    "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-    "summary": "",
-    "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-    "discussion": "https://news.ycombinator.com/item?id=51002442",
-    "source": "Hacker News",
-    "points": 1672,
-    "comments": 508,
-    "date": "2026-12-22T06:05:14Z"
-  },
-  {
-    "title": "Block Anthropic traffic from your websites",
-    "summary": "",
-    "url": "https://github.com/LEXUGE/robotic",
-    "discussion": "https://news.ycombinator.com/item?id=50976255",
-    "source": "Hacker News",
-    "points": 1655,
-    "comments": 654,
-    "date": "2026-12-20T12:37:23Z"
-  },
-  {
-    "title": "Opus 5.6 and Sonnet 5.6",
-    "summary": "",
-    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-    "discussion": "https://news.ycombinator.com/item?id=50995718",
-    "source": "Hacker News",
-    "points": 1283,
-    "comments": 1380,
-    "date": "2026-12-21T19:36:02Z"
+    "points": 1575,
+    "comments": 704,
+    "date": "2026-12-23T08:07:08Z"
   },
   {
     "title": "Ask HN: Where did you move to from Claude Code",
@@ -45,8 +15,8 @@
     "url": "https://news.ycombinator.com/item?id=51002896",
     "discussion": "https://news.ycombinator.com/item?id=51002896",
     "source": "Hacker News",
-    "points": 1254,
-    "comments": 514,
+    "points": 1367,
+    "comments": 544,
     "date": "2026-12-22T07:21:28Z"
   },
   {
@@ -55,9 +25,19 @@
     "url": "https://news.ycombinator.com/item?id=51002983",
     "discussion": "https://news.ycombinator.com/item?id=51002983",
     "source": "Hacker News",
-    "points": 1250,
-    "comments": 348,
+    "points": 1300,
+    "comments": 358,
     "date": "2026-12-22T07:34:38Z"
+  },
+  {
+    "title": "Opus 5.6 and Sonnet 5.6",
+    "summary": "",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "discussion": "https://news.ycombinator.com/item?id=50995718",
+    "source": "Hacker News",
+    "points": 1290,
+    "comments": 1394,
+    "date": "2026-12-21T19:36:02Z"
   },
   {
     "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
@@ -65,8 +45,8 @@
     "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
     "discussion": "https://news.ycombinator.com/item?id=51000839",
     "source": "Hacker News",
-    "points": 1182,
-    "comments": 627,
+    "points": 1223,
+    "comments": 651,
     "date": "2026-12-22T02:18:16Z"
   },
   {
@@ -75,8 +55,8 @@
     "url": "https://commontraces.org/",
     "discussion": "https://news.ycombinator.com/item?id=50996047",
     "source": "Hacker News",
-    "points": 928,
-    "comments": 266,
+    "points": 941,
+    "comments": 267,
     "date": "2026-12-21T19:52:37Z"
   },
   {
@@ -85,19 +65,9 @@
     "url": "https://simmsreeve.com/blog/lucky/",
     "discussion": "https://news.ycombinator.com/item?id=50991352",
     "source": "Hacker News",
-    "points": 914,
-    "comments": 475,
+    "points": 918,
+    "comments": 480,
     "date": "2026-12-21T14:47:45Z"
-  },
-  {
-    "title": "I got a live feed of everyone's Gemini chat titles",
-    "summary": "",
-    "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-    "discussion": "https://news.ycombinator.com/item?id=50980867",
-    "source": "Hacker News",
-    "points": 850,
-    "comments": 247,
-    "date": "2026-12-20T19:52:05Z"
   },
   {
     "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
@@ -105,9 +75,19 @@
     "url": "https://news.ycombinator.com/item?id=51000903",
     "discussion": "https://news.ycombinator.com/item?id=51000903",
     "source": "Hacker News",
-    "points": 834,
-    "comments": 130,
+    "points": 853,
+    "comments": 140,
     "date": "2026-12-22T02:25:42Z"
+  },
+  {
+    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+    "summary": "",
+    "url": "https://news.ycombinator.com/item?id=51016411",
+    "discussion": "https://news.ycombinator.com/item?id=51016411",
+    "source": "Hacker News",
+    "points": 808,
+    "comments": 105,
+    "date": "2026-12-23T00:28:03Z"
   },
   {
     "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
@@ -115,8 +95,28 @@
     "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
     "discussion": "https://news.ycombinator.com/item?id=50999634",
     "source": "Hacker News",
-    "points": 700,
-    "comments": 111,
+    "points": 714,
+    "comments": 116,
     "date": "2026-12-22T00:09:39Z"
+  },
+  {
+    "title": "OpenAI Voyager",
+    "summary": "",
+    "url": "https://openai.com/index/voyager/",
+    "discussion": "https://news.ycombinator.com/item?id=50990681",
+    "source": "Hacker News",
+    "points": 648,
+    "comments": 422,
+    "date": "2026-12-21T13:58:01Z"
+  },
+  {
+    "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+    "summary": "",
+    "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+    "discussion": "https://news.ycombinator.com/item?id=50983657",
+    "source": "Hacker News",
+    "points": 606,
+    "comments": 221,
+    "date": "2026-12-21T00:41:17Z"
   }
 ]
