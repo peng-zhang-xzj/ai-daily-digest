@@ -5,8 +5,8 @@
     "url": "https://news.ycombinator.com/item?id=51019938",
     "discussion": "https://news.ycombinator.com/item?id=51019938",
     "source": "Hacker News",
-    "points": 1639,
-    "comments": 737,
+    "points": 1643,
+    "comments": 741,
     "date": "2026-12-23T08:07:08Z"
   },
   {
@@ -15,19 +15,9 @@
     "url": "https://news.ycombinator.com/item?id=51016411",
     "discussion": "https://news.ycombinator.com/item?id=51016411",
     "source": "Hacker News",
-    "points": 837,
-    "comments": 114,
+    "points": 839,
+    "comments": 115,
     "date": "2026-12-23T00:28:03Z"
-  },
-  {
-    "title": "Claude Opus 5.6 requires data retention by default",
-    "summary": "",
-    "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-    "discussion": "https://news.ycombinator.com/item?id=51009951",
-    "source": "Hacker News",
-    "points": 669,
-    "comments": 285,
-    "date": "2026-12-22T17:21:32Z"
   },
   {
     "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
@@ -35,7 +25,7 @@
     "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
     "discussion": "https://news.ycombinator.com/item?id=51022703",
     "source": "Hacker News",
-    "points": 596,
+    "points": 601,
     "comments": 188,
     "date": "2026-12-23T13:19:20Z"
   },
@@ -45,7 +35,7 @@
     "url": "https://news.ycombinator.com/item?id=51027707",
     "discussion": "https://news.ycombinator.com/item?id=51027707",
     "source": "Hacker News",
-    "points": 567,
+    "points": 571,
     "comments": 231,
     "date": "2026-12-23T19:26:21Z"
   },
@@ -56,18 +46,8 @@
     "discussion": "https://news.ycombinator.com/item?id=51020354",
     "source": "Hacker News",
     "points": 537,
-    "comments": 440,
+    "comments": 442,
     "date": "2026-12-23T08:57:45Z"
-  },
-  {
-    "title": "Ask HN: Are you going to stop using Claude at work?",
-    "summary": "",
-    "url": "https://news.ycombinator.com/item?id=51010756",
-    "discussion": "https://news.ycombinator.com/item?id=51010756",
-    "source": "Hacker News",
-    "points": 533,
-    "comments": 537,
-    "date": "2026-12-22T18:13:58Z"
   },
   {
     "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
@@ -75,19 +55,9 @@
     "url": "https://github.com/openai/codex/issues/70477",
     "discussion": "https://news.ycombinator.com/item?id=51042083",
     "source": "Hacker News",
-    "points": 490,
-    "comments": 216,
+    "points": 515,
+    "comments": 231,
     "date": "2026-12-24T20:02:13Z"
-  },
-  {
-    "title": "Google got Gemini back to the frontier",
-    "summary": "",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-    "discussion": "https://news.ycombinator.com/item?id=51012173",
-    "source": "Hacker News",
-    "points": 489,
-    "comments": 255,
-    "date": "2026-12-22T19:47:35Z"
   },
   {
     "title": "A sonnet for another machine",
@@ -95,19 +65,9 @@
     "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
     "discussion": "https://news.ycombinator.com/item?id=51032133",
     "source": "Hacker News",
-    "points": 453,
-    "comments": 476,
+    "points": 461,
+    "comments": 479,
     "date": "2026-12-24T02:13:48Z"
-  },
-  {
-    "title": "Anthropic is speedrunning the \"trust\" problem",
-    "summary": "",
-    "url": "https://news.ycombinator.com/item?id=51010557",
-    "discussion": "https://news.ycombinator.com/item?id=51010557",
-    "source": "Hacker News",
-    "points": 354,
-    "comments": 186,
-    "date": "2026-12-22T18:00:00Z"
   },
   {
     "title": "OpenAI has banned composing music in Codex",
@@ -115,8 +75,48 @@
     "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
     "discussion": "https://news.ycombinator.com/item?id=51036911",
     "source": "Hacker News",
-    "points": 347,
-    "comments": 216,
+    "points": 351,
+    "comments": 220,
     "date": "2026-12-24T12:47:51Z"
+  },
+  {
+    "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+    "summary": "",
+    "url": "https://github.com/erfanzar/inferrex",
+    "discussion": "https://news.ycombinator.com/item?id=51022963",
+    "source": "Hacker News",
+    "points": 336,
+    "comments": 109,
+    "date": "2026-12-23T13:43:24Z"
+  },
+  {
+    "title": "Tell HN: Anthropic doesn't need you forever",
+    "summary": "",
+    "url": "https://news.ycombinator.com/item?id=51025030",
+    "discussion": "https://news.ycombinator.com/item?id=51025030",
+    "source": "Hacker News",
+    "points": 261,
+    "comments": 366,
+    "date": "2026-12-23T16:13:27Z"
+  },
+  {
+    "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+    "summary": "",
+    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+    "discussion": "https://news.ycombinator.com/item?id=51019266",
+    "source": "Hacker News",
+    "points": 232,
+    "comments": 204,
+    "date": "2026-12-23T06:40:37Z"
+  },
+  {
+    "title": "Ask HN: What is your experience with DeepSeek harness?",
+    "summary": "",
+    "url": "https://news.ycombinator.com/item?id=51021542",
+    "discussion": "https://news.ycombinator.com/item?id=51021542",
+    "source": "Hacker News",
+    "points": 228,
+    "comments": 132,
+    "date": "2026-12-23T11:29:39Z"
   }
 ]
