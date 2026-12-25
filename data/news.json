@@ -1,5 +1,12 @@
 [
   {
+    "title": "2026 was the year AI pace-quitting became a thing",
+    "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+    "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+    "date": "Fri, 25 Dec 2026 23:25:29 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
     "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
     "summary": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU, roughly twice as fast as O…",
     "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
@@ -151,13 +158,6 @@
     "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
     "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
     "date": "Tue, 22 Dec 2026 20:43:51 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-    "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-    "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-    "date": "Tue, 22 Dec 2026 16:41:50 +0000",
     "source": "TechCrunch AI"
   },
   {

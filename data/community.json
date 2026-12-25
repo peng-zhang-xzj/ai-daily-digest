@@ -5,7 +5,7 @@
     "url": "https://news.ycombinator.com/item?id=51019938",
     "discussion": "https://news.ycombinator.com/item?id=51019938",
     "source": "Hacker News",
-    "points": 1643,
+    "points": 1644,
     "comments": 741,
     "date": "2026-12-23T08:07:08Z"
   },
@@ -16,7 +16,7 @@
     "discussion": "https://news.ycombinator.com/item?id=51016411",
     "source": "Hacker News",
     "points": 839,
-    "comments": 115,
+    "comments": 116,
     "date": "2026-12-23T00:28:03Z"
   },
   {
@@ -35,7 +35,7 @@
     "url": "https://news.ycombinator.com/item?id=51027707",
     "discussion": "https://news.ycombinator.com/item?id=51027707",
     "source": "Hacker News",
-    "points": 571,
+    "points": 572,
     "comments": 231,
     "date": "2026-12-23T19:26:21Z"
   },
@@ -66,7 +66,7 @@
     "discussion": "https://news.ycombinator.com/item?id=51032133",
     "source": "Hacker News",
     "points": 461,
-    "comments": 479,
+    "comments": 482,
     "date": "2026-12-24T02:13:48Z"
   },
   {
@@ -76,7 +76,7 @@
     "discussion": "https://news.ycombinator.com/item?id=51036911",
     "source": "Hacker News",
     "points": 351,
-    "comments": 220,
+    "comments": 221,
     "date": "2026-12-24T12:47:51Z"
   },
   {
@@ -100,6 +100,16 @@
     "date": "2026-12-23T16:13:27Z"
   },
   {
+    "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+    "summary": "",
+    "url": "https://news.ycombinator.com/item?id=51050528",
+    "discussion": "https://news.ycombinator.com/item?id=51050528",
+    "source": "Hacker News",
+    "points": 235,
+    "comments": 162,
+    "date": "2026-12-25T15:34:21Z"
+  },
+  {
     "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
     "summary": "",
     "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
@@ -108,15 +118,5 @@
     "points": 232,
     "comments": 204,
     "date": "2026-12-23T06:40:37Z"
-  },
-  {
-    "title": "Ask HN: What is your experience with DeepSeek harness?",
-    "summary": "",
-    "url": "https://news.ycombinator.com/item?id=51021542",
-    "discussion": "https://news.ycombinator.com/item?id=51021542",
-    "source": "Hacker News",
-    "points": 228,
-    "comments": 132,
-    "date": "2026-12-23T11:29:39Z"
   }
 ]
