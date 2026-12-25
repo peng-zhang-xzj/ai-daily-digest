@@ -1,63 +1,13 @@
 [
   {
-    "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-    "summary": "",
-    "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-    "discussion": "https://news.ycombinator.com/item?id=51002442",
-    "source": "Hacker News",
-    "points": 1759,
-    "comments": 523,
-    "date": "2026-12-22T06:05:14Z"
-  },
-  {
     "title": "Tell HN: Claude is stopping my everything",
     "summary": "",
     "url": "https://news.ycombinator.com/item?id=51019938",
     "discussion": "https://news.ycombinator.com/item?id=51019938",
     "source": "Hacker News",
-    "points": 1630,
-    "comments": 736,
+    "points": 1639,
+    "comments": 737,
     "date": "2026-12-23T08:07:08Z"
-  },
-  {
-    "title": "Ask HN: Where did you move to from Claude Code",
-    "summary": "",
-    "url": "https://news.ycombinator.com/item?id=51002896",
-    "discussion": "https://news.ycombinator.com/item?id=51002896",
-    "source": "Hacker News",
-    "points": 1390,
-    "comments": 557,
-    "date": "2026-12-22T07:21:28Z"
-  },
-  {
-    "title": "I'm canceling my Anthropic Max subscription",
-    "summary": "",
-    "url": "https://news.ycombinator.com/item?id=51002983",
-    "discussion": "https://news.ycombinator.com/item?id=51002983",
-    "source": "Hacker News",
-    "points": 1310,
-    "comments": 359,
-    "date": "2026-12-22T07:34:38Z"
-  },
-  {
-    "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-    "summary": "",
-    "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-    "discussion": "https://news.ycombinator.com/item?id=51000839",
-    "source": "Hacker News",
-    "points": 1233,
-    "comments": 658,
-    "date": "2026-12-22T02:18:16Z"
-  },
-  {
-    "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-    "summary": "",
-    "url": "https://news.ycombinator.com/item?id=51000903",
-    "discussion": "https://news.ycombinator.com/item?id=51000903",
-    "source": "Hacker News",
-    "points": 856,
-    "comments": 144,
-    "date": "2026-12-22T02:25:42Z"
   },
   {
     "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
@@ -65,19 +15,9 @@
     "url": "https://news.ycombinator.com/item?id=51016411",
     "discussion": "https://news.ycombinator.com/item?id=51016411",
     "source": "Hacker News",
-    "points": 836,
+    "points": 837,
     "comments": 114,
     "date": "2026-12-23T00:28:03Z"
-  },
-  {
-    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-    "summary": "",
-    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-    "discussion": "https://news.ycombinator.com/item?id=50999634",
-    "source": "Hacker News",
-    "points": 719,
-    "comments": 119,
-    "date": "2026-12-22T00:09:39Z"
   },
   {
     "title": "Claude Opus 5.6 requires data retention by default",
@@ -86,7 +26,7 @@
     "discussion": "https://news.ycombinator.com/item?id=51009951",
     "source": "Hacker News",
     "points": 669,
-    "comments": 283,
+    "comments": 285,
     "date": "2026-12-22T17:21:32Z"
   },
   {
@@ -95,8 +35,8 @@
     "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
     "discussion": "https://news.ycombinator.com/item?id=51022703",
     "source": "Hacker News",
-    "points": 593,
-    "comments": 187,
+    "points": 596,
+    "comments": 188,
     "date": "2026-12-23T13:19:20Z"
   },
   {
@@ -105,8 +45,8 @@
     "url": "https://news.ycombinator.com/item?id=51027707",
     "discussion": "https://news.ycombinator.com/item?id=51027707",
     "source": "Hacker News",
-    "points": 560,
-    "comments": 228,
+    "points": 567,
+    "comments": 231,
     "date": "2026-12-23T19:26:21Z"
   },
   {
@@ -115,8 +55,68 @@
     "url": "https://news.ycombinator.com/item?id=51020354",
     "discussion": "https://news.ycombinator.com/item?id=51020354",
     "source": "Hacker News",
-    "points": 533,
-    "comments": 438,
+    "points": 537,
+    "comments": 440,
     "date": "2026-12-23T08:57:45Z"
+  },
+  {
+    "title": "Ask HN: Are you going to stop using Claude at work?",
+    "summary": "",
+    "url": "https://news.ycombinator.com/item?id=51010756",
+    "discussion": "https://news.ycombinator.com/item?id=51010756",
+    "source": "Hacker News",
+    "points": 533,
+    "comments": 537,
+    "date": "2026-12-22T18:13:58Z"
+  },
+  {
+    "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+    "summary": "",
+    "url": "https://github.com/openai/codex/issues/70477",
+    "discussion": "https://news.ycombinator.com/item?id=51042083",
+    "source": "Hacker News",
+    "points": 490,
+    "comments": 216,
+    "date": "2026-12-24T20:02:13Z"
+  },
+  {
+    "title": "Google got Gemini back to the frontier",
+    "summary": "",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+    "discussion": "https://news.ycombinator.com/item?id=51012173",
+    "source": "Hacker News",
+    "points": 489,
+    "comments": 255,
+    "date": "2026-12-22T19:47:35Z"
+  },
+  {
+    "title": "A sonnet for another machine",
+    "summary": "",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+    "discussion": "https://news.ycombinator.com/item?id=51032133",
+    "source": "Hacker News",
+    "points": 453,
+    "comments": 476,
+    "date": "2026-12-24T02:13:48Z"
+  },
+  {
+    "title": "Anthropic is speedrunning the \"trust\" problem",
+    "summary": "",
+    "url": "https://news.ycombinator.com/item?id=51010557",
+    "discussion": "https://news.ycombinator.com/item?id=51010557",
+    "source": "Hacker News",
+    "points": 354,
+    "comments": 186,
+    "date": "2026-12-22T18:00:00Z"
+  },
+  {
+    "title": "OpenAI has banned composing music in Codex",
+    "summary": "",
+    "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+    "discussion": "https://news.ycombinator.com/item?id=51036911",
+    "source": "Hacker News",
+    "points": 347,
+    "comments": 216,
+    "date": "2026-12-24T12:47:51Z"
   }
 ]
