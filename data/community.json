@@ -10,13 +10,23 @@
     "date": "2026-12-24T20:02:13Z"
   },
   {
+    "title": "If using Opus 5.6, check your projects and skills with a different provider",
+    "summary": "",
+    "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+    "discussion": "https://news.ycombinator.com/item?id=51062162",
+    "source": "Hacker News",
+    "points": 498,
+    "comments": 236,
+    "date": "2026-12-26T15:33:02Z"
+  },
+  {
     "title": "A sonnet for another machine",
     "summary": "",
     "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
     "discussion": "https://news.ycombinator.com/item?id=51032133",
     "source": "Hacker News",
     "points": 466,
-    "comments": 498,
+    "comments": 499,
     "date": "2026-12-24T02:13:48Z"
   },
   {
@@ -25,19 +35,9 @@
     "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
     "discussion": "https://news.ycombinator.com/item?id=51053188",
     "source": "Hacker News",
-    "points": 457,
-    "comments": 288,
+    "points": 460,
+    "comments": 289,
     "date": "2026-12-25T19:58:31Z"
-  },
-  {
-    "title": "If using Opus 5.6, check your projects and skills with a different provider",
-    "summary": "",
-    "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
-    "discussion": "https://news.ycombinator.com/item?id=51062162",
-    "source": "Hacker News",
-    "points": 445,
-    "comments": 216,
-    "date": "2026-12-26T15:33:02Z"
   },
   {
     "title": "OpenAI has banned composing music in Codex",
@@ -56,7 +56,7 @@
     "discussion": "https://news.ycombinator.com/item?id=51050528",
     "source": "Hacker News",
     "points": 347,
-    "comments": 235,
+    "comments": 239,
     "date": "2026-12-25T15:34:21Z"
   },
   {
@@ -65,8 +65,8 @@
     "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
     "discussion": "https://news.ycombinator.com/item?id=51054983",
     "source": "Hacker News",
-    "points": 244,
-    "comments": 167,
+    "points": 245,
+    "comments": 169,
     "date": "2026-12-25T23:17:07Z"
   },
   {
@@ -75,8 +75,8 @@
     "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
     "discussion": "https://news.ycombinator.com/item?id=51062008",
     "source": "Hacker News",
-    "points": 240,
-    "comments": 134,
+    "points": 243,
+    "comments": 139,
     "date": "2026-12-26T15:20:23Z"
   },
   {
@@ -85,8 +85,8 @@
     "url": "https://github.com/CyberTofue/Superintelligence-1",
     "discussion": "https://news.ycombinator.com/item?id=51062125",
     "source": "Hacker News",
-    "points": 203,
-    "comments": 122,
+    "points": 215,
+    "comments": 129,
     "date": "2026-12-26T15:29:30Z"
   },
   {
@@ -105,8 +105,8 @@
     "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
     "discussion": "https://news.ycombinator.com/item?id=51058031",
     "source": "Hacker News",
-    "points": 157,
-    "comments": 177,
+    "points": 171,
+    "comments": 184,
     "date": "2026-12-26T06:21:09Z"
   },
   {
