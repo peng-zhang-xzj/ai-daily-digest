@@ -1,33 +1,13 @@
 [
   {
-    "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-    "summary": "",
-    "url": "https://github.com/openai/codex/issues/70477",
-    "discussion": "https://news.ycombinator.com/item?id=51042083",
-    "source": "Hacker News",
-    "points": 528,
-    "comments": 231,
-    "date": "2026-12-24T20:02:13Z"
-  },
-  {
     "title": "If using Opus 5.6, check your projects and skills with a different provider",
     "summary": "",
     "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
     "discussion": "https://news.ycombinator.com/item?id=51062162",
     "source": "Hacker News",
-    "points": 498,
-    "comments": 236,
+    "points": 618,
+    "comments": 321,
     "date": "2026-12-26T15:33:02Z"
-  },
-  {
-    "title": "A sonnet for another machine",
-    "summary": "",
-    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-    "discussion": "https://news.ycombinator.com/item?id=51032133",
-    "source": "Hacker News",
-    "points": 466,
-    "comments": 499,
-    "date": "2026-12-24T02:13:48Z"
   },
   {
     "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
@@ -35,19 +15,9 @@
     "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
     "discussion": "https://news.ycombinator.com/item?id=51053188",
     "source": "Hacker News",
-    "points": 460,
-    "comments": 289,
+    "points": 474,
+    "comments": 300,
     "date": "2026-12-25T19:58:31Z"
-  },
-  {
-    "title": "OpenAI has banned composing music in Codex",
-    "summary": "",
-    "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
-    "discussion": "https://news.ycombinator.com/item?id=51036911",
-    "source": "Hacker News",
-    "points": 360,
-    "comments": 224,
-    "date": "2026-12-24T12:47:51Z"
   },
   {
     "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
@@ -55,19 +25,9 @@
     "url": "https://news.ycombinator.com/item?id=51050528",
     "discussion": "https://news.ycombinator.com/item?id=51050528",
     "source": "Hacker News",
-    "points": 347,
-    "comments": 239,
+    "points": 349,
+    "comments": 244,
     "date": "2026-12-25T15:34:21Z"
-  },
-  {
-    "title": "Evil Attractor States in LLMs",
-    "summary": "",
-    "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-    "discussion": "https://news.ycombinator.com/item?id=51054983",
-    "source": "Hacker News",
-    "points": 245,
-    "comments": 169,
-    "date": "2026-12-25T23:17:07Z"
   },
   {
     "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
@@ -75,9 +35,19 @@
     "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
     "discussion": "https://news.ycombinator.com/item?id=51062008",
     "source": "Hacker News",
-    "points": 243,
-    "comments": 139,
+    "points": 271,
+    "comments": 147,
     "date": "2026-12-26T15:20:23Z"
+  },
+  {
+    "title": "Evil Attractor States in LLMs",
+    "summary": "",
+    "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+    "discussion": "https://news.ycombinator.com/item?id=51054983",
+    "source": "Hacker News",
+    "points": 253,
+    "comments": 172,
+    "date": "2026-12-25T23:17:07Z"
   },
   {
     "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
@@ -85,19 +55,9 @@
     "url": "https://github.com/CyberTofue/Superintelligence-1",
     "discussion": "https://news.ycombinator.com/item?id=51062125",
     "source": "Hacker News",
-    "points": 215,
-    "comments": 129,
+    "points": 245,
+    "comments": 159,
     "date": "2026-12-26T15:29:30Z"
-  },
-  {
-    "title": "Did OpenAI just ban Codex from composing music through code?",
-    "summary": "",
-    "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
-    "discussion": "https://news.ycombinator.com/item?id=51033607",
-    "source": "Hacker News",
-    "points": 201,
-    "comments": 77,
-    "date": "2026-12-24T05:23:39Z"
   },
   {
     "title": "Abandonment of safe medical advice by LLMs under patient resistance",
@@ -105,18 +65,58 @@
     "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
     "discussion": "https://news.ycombinator.com/item?id=51058031",
     "source": "Hacker News",
-    "points": 171,
-    "comments": 184,
+    "points": 215,
+    "comments": 225,
     "date": "2026-12-26T06:21:09Z"
   },
   {
-    "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+    "title": "Dedicated Cryptanalysis Safeguards for Gemini",
     "summary": "",
-    "url": "https://news.ycombinator.com/item?id=51039208",
-    "discussion": "https://news.ycombinator.com/item?id=51039208",
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "discussion": "https://news.ycombinator.com/item?id=51074534",
     "source": "Hacker News",
-    "points": 137,
-    "comments": 130,
-    "date": "2026-12-24T15:58:39Z"
+    "points": 160,
+    "comments": 186,
+    "date": "2026-12-27T15:01:07Z"
+  },
+  {
+    "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+    "summary": "",
+    "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+    "discussion": "https://news.ycombinator.com/item?id=51070459",
+    "source": "Hacker News",
+    "points": 136,
+    "comments": 66,
+    "date": "2026-12-27T04:46:00Z"
+  },
+  {
+    "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+    "summary": "",
+    "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+    "discussion": "https://news.ycombinator.com/item?id=51043481",
+    "source": "Hacker News",
+    "points": 115,
+    "comments": 36,
+    "date": "2026-12-24T22:16:21Z"
+  },
+  {
+    "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+    "summary": "",
+    "url": "https://github.com/italianconcerto/roguelm",
+    "discussion": "https://news.ycombinator.com/item?id=51051890",
+    "source": "Hacker News",
+    "points": 94,
+    "comments": 16,
+    "date": "2026-12-25T17:48:18Z"
+  },
+  {
+    "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+    "summary": "",
+    "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+    "discussion": "https://news.ycombinator.com/item?id=51056347",
+    "source": "Hacker News",
+    "points": 91,
+    "comments": 106,
+    "date": "2026-12-26T01:55:21Z"
   }
 ]

@@ -1,33 +1,18 @@
 [
   {
-    "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-    "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The…",
+    "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+    "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAge…",
     "authors": [
-      "Yuxuan Zhang",
-      "Yiwen Xie",
-      "Haoxiang Cao",
-      "Shaoyong Li"
+      "Yuanhang Xiao",
+      "Weijia Zhang",
+      "Qiyi Wang",
+      "Dongming Zhang"
     ],
-    "upvotes": 232,
-    "url": "https://huggingface.co/papers/2612.39766",
-    "arxiv": "https://arxiv.org/abs/2612.39766",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.39766",
-    "date": "2026-12-24"
-  },
-  {
-    "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
-    "summary": "MemoraX W1 memory-writing models use two-stage supervised and reinforcement learning with quality and length rewards to produce structured memories, while an Efficient Writer reduces serialized memory tokens and offline distillation enables mode switching.",
-    "authors": [
-      "Heng You",
-      "Jinyi Liu",
-      "Haoran Li",
-      "Yuanliang Zhu"
-    ],
-    "upvotes": 213,
-    "url": "https://huggingface.co/papers/2612.37536",
-    "arxiv": "https://arxiv.org/abs/2612.37536",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.37536",
-    "date": "2026-12-24"
+    "upvotes": 229,
+    "url": "https://huggingface.co/papers/2612.41291",
+    "arxiv": "https://arxiv.org/abs/2612.41291",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.41291",
+    "date": "2026-12-25"
   },
   {
     "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
@@ -38,41 +23,11 @@
       "Weicheng Gu",
       "Weichu Xie"
     ],
-    "upvotes": 180,
+    "upvotes": 186,
     "url": "https://huggingface.co/papers/2612.41450",
     "arxiv": "https://arxiv.org/abs/2612.41450",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.41450",
     "date": "2026-12-25"
-  },
-  {
-    "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-    "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAge…",
-    "authors": [
-      "Yuanhang Xiao",
-      "Weijia Zhang",
-      "Qiyi Wang",
-      "Dongming Zhang"
-    ],
-    "upvotes": 142,
-    "url": "https://huggingface.co/papers/2612.41291",
-    "arxiv": "https://arxiv.org/abs/2612.41291",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.41291",
-    "date": "2026-12-25"
-  },
-  {
-    "title": "Parallelizing Flows for One-Pass Action Generation",
-    "summary": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrificing either generality or quality. We instead scale test-time computation within a single forward pass, denoising multipl…",
-    "authors": [
-      "Kangye Ji",
-      "Yanze Zou",
-      "Hanyun Cui",
-      "Zhijian Fang"
-    ],
-    "upvotes": 91,
-    "url": "https://huggingface.co/papers/2612.37079",
-    "arxiv": "https://arxiv.org/abs/2612.37079",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.37079",
-    "date": "2026-12-24"
   },
   {
     "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
@@ -83,7 +38,7 @@
       "Zinuo Li",
       "Xichong Zhang"
     ],
-    "upvotes": 76,
+    "upvotes": 78,
     "url": "https://huggingface.co/papers/2612.32186",
     "arxiv": "https://arxiv.org/abs/2612.32186",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.32186",
@@ -98,26 +53,11 @@
       "Tianjie Ju",
       "Bobo Li"
     ],
-    "upvotes": 65,
+    "upvotes": 68,
     "url": "https://huggingface.co/papers/2612.35524",
     "arxiv": "https://arxiv.org/abs/2612.35524",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.35524",
     "date": "2026-12-25"
-  },
-  {
-    "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
-    "summary": "A gradient-projection method for LoRA-based multimodal continual instruction tuning reduces catastrophic forgetting by attenuating update components aligned with dominant recent gradient directions.",
-    "authors": [
-      "Chengxiang Huang",
-      "Haopeng Zhang",
-      "Yuzhe Han",
-      "Rui Dai"
-    ],
-    "upvotes": 64,
-    "url": "https://huggingface.co/papers/2612.32044",
-    "arxiv": "https://arxiv.org/abs/2612.32044",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.32044",
-    "date": "2026-12-24"
   },
   {
     "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
@@ -128,41 +68,11 @@
       "Kun Liu",
       "Haiyuan Wan"
     ],
-    "upvotes": 59,
+    "upvotes": 62,
     "url": "https://huggingface.co/papers/2612.31967",
     "arxiv": "https://arxiv.org/abs/2612.31967",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.31967",
     "date": "2026-12-25"
-  },
-  {
-    "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
-    "summary": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions. We introduce…",
-    "authors": [
-      "Venus Team",
-      "Weizhi Chen",
-      "Sunhao Dai",
-      "Yong Deng"
-    ],
-    "upvotes": 58,
-    "url": "https://huggingface.co/papers/2612.39625",
-    "arxiv": "https://arxiv.org/abs/2612.39625",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.39625",
-    "date": "2026-12-24"
-  },
-  {
-    "title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization",
-    "summary": "A two-stage pipeline trains a text-to-text simultaneous translation model by constructing segment-aligned streaming supervision and using Pareto-aware trajectory optimization to balance translation quality and latency.",
-    "authors": [
-      "Lixin Wu",
-      "Yunfei Liu",
-      "Qiao Cheng",
-      "Yitao Duan"
-    ],
-    "upvotes": 51,
-    "url": "https://huggingface.co/papers/2612.36232",
-    "arxiv": "https://arxiv.org/abs/2612.36232",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.36232",
-    "date": "2026-12-24"
   },
   {
     "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
@@ -180,21 +90,6 @@
     "date": "2026-12-25"
   },
   {
-    "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
-    "summary": "Scalable pretraining and self-improvement of foundation models are promising approaches to embodied generalization, but current benchmarks rely on abundant task-specific fine-tuning that may mask or even harm generalization. In this work, we decompose embodied generalization into 10 controlled dimensions and introduce…",
-    "authors": [
-      "Heqing Yang",
-      "Yang Yi",
-      "Zitong Bai",
-      "Xuanyu Yin"
-    ],
-    "upvotes": 39,
-    "url": "https://huggingface.co/papers/2612.34004",
-    "arxiv": "https://arxiv.org/abs/2612.34004",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.34004",
-    "date": "2026-12-24"
-  },
-  {
     "title": "WorldVerse: Any Views To Compose, One World To Traverse",
     "summary": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing trajectory smoothness, whereas trajectory-based video models waste computation on transit…",
     "authors": [
@@ -207,6 +102,21 @@
     "url": "https://huggingface.co/papers/2612.39578",
     "arxiv": "https://arxiv.org/abs/2612.39578",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.39578",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+    "summary": "PixRenderer is a VAE-free streaming generative renderer that uses structure conditioning and direct feature-to-pixel decoding to achieve faster, lower-memory, controllable photorealistic rendering without sacrificing quality.",
+    "authors": [
+      "Guian Fang",
+      "Dongyue Lu",
+      "Shengju Qian",
+      "Hanlin Chen"
+    ],
+    "upvotes": 35,
+    "url": "https://huggingface.co/papers/2612.41443",
+    "arxiv": "https://arxiv.org/abs/2612.41443",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.41443",
     "date": "2026-12-25"
   },
   {
@@ -225,36 +135,6 @@
     "date": "2026-12-25"
   },
   {
-    "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
-    "summary": "FeelFormer jointly predicts hand pose, surface interaction, contact, and tactile response from egocentric RGB video, improving accuracy and generalizing to novel objects.",
-    "authors": [
-      "Yifan Yang",
-      "Yanlin Jin",
-      "Bowen Yang",
-      "Yunliang Wang"
-    ],
-    "upvotes": 34,
-    "url": "https://huggingface.co/papers/2612.37032",
-    "arxiv": "https://arxiv.org/abs/2612.37032",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.37032",
-    "date": "2026-12-24"
-  },
-  {
-    "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
-    "summary": "Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations lies at the heart of genomic medicine and drug target discovery. While LLM-powered autonomous AI agents are rapidly transforming coding and research workflows, we still lack a rigorous test of whether th…",
-    "authors": [
-      "Shuqi Lu",
-      "Hongwang Xiao",
-      "Hui Wang",
-      "Haotian Liu"
-    ],
-    "upvotes": 33,
-    "url": "https://huggingface.co/papers/2612.34691",
-    "arxiv": "https://arxiv.org/abs/2612.34691",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.34691",
-    "date": "2026-12-24"
-  },
-  {
     "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
     "summary": "LLaVA-OneVision-2.5 unifies offline and streaming video understanding using codec-based tokenization and a fork-and-commit duplex inference architecture, enabling efficient full-frame-rate perception and competitive multimodal benchmark results.",
     "authors": [
@@ -268,81 +148,6 @@
     "arxiv": "https://arxiv.org/abs/2612.38897",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.38897",
     "date": "2026-12-25"
-  },
-  {
-    "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
-    "summary": "PixRenderer is a VAE-free streaming generative renderer that uses structure conditioning and direct feature-to-pixel decoding to achieve faster, lower-memory, controllable photorealistic rendering without sacrificing quality.",
-    "authors": [
-      "Guian Fang",
-      "Dongyue Lu",
-      "Shengju Qian",
-      "Hanlin Chen"
-    ],
-    "upvotes": 32,
-    "url": "https://huggingface.co/papers/2612.41443",
-    "arxiv": "https://arxiv.org/abs/2612.41443",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.41443",
-    "date": "2026-12-25"
-  },
-  {
-    "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
-    "summary": "WorldRUA lets a language-model agent operate a robot by growing a persistent, foveated world model that rehearses actions and certifies safe steps, improving success and efficiency in simulated and real tasks.",
-    "authors": [
-      "Guangyang Wu",
-      "Zhibin Qin",
-      "Wenting Luan",
-      "Xiufeng Song"
-    ],
-    "upvotes": 31,
-    "url": "https://huggingface.co/papers/2612.38306",
-    "arxiv": "https://arxiv.org/abs/2612.38306",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.38306",
-    "date": "2026-12-24"
-  },
-  {
-    "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
-    "summary": "Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-training rarely teaches models new facts about the world, it might induce forgetting of factual knowledge acquired during pretraining. Previous studies of this…",
-    "authors": [
-      "Thomas De Min",
-      "Dawid J. Kopiczko",
-      "Stéphane Lathuilière",
-      "Elisa Ricci"
-    ],
-    "upvotes": 24,
-    "url": "https://huggingface.co/papers/2612.38888",
-    "arxiv": "https://arxiv.org/abs/2612.38888",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.38888",
-    "date": "2026-12-24"
-  },
-  {
-    "title": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
-    "summary": "AGI holds the promise of freeing people from the burden of work. Working agents offer a path toward that goal, but real work demands more than interpreting a single input or generating a fluent response. Agents must reconcile multiple materials, carry decisions across stages, and produce structured deliverables that s…",
-    "authors": [
-      "Zhen Fang",
-      "Xinyu Liu",
-      "Zhiming Zhang",
-      "Yiran Zhu"
-    ],
-    "upvotes": 23,
-    "url": "https://huggingface.co/papers/2612.39200",
-    "arxiv": "https://arxiv.org/abs/2612.39200",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.39200",
-    "date": "2026-12-24"
-  },
-  {
-    "title": "ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS",
-    "summary": "Feed-forward novel view synthesis (NVS) generally follows two paradigms: explicit 3D Gaussian Splatting (3DGS) and latent NVS transformers. Although effective under sparse inputs, both degrade sharply as view density grows. Pixel-aligned 3DGS predicts redundant per-pixel primitives that amplify minor cross-view depth…",
-    "authors": [
-      "Weijie Wang",
-      "Donny Y. Chen",
-      "Zeyu Zhang",
-      "Duochao Shi"
-    ],
-    "upvotes": 21,
-    "url": "https://huggingface.co/papers/2612.38455",
-    "arxiv": "https://arxiv.org/abs/2612.38455",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.38455",
-    "date": "2026-12-24"
   },
   {
     "title": "MoRA-World: A World Robots Can Practice In",
@@ -360,36 +165,6 @@
     "date": "2026-12-25"
   },
   {
-    "title": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction",
-    "summary": "A streaming omni interaction model (SOIM) processes audio, video, audio-visual, or text input chunk by chunk. After each chunk, the SOIM decides whether to reply in text or remain silent. Learning to stay silent for long intervals and respond proactively requires diverse, precisely annotated streaming data. For exampl…",
-    "authors": [
-      "Haolin He",
-      "Zheqi Dai",
-      "Yuan Feng",
-      "Kexin Huang"
-    ],
-    "upvotes": 19,
-    "url": "https://huggingface.co/papers/2612.38500",
-    "arxiv": "https://arxiv.org/abs/2612.38500",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.38500",
-    "date": "2026-12-24"
-  },
-  {
-    "title": "Polyphase Looped Language Models",
-    "summary": "Polyphase looped language models estimate a distribution over latent states by computing multiple neighboring states in one forward pass, improving validation loss, benchmark accuracy, and reasoning performance over Parcae while training stably and generating faster.",
-    "authors": [
-      "Zekun Wang",
-      "Shijie Geng",
-      "Huiyuan Chen",
-      "Chuanneng Sun"
-    ],
-    "upvotes": 16,
-    "url": "https://huggingface.co/papers/2612.39608",
-    "arxiv": "https://arxiv.org/abs/2612.39608",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.39608",
-    "date": "2026-12-24"
-  },
-  {
     "title": "Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?",
     "summary": "Camera redirection aims to replay a monocular source video along a target trajectory. Recent video models generate plausible redirected videos, but evaluations miss clear failures. A generated video may ignore the trajectory, distort the moving subject, or misplace it in the target view. Reliable evaluation needs refe…",
     "authors": [
@@ -405,21 +180,6 @@
     "date": "2026-12-25"
   },
   {
-    "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
-    "summary": "A robot-use agent achieves fast, text-free control by having a decision model answer eight multiple-choice questions about the next arm keyframe in one forward pass, with training via supervised learning and robot-use reinforcement learning.",
-    "authors": [
-      "Tianshan Zhang",
-      "Arsh Chawla",
-      "Akira Zhao",
-      "Yue Yang"
-    ],
-    "upvotes": 15,
-    "url": "https://huggingface.co/papers/2612.38446",
-    "arxiv": "https://arxiv.org/abs/2612.38446",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.38446",
-    "date": "2026-12-24"
-  },
-  {
     "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
     "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B…",
     "authors": [
@@ -428,7 +188,7 @@
       "Heshuai Li",
       "Xuanchen Liu"
     ],
-    "upvotes": 14,
+    "upvotes": 15,
     "url": "https://huggingface.co/papers/2612.41454",
     "arxiv": "https://arxiv.org/abs/2612.41454",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.41454",
@@ -443,7 +203,7 @@
       "Yilin Jia",
       "Xun Wu"
     ],
-    "upvotes": 13,
+    "upvotes": 14,
     "url": "https://huggingface.co/papers/2612.41057",
     "arxiv": "https://arxiv.org/abs/2612.41057",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.41057",
@@ -455,10 +215,55 @@
     "authors": [
       "Lucian Bicsi"
     ],
-    "upvotes": 13,
+    "upvotes": 14,
     "url": "https://huggingface.co/papers/2612.40502",
     "arxiv": "https://arxiv.org/abs/2612.40502",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.40502",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
+    "summary": "LLM agents that pass work through natural-language handoffs can filter noise but also discard critical context, causing unwarranted shifts in claim status and reversals of decisions, with presentation and highlighting affecting subsequent action.",
+    "authors": [
+      "Yiheng Sun",
+      "Huifei Wang",
+      "Yancheng Zhu",
+      "Zhenyu Li"
+    ],
+    "upvotes": 12,
+    "url": "https://huggingface.co/papers/2612.40097",
+    "arxiv": "https://arxiv.org/abs/2612.40097",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.40097",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+    "summary": "A benchmark of 130 professional computer-aided design tasks shows that even the best multimodal large language model agents struggle to complete long-horizon workflows and meet professional assembly and manufacturing requirements.",
+    "authors": [
+      "Yuchi Wang",
+      "Xinyu Fang",
+      "Rongyao Fang",
+      "Tiancheng Gu"
+    ],
+    "upvotes": 11,
+    "url": "https://huggingface.co/papers/2612.41332",
+    "arxiv": "https://arxiv.org/abs/2612.41332",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.41332",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
+    "summary": "A bottom-up autoregressive model jointly generates geometry, articulation, and physical attributes for simulation-ready articulated 3D assets, with co-training on part-aware and simulation data, achieving state-of-the-art fidelity and enabling sim-to-real robot learning.",
+    "authors": [
+      "Xinyu Lian",
+      "Jian Mao",
+      "Wanshui Gan",
+      "Jinghao Yan"
+    ],
+    "upvotes": 11,
+    "url": "https://huggingface.co/papers/2612.39800",
+    "arxiv": "https://arxiv.org/abs/2612.39800",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.39800",
     "date": "2026-12-25"
   },
   {
@@ -474,34 +279,19 @@
     "date": "2026-12-25"
   },
   {
-    "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
-    "summary": "A benchmark of 130 professional computer-aided design tasks shows that even the best multimodal large language model agents struggle to complete long-horizon workflows and meet professional assembly and manufacturing requirements.",
+    "title": "Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding",
+    "summary": "Human understanding ranges from reading subtle changes in expression and posture to interpreting behavior in complex social settings. Multimodal large language models can describe an event in considerable detail yet struggle to give a coherent account of each participant's actions. We address this gap with Identity-Aw…",
     "authors": [
-      "Yuchi Wang",
-      "Xinyu Fang",
-      "Rongyao Fang",
-      "Tiancheng Gu"
+      "Xiaoyang Yi",
+      "Wei Zhang",
+      "Qi Guo",
+      "Xiang Zeng"
     ],
     "upvotes": 10,
-    "url": "https://huggingface.co/papers/2612.41332",
-    "arxiv": "https://arxiv.org/abs/2612.41332",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.41332",
+    "url": "https://huggingface.co/papers/2612.32047",
+    "arxiv": "https://arxiv.org/abs/2612.32047",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.32047",
     "date": "2026-12-25"
-  },
-  {
-    "title": "Environment-Free Learning from Agent Trajectories with Bottleneck Upsampling",
-    "summary": "CDUP improves environment-free learning for language agents by segmenting trajectories into task stages, locating the bottleneck stage, and upsampling steps from that stage onward, increasing success on WebShop and ScienceWorld.",
-    "authors": [
-      "Shuyao Xu",
-      "Xinyu Zhu",
-      "Wei-Lin Chen",
-      "Zhepei Wei"
-    ],
-    "upvotes": 10,
-    "url": "https://huggingface.co/papers/2612.38896",
-    "arxiv": "https://arxiv.org/abs/2612.38896",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.38896",
-    "date": "2026-12-24"
   },
   {
     "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
@@ -519,36 +309,6 @@
     "date": "2026-12-25"
   },
   {
-    "title": "Memor: Scaling Flexible Memory Decoding for Spatial Intelligence",
-    "summary": "A single pose-and-geometry-pretrained latent scene memory, Memor, can be queried by task-specific decoders to perform 3D reconstruction, tracking, language grounding, navigation, and view synthesis, improving with scale.",
-    "authors": [
-      "Nikhil Keetha",
-      "Yuchen Zhang",
-      "Johannes Schönberger",
-      "Duncan Zauss"
-    ],
-    "upvotes": 10,
-    "url": "https://huggingface.co/papers/2612.38632",
-    "arxiv": "https://arxiv.org/abs/2612.38632",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.38632",
-    "date": "2026-12-24"
-  },
-  {
-    "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
-    "summary": "MemAP represents an LLM agent's control policy as executable programs whose state is updated by interaction feedback, allowing memory to compute action values, enforce admissibility, and guide exploration for improved web-agent success and transfer.",
-    "authors": [
-      "Tianyi Tang",
-      "Yuyang Li",
-      "Jie-Jing Shao",
-      "Haiyan Yin"
-    ],
-    "upvotes": 10,
-    "url": "https://huggingface.co/papers/2612.38570",
-    "arxiv": "https://arxiv.org/abs/2612.38570",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.38570",
-    "date": "2026-12-24"
-  },
-  {
     "title": "Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space",
     "summary": "A benchmark evaluates vision-language models' ability to reconstruct real-world scenes as executable 3D programs in metric space, showing that depth-assisted reconstruction improves geometric accuracy and downstream robotic task transfer.",
     "authors": [
@@ -564,33 +324,264 @@
     "date": "2026-12-25"
   },
   {
-    "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
-    "summary": "LLM agents that pass work through natural-language handoffs can filter noise but also discard critical context, causing unwarranted shifts in claim status and reversals of decisions, with presentation and highlighting affecting subsequent action.",
+    "title": "BambooSR: Super-Resolving Dark Matter Detection with Physics-Aware Implicit Neural Representation",
+    "summary": "Dark matter direct-detection experiments reconstruct rare particle interactions from faint optical signals. In the PandaX-4T detector, the transverse position of an interaction is encoded in a secondary-scintillation (S2) light pattern that is sparsely and irregularly sampled by 169 top-array photomultiplier tubes, wi…",
     "authors": [
-      "Yiheng Sun",
-      "Huifei Wang",
-      "Yancheng Zhu",
-      "Zhenyu Li"
+      "Xiaoyan Fan",
+      "Lin Gu",
+      "Youhui Yun",
+      "Chencheng Han"
     ],
-    "upvotes": 10,
-    "url": "https://huggingface.co/papers/2612.40097",
-    "arxiv": "https://arxiv.org/abs/2612.40097",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.40097",
+    "upvotes": 8,
+    "url": "https://huggingface.co/papers/2612.31909",
+    "arxiv": "https://arxiv.org/abs/2612.31909",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.31909",
     "date": "2026-12-25"
   },
   {
-    "title": "SunyaWM: Dissolving Platonic Forms into Co-Arising State-Action Flow",
-    "summary": "Visual world models still believe in Platonic Forms. A latent state is treated as an Idea, an essence of its own (svabhāva), prior to and apart from the actions it serves. Yet we uncover a Rank--Control Paradox, where states with higher effective rank or linear probe R^2 can yield worse control, because control depend…",
+    "title": "SafeJev: Toward Scalable Monitoring through Question-Conditioned Activation Monitoring",
+    "summary": "A shared activation-based reader can score multiple safety behaviours from a frozen language model’s activations, improving knowledge-denial detection while adding modest latency and reducing off-target alarms.",
     "authors": [
-      "Taekhyun Park",
-      "Minseop Kim",
-      "Sunghyun Sim",
-      "Hyerim Bae"
+      "Hongjian Zhou",
+      "Sean Wu",
+      "Jinge Wu",
+      "Jaewon Lee"
     ],
-    "upvotes": 10,
-    "url": "https://huggingface.co/papers/2612.38982",
-    "arxiv": "https://arxiv.org/abs/2612.38982",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.38982",
-    "date": "2026-12-24"
+    "upvotes": 8,
+    "url": "https://huggingface.co/papers/2612.37326",
+    "arxiv": "https://arxiv.org/abs/2612.37326",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.37326",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast",
+    "summary": "On-Policy Self-Distillation (OPSD) offers an appealing approach to improving the reasoning capabilities of large language models by leveraging privileged context, such as reference solutions or environment feedback. However, recent studies show that such context does not reliably improve reasoning and can even degrade…",
+    "authors": [
+      "Yongkang Yang",
+      "Zhezheng Hao",
+      "Jiarui Yu",
+      "Hong Wang"
+    ],
+    "upvotes": 8,
+    "url": "https://huggingface.co/papers/2612.40749",
+    "arxiv": "https://arxiv.org/abs/2612.40749",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.40749",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "CalibFlow: Self-Calibrated Spectral Flow for Training-Free Model Merging",
+    "summary": "CalibFlow merges specialist models into a shared pretrained checkpoint by aligning weight and activation signals, preserving general capability and absorbing specialists without task-specific hyperparameter tuning.",
+    "authors": [
+      "Yan Hong",
+      "Ziheng Peng",
+      "Yujie Zhou",
+      "Zhihao Chen"
+    ],
+    "upvotes": 7,
+    "url": "https://huggingface.co/papers/2612.38977",
+    "arxiv": "https://arxiv.org/abs/2612.38977",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.38977",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+    "summary": "A spectral model-merging method reallocates delivered energy across reinforcement-learning experts to improve accuracy and recovery in language and vision-language tasks.",
+    "authors": [
+      "Hongbo Zhao",
+      "Fanhu Zeng",
+      "Mingkun Yang",
+      "Fei Zhu"
+    ],
+    "upvotes": 7,
+    "url": "https://huggingface.co/papers/2612.39741",
+    "arxiv": "https://arxiv.org/abs/2612.39741",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.39741",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "SingVL: Strengthening and Unifying Specialist Capabilities in Vision-Language Models",
+    "summary": "General multimodal competence can coexist with weak local perception, temporal reasoning, perturbed-text recognition, and domain-knowledge application. Improving these abilities separately does not ensure that a single model can use them together. We present SingVL, a unified multimodal model that preserves general ca…",
+    "authors": [
+      "SingVL Team",
+      "Yichen Bai",
+      "Jialun Cai",
+      "Zhihao Chen"
+    ],
+    "upvotes": 7,
+    "url": "https://huggingface.co/papers/2612.33738",
+    "arxiv": "https://arxiv.org/abs/2612.33738",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.33738",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
+    "summary": "A multi-agent information-flow-control defense prevents prompt infection by keeping untrusted content as opaque references and restricting untrusted agents to schema-enforced communication, evaluated with a new multi-agent benchmark.",
+    "authors": [
+      "Marlena Flüh",
+      "Tolga Erdönmez",
+      "Johannes Lohmöller",
+      "Soo-Yon Kim"
+    ],
+    "upvotes": 6,
+    "url": "https://huggingface.co/papers/2612.37946",
+    "arxiv": "https://arxiv.org/abs/2612.37946",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.37946",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "SpaceNeXt: Spatial Understanding Is All About Language-Geometry Consistency",
+    "summary": "SpaceNeXt enforces language-geometry consistency by identifying referenced instances and mapping observations into a shared 3D space, improving spatial reasoning across benchmarks with a frozen vision-language model.",
+    "authors": [
+      "Yunheng Li",
+      "Hao Li",
+      "Yi Zhang",
+      "Yanqing Sheng"
+    ],
+    "upvotes": 6,
+    "url": "https://huggingface.co/papers/2612.30876",
+    "arxiv": "https://arxiv.org/abs/2612.30876",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.30876",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work",
+    "summary": "A benchmark of 60 inference tasks across five real-world settings demonstrates that a general-purpose coding agent can recover hidden information from side channels, with GPT-6.3 Astra achieving a 77.2% average pass rate and solving 51 of 60 tasks at least once.",
+    "authors": [
+      "Xilin Xia",
+      "Qianzhen Chen",
+      "Tianfu Wang",
+      "Zhezheng Hao"
+    ],
+    "upvotes": 5,
+    "url": "https://huggingface.co/papers/2612.39025",
+    "arxiv": "https://arxiv.org/abs/2612.39025",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.39025",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models",
+    "summary": "Action-conditioned world models (ACWMs) predict future observations from past frames and robot actions, and are increasingly used in place of real-world interaction for policy learning, planning, and evaluation. In these settings, a prediction is useful only if it faithfully reflects the consequences of the given acti…",
+    "authors": [
+      "Haobo Li",
+      "Yanhong Zeng",
+      "Zeyu Lou",
+      "ZePeng Lin"
+    ],
+    "upvotes": 5,
+    "url": "https://huggingface.co/papers/2612.39173",
+    "arxiv": "https://arxiv.org/abs/2612.39173",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.39173",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
+    "summary": "A matched benchmark of accepted papers shows that LLM reviewers tend to favor LLM-rewritten manuscripts over human-written versions, with acceptance-maximizing rewrites shifting scores toward higher Contribution but not clearer Soundness.",
+    "authors": [
+      "Jie Ying"
+    ],
+    "upvotes": 4,
+    "url": "https://huggingface.co/papers/2612.41229",
+    "arxiv": "https://arxiv.org/abs/2612.41229",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.41229",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
+    "summary": "We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands. Every model uses the same harness: at each decision it sees three camera images and a text state report and answers with tool calls that locate points, move the arms and shape the hands. We evaluate…",
+    "authors": [
+      "WorldEngine AI Inc.",
+      "Boqian Li",
+      "Changhao Song",
+      "Jieyu Zhao"
+    ],
+    "upvotes": 4,
+    "url": "https://huggingface.co/papers/2612.40532",
+    "arxiv": "https://arxiv.org/abs/2612.40532",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.40532",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
+    "summary": "EmbodiedPerf provides a standardized, interference-aware benchmark and methodology for measuring task-level latency and energy of embodied AI policies, enabling a performance model and a shared-GPU runtime that improve efficiency and control responsiveness.",
+    "authors": [
+      "Yichong Zhang",
+      "Jiayi Qian",
+      "Yanxiang Zhu",
+      "Zizhuo Wang"
+    ],
+    "upvotes": 3,
+    "url": "https://huggingface.co/papers/2612.40954",
+    "arxiv": "https://arxiv.org/abs/2612.40954",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.40954",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "Language Models as Observers of Their Own Bias",
+    "summary": "Language models lack privileged introspective access to their stereotype bias, instead simulating a shared assistant persona, so bias self-reports should be validated against external observers and behavioral tests.",
+    "authors": [
+      "Emilio Ferrara"
+    ],
+    "upvotes": 3,
+    "url": "https://huggingface.co/papers/2612.34280",
+    "arxiv": "https://arxiv.org/abs/2612.34280",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.34280",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?",
+    "summary": "Designers use existing electronic design automation (EDA) tools to turn specifications into layouts. Can an AI agent build such tools for a given circuit? We call this task MetaEDA. We introduce MetaEDA-Bench, which evaluates agents on the same 15 open-source circuits in 90 standalone tasks and 15 end-to-end tasks. Th…",
+    "authors": [
+      "Yi Ren",
+      "Zhihang Yuan",
+      "Chenhao Xue",
+      "Shenglu Hua"
+    ],
+    "upvotes": 3,
+    "url": "https://huggingface.co/papers/2612.35130",
+    "arxiv": "https://arxiv.org/abs/2612.35130",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.35130",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
+    "summary": "Language models change behavior in response to contextual cues but cannot accurately self-report these shifts, and chain-of-thought reasoning can obscure rather than reveal them, so reliable auditing requires behavioral counterfactuals and mechanistic inspection.",
+    "authors": [
+      "Emilio Ferrara"
+    ],
+    "upvotes": 3,
+    "url": "https://huggingface.co/papers/2612.34295",
+    "arxiv": "https://arxiv.org/abs/2612.34295",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.34295",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
+    "summary": "World2Code integrates video diffusion generation with inverse code world modeling to produce controllable, causally consistent interactive 3D worlds from monocular or generated videos.",
+    "authors": [
+      "Xuechen Wang",
+      "Yangguang Zhang",
+      "Yanming Yang",
+      "Bingshan Hu"
+    ],
+    "upvotes": 3,
+    "url": "https://huggingface.co/papers/2612.41084",
+    "arxiv": "https://arxiv.org/abs/2612.41084",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.41084",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "Knowledge Distillation as Conditional Generation",
+    "summary": "CondKD reformulates knowledge distillation as conditional generation of teacher representations from student representations, using Split Tokenization and Distribution Contraction to enable stable unsupervised and supervised training, improving accuracy and efficiency.",
+    "authors": [
+      "Jiequan Cui",
+      "Beier Zhu",
+      "Qingshan Xu",
+      "Pengguang Chen"
+    ],
+    "upvotes": 2,
+    "url": "https://huggingface.co/papers/2507.14503",
+    "arxiv": "https://arxiv.org/abs/2507.14503",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2507.14503",
+    "date": "2026-12-25"
   }
 ]

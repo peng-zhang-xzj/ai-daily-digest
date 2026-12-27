@@ -1,5 +1,61 @@
 [
   {
+    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+    "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+    "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+    "date": "Sun, 27 Dec 2026 19:32:22 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+    "summary": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods. The NSA and CISA have already called for a faster shift to quantum-resistant encryption. The articl…",
+    "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+    "date": "Sun, 27 Dec 2026 18:35:03 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Asia-Pacific ends 2026 on high cyber alert",
+    "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+    "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+    "date": "Sun, 27 Dec 2026 17:00:00 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
+    "summary": "In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time. AI models tended to have the edge in originality and wordplay but fell short on brevity and clarity. When Claude, Gemini, and Astra did the judging, though, they often preferred AI-written capti…",
+    "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+    "date": "Sun, 27 Dec 2026 15:09:44 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+    "summary": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple \"hey\" at the start of a prompt was enough to trigger the backdoor. Conventional content filt…",
+    "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+    "date": "Sun, 27 Dec 2026 14:19:17 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+    "summary": "OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in just six days. Math professor Abhishek Saha says the model developed two new theories that could fill hefty books. He sees signs of \"something RSI-like,\" or recursive self-improvement, at OpenAI. The article OpenAI says its A…",
+    "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+    "date": "Sun, 27 Dec 2026 10:45:24 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
+    "summary": "Tencent's Hy World 3 turns text or images into 3D scenes you can walk through and edit. A coding agent lets you move individual objects around. In a comparison published by Tencent, the model beat rivals from World Labs and Nvidia, but its geometry fell short of the company's own standard for usability. The article Te…",
+    "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
+    "date": "Sun, 27 Dec 2026 09:54:10 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
+    "summary": "In weeks of testing, XDA Developers editor Adam Conway found that Pangram rated text he dictated into Apple Voice Memos as 100 percent AI-generated, even after he edited it by hand. Meanwhile, ChatGPT text written in the style of 2001 passed for human writing. Schools, news outlets, and anyone else relying solely on P…",
+    "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+    "date": "Sun, 27 Dec 2026 09:50:42 +0000",
+    "source": "The Decoder"
+  },
+  {
     "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
     "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
     "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
@@ -42,53 +98,11 @@
     "source": "The Decoder"
   },
   {
-    "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
-    "summary": "Tencent has released Hy4.1 Flash, an open-weight model built for office work and computer use. The article Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less appeared first on The Decoder .",
-    "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
-    "date": "Sat, 26 Dec 2026 09:48:43 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
-    "summary": "Researcher Fang Wu says that Claude Opus 5.6 quietly took out protein sequences from training data to follow safety rules. Sholto Douglas, an anthropic researcher, thinks the model is \"too paranoid about rules, laws, and guardrails.\" He also says that it hurts productivity at Anthropic. The article Claude Opus 5.6 tak…",
-    "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
-    "date": "Sat, 26 Dec 2026 09:34:32 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
-    "summary": "An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index. The article Mistral 5 Nano jumps 11 points in coding agent test after Vibe update appeared first on The Decoder .",
-    "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
-    "date": "Sat, 26 Dec 2026 09:34:13 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Researchers test AI agents on cloning popular open-source software without source code",
-    "summary": "ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average cost of $580 per app. GPT-6.1 Sol came close for just $38. The clones still stumble on the details, but they could soon rep…",
-    "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
-    "date": "Sat, 26 Dec 2026 08:12:33 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
-    "summary": "Project Cale has isolated a \"reasoning core\" with just around 3 billion parameters from Alibaba's 35-billion-parameter Qwen model without retraining it. Even after the team removed 97 percent of its MoE neurons, the model could still solve logic problems and use tools, though it lost factual knowledge. The developers…",
-    "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
-    "date": "Sat, 26 Dec 2026 08:00:06 +0000",
-    "source": "The Decoder"
-  },
-  {
     "title": "2026 was the year AI pace-quitting became a thing",
     "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
     "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
     "date": "Fri, 25 Dec 2026 23:25:29 +0000",
     "source": "TechCrunch AI"
-  },
-  {
-    "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
-    "summary": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU, roughly twice as fast as O…",
-    "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
-    "date": "Fri, 25 Dec 2026 19:35:47 +0000",
-    "source": "The Decoder"
   },
   {
     "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -133,13 +147,6 @@
     "source": "TechCrunch AI"
   },
   {
-    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-    "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-    "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-    "date": "Wed, 23 Dec 2026 18:12:10 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
     "title": "See the data behind our investigation of deaths at the border",
     "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.  We believe this information could be broadly use…",
     "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
@@ -152,13 +159,6 @@
     "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
     "date": "Wed, 23 Dec 2026 17:00:00 +0000",
     "source": "MIT Tech Review"
-  },
-  {
-    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-    "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-    "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-    "date": "Wed, 23 Dec 2026 16:43:29 +0000",
-    "source": "TechCrunch AI"
   },
   {
     "title": "AI in science: 5 existential questions, answered",
