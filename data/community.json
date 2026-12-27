@@ -5,8 +5,8 @@
     "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
     "discussion": "https://news.ycombinator.com/item?id=51062162",
     "source": "Hacker News",
-    "points": 618,
-    "comments": 321,
+    "points": 622,
+    "comments": 322,
     "date": "2026-12-26T15:33:02Z"
   },
   {
@@ -15,7 +15,7 @@
     "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
     "discussion": "https://news.ycombinator.com/item?id=51053188",
     "source": "Hacker News",
-    "points": 474,
+    "points": 477,
     "comments": 300,
     "date": "2026-12-25T19:58:31Z"
   },
@@ -55,7 +55,7 @@
     "url": "https://github.com/CyberTofue/Superintelligence-1",
     "discussion": "https://news.ycombinator.com/item?id=51062125",
     "source": "Hacker News",
-    "points": 245,
+    "points": 246,
     "comments": 159,
     "date": "2026-12-26T15:29:30Z"
   },
@@ -66,7 +66,7 @@
     "discussion": "https://news.ycombinator.com/item?id=51058031",
     "source": "Hacker News",
     "points": 215,
-    "comments": 225,
+    "comments": 228,
     "date": "2026-12-26T06:21:09Z"
   },
   {
@@ -75,8 +75,8 @@
     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
     "discussion": "https://news.ycombinator.com/item?id=51074534",
     "source": "Hacker News",
-    "points": 160,
-    "comments": 186,
+    "points": 165,
+    "comments": 187,
     "date": "2026-12-27T15:01:07Z"
   },
   {
@@ -85,19 +85,9 @@
     "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
     "discussion": "https://news.ycombinator.com/item?id=51070459",
     "source": "Hacker News",
-    "points": 136,
-    "comments": 66,
+    "points": 139,
+    "comments": 68,
     "date": "2026-12-27T04:46:00Z"
-  },
-  {
-    "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
-    "summary": "",
-    "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
-    "discussion": "https://news.ycombinator.com/item?id=51043481",
-    "source": "Hacker News",
-    "points": 115,
-    "comments": 36,
-    "date": "2026-12-24T22:16:21Z"
   },
   {
     "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
@@ -105,7 +95,7 @@
     "url": "https://github.com/italianconcerto/roguelm",
     "discussion": "https://news.ycombinator.com/item?id=51051890",
     "source": "Hacker News",
-    "points": 94,
+    "points": 95,
     "comments": 16,
     "date": "2026-12-25T17:48:18Z"
   },
@@ -118,5 +108,15 @@
     "points": 91,
     "comments": 106,
     "date": "2026-12-26T01:55:21Z"
+  },
+  {
+    "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+    "summary": "",
+    "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+    "discussion": "https://news.ycombinator.com/item?id=51050198",
+    "source": "Hacker News",
+    "points": 76,
+    "comments": 14,
+    "date": "2026-12-25T14:59:14Z"
   }
 ]
