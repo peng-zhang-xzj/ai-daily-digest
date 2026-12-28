@@ -1,33 +1,53 @@
 [
   {
+    "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+    "summary": "",
+    "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+    "discussion": "https://news.ycombinator.com/item?id=51080837",
+    "source": "Hacker News",
+    "points": 2713,
+    "comments": 726,
+    "date": "2026-12-28T02:32:15Z"
+  },
+  {
+    "title": "Anthropic is stealing researchers' work and banning their accounts?",
+    "summary": "",
+    "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+    "discussion": "https://news.ycombinator.com/item?id=51086611",
+    "source": "Hacker News",
+    "points": 1614,
+    "comments": 496,
+    "date": "2026-12-28T12:36:17Z"
+  },
+  {
     "title": "If using Opus 5.6, check your projects and skills with a different provider",
     "summary": "",
     "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
     "discussion": "https://news.ycombinator.com/item?id=51062162",
     "source": "Hacker News",
-    "points": 622,
-    "comments": 322,
+    "points": 633,
+    "comments": 334,
     "date": "2026-12-26T15:33:02Z"
   },
   {
-    "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+    "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
     "summary": "",
-    "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-    "discussion": "https://news.ycombinator.com/item?id=51053188",
+    "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+    "discussion": "https://news.ycombinator.com/item?id=51079241",
     "source": "Hacker News",
-    "points": 477,
-    "comments": 300,
-    "date": "2026-12-25T19:58:31Z"
+    "points": 580,
+    "comments": 416,
+    "date": "2026-12-27T23:05:55Z"
   },
   {
-    "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+    "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
     "summary": "",
-    "url": "https://news.ycombinator.com/item?id=51050528",
-    "discussion": "https://news.ycombinator.com/item?id=51050528",
+    "url": "https://news.ycombinator.com/item?id=51080871",
+    "discussion": "https://news.ycombinator.com/item?id=51080871",
     "source": "Hacker News",
-    "points": 349,
-    "comments": 244,
-    "date": "2026-12-25T15:34:21Z"
+    "points": 333,
+    "comments": 106,
+    "date": "2026-12-28T02:37:09Z"
   },
   {
     "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
@@ -35,8 +55,8 @@
     "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
     "discussion": "https://news.ycombinator.com/item?id=51062008",
     "source": "Hacker News",
-    "points": 271,
-    "comments": 147,
+    "points": 278,
+    "comments": 145,
     "date": "2026-12-26T15:20:23Z"
   },
   {
@@ -45,7 +65,7 @@
     "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
     "discussion": "https://news.ycombinator.com/item?id=51054983",
     "source": "Hacker News",
-    "points": 253,
+    "points": 254,
     "comments": 172,
     "date": "2026-12-25T23:17:07Z"
   },
@@ -55,9 +75,19 @@
     "url": "https://github.com/CyberTofue/Superintelligence-1",
     "discussion": "https://news.ycombinator.com/item?id=51062125",
     "source": "Hacker News",
-    "points": 246,
-    "comments": 159,
+    "points": 251,
+    "comments": 160,
     "date": "2026-12-26T15:29:30Z"
+  },
+  {
+    "title": "Check if Claude's trojan ran on your device",
+    "summary": "",
+    "url": "https://github.com/LayoutXML/Umber-Finch-check",
+    "discussion": "https://news.ycombinator.com/item?id=51093851",
+    "source": "Hacker News",
+    "points": 245,
+    "comments": 75,
+    "date": "2026-12-28T20:36:56Z"
   },
   {
     "title": "Abandonment of safe medical advice by LLMs under patient resistance",
@@ -65,8 +95,8 @@
     "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
     "discussion": "https://news.ycombinator.com/item?id=51058031",
     "source": "Hacker News",
-    "points": 215,
-    "comments": 228,
+    "points": 218,
+    "comments": 232,
     "date": "2026-12-26T06:21:09Z"
   },
   {
@@ -75,48 +105,18 @@
     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
     "discussion": "https://news.ycombinator.com/item?id=51074534",
     "source": "Hacker News",
-    "points": 165,
-    "comments": 187,
+    "points": 183,
+    "comments": 216,
     "date": "2026-12-27T15:01:07Z"
   },
   {
-    "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+    "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
     "summary": "",
-    "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-    "discussion": "https://news.ycombinator.com/item?id=51070459",
+    "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+    "discussion": "https://news.ycombinator.com/item?id=51080089",
     "source": "Hacker News",
-    "points": 139,
-    "comments": 68,
-    "date": "2026-12-27T04:46:00Z"
-  },
-  {
-    "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
-    "summary": "",
-    "url": "https://github.com/italianconcerto/roguelm",
-    "discussion": "https://news.ycombinator.com/item?id=51051890",
-    "source": "Hacker News",
-    "points": 95,
-    "comments": 16,
-    "date": "2026-12-25T17:48:18Z"
-  },
-  {
-    "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-    "summary": "",
-    "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
-    "discussion": "https://news.ycombinator.com/item?id=51056347",
-    "source": "Hacker News",
-    "points": 91,
-    "comments": 106,
-    "date": "2026-12-26T01:55:21Z"
-  },
-  {
-    "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
-    "summary": "",
-    "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-    "discussion": "https://news.ycombinator.com/item?id=51050198",
-    "source": "Hacker News",
-    "points": 76,
-    "comments": 14,
-    "date": "2026-12-25T14:59:14Z"
+    "points": 157,
+    "comments": 9,
+    "date": "2026-12-28T01:04:18Z"
   }
 ]
