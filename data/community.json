@@ -5,8 +5,8 @@
     "url": "https://twitter.com/addyosmani/status/2137276318526148657",
     "discussion": "https://news.ycombinator.com/item?id=51080837",
     "source": "Hacker News",
-    "points": 2951,
-    "comments": 774,
+    "points": 3062,
+    "comments": 807,
     "date": "2026-12-28T02:32:15Z"
   },
   {
@@ -15,8 +15,8 @@
     "url": "https://twitter.com/centendwiz/status/2137249654743941211",
     "discussion": "https://news.ycombinator.com/item?id=51086611",
     "source": "Hacker News",
-    "points": 1866,
-    "comments": 543,
+    "points": 2039,
+    "comments": 588,
     "date": "2026-12-28T12:36:17Z"
   },
   {
@@ -25,49 +25,19 @@
     "url": "https://github.com/LayoutXML/Umber-Finch-check",
     "discussion": "https://news.ycombinator.com/item?id=51093851",
     "source": "Hacker News",
-    "points": 729,
-    "comments": 257,
+    "points": 1125,
+    "comments": 382,
     "date": "2026-12-28T20:36:56Z"
   },
   {
-    "title": "If using Opus 5.6, check your projects and skills with a different provider",
+    "title": "Removing a fraud prevention test from Claude",
     "summary": "",
-    "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
-    "discussion": "https://news.ycombinator.com/item?id=51062162",
+    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "discussion": "https://news.ycombinator.com/item?id=51097445",
     "source": "Hacker News",
-    "points": 633,
-    "comments": 334,
-    "date": "2026-12-26T15:33:02Z"
-  },
-  {
-    "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-    "summary": "",
-    "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
-    "discussion": "https://news.ycombinator.com/item?id=51079241",
-    "source": "Hacker News",
-    "points": 596,
-    "comments": 425,
-    "date": "2026-12-27T23:05:55Z"
-  },
-  {
-    "title": "Fraude – Anthropic Wall of Shame",
-    "summary": "",
-    "url": "https://edison-land.github.io/fraude/?lang=en",
-    "discussion": "https://news.ycombinator.com/item?id=51093899",
-    "source": "Hacker News",
-    "points": 421,
-    "comments": 87,
-    "date": "2026-12-28T20:39:57Z"
-  },
-  {
-    "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
-    "summary": "",
-    "url": "https://news.ycombinator.com/item?id=51080871",
-    "discussion": "https://news.ycombinator.com/item?id=51080871",
-    "source": "Hacker News",
-    "points": 335,
-    "comments": 107,
-    "date": "2026-12-28T02:37:09Z"
+    "points": 1082,
+    "comments": 754,
+    "date": "2026-12-29T01:18:53Z"
   },
   {
     "title": "The Mind of a DeepSeek Engineer",
@@ -75,48 +45,78 @@
     "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
     "discussion": "https://news.ycombinator.com/item?id=51093131",
     "source": "Hacker News",
-    "points": 317,
-    "comments": 176,
+    "points": 863,
+    "comments": 411,
     "date": "2026-12-28T19:51:59Z"
   },
   {
-    "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+    "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
     "summary": "",
-    "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-    "discussion": "https://news.ycombinator.com/item?id=51062008",
+    "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+    "discussion": "https://news.ycombinator.com/item?id=51104148",
     "source": "Hacker News",
-    "points": 278,
-    "comments": 143,
-    "date": "2026-12-26T15:20:23Z"
+    "points": 862,
+    "comments": 384,
+    "date": "2026-12-29T14:26:54Z"
   },
   {
-    "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+    "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
     "summary": "",
-    "url": "https://github.com/CyberTofue/Superintelligence-1",
-    "discussion": "https://news.ycombinator.com/item?id=51062125",
+    "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+    "discussion": "https://news.ycombinator.com/item?id=51102198",
     "source": "Hacker News",
-    "points": 252,
-    "comments": 160,
-    "date": "2026-12-26T15:29:30Z"
+    "points": 678,
+    "comments": 378,
+    "date": "2026-12-29T11:37:46Z"
   },
   {
-    "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+    "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
     "summary": "",
-    "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-    "discussion": "https://news.ycombinator.com/item?id=51058031",
+    "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+    "discussion": "https://news.ycombinator.com/item?id=51079241",
     "source": "Hacker News",
-    "points": 219,
-    "comments": 234,
-    "date": "2026-12-26T06:21:09Z"
+    "points": 628,
+    "comments": 444,
+    "date": "2026-12-27T23:05:55Z"
   },
   {
-    "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+    "title": "Anthropic removes Claude feature that silently scanned your devices",
     "summary": "",
-    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-    "discussion": "https://news.ycombinator.com/item?id=51074534",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "discussion": "https://news.ycombinator.com/item?id=51101985",
     "source": "Hacker News",
-    "points": 183,
-    "comments": 219,
-    "date": "2026-12-27T15:01:07Z"
+    "points": 617,
+    "comments": 238,
+    "date": "2026-12-29T11:12:53Z"
+  },
+  {
+    "title": "Fraude – Anthropic Wall of Shame",
+    "summary": "",
+    "url": "https://edison-land.github.io/fraude/?lang=en",
+    "discussion": "https://news.ycombinator.com/item?id=51093899",
+    "source": "Hacker News",
+    "points": 527,
+    "comments": 109,
+    "date": "2026-12-28T20:39:57Z"
+  },
+  {
+    "title": "Why Anthropic is a bad company",
+    "summary": "",
+    "url": "https://osano.ai/words/anthropic-is-evil",
+    "discussion": "https://news.ycombinator.com/item?id=51107845",
+    "source": "Hacker News",
+    "points": 526,
+    "comments": 213,
+    "date": "2026-12-29T18:35:08Z"
+  },
+  {
+    "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+    "summary": "",
+    "url": "https://github.com/simeronAI/marlin",
+    "discussion": "https://news.ycombinator.com/item?id=51105330",
+    "source": "Hacker News",
+    "points": 383,
+    "comments": 104,
+    "date": "2026-12-29T15:45:09Z"
   }
 ]

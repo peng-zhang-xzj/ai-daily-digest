@@ -1,5 +1,75 @@
 [
   {
+    "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+    "summary": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+    "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+    "date": "Tue, 29 Dec 2026 20:15:00 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+    "summary": "An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100 gigabytes of data. Some suspect Anthropic mathematician Levent Alpöge is behind it. The article Someone may have proved part of the \"grand unified theory of mathemati…",
+    "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+    "date": "Tue, 29 Dec 2026 19:06:07 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Hacker steals code from two of Google's Gemini AI models",
+    "summary": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data. With other AI companies facing similar threa…",
+    "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+    "date": "Tue, 29 Dec 2026 17:35:23 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+    "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+    "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+    "date": "Tue, 29 Dec 2026 16:05:00 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "AI will get cheaper to use, and pricier to build, in 2027",
+    "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+    "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+    "date": "Tue, 29 Dec 2026 15:45:00 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+    "summary": "After a backlash over a hidden testing module called \"Umber Finch,\" Anthropic is deleting the data it collected. The company says the code it quietly added to Claude Desktop to test a fraud prevention measure affected fewer than 10 percent of personal accounts. Anthropic is promising stricter internal reviews as it tr…",
+    "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+    "date": "Tue, 29 Dec 2026 14:02:07 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+    "summary": "OpenAI is telling employees to prioritize revenue over user growth as it targets an IPO in the first half of 2027, according to the Financial Times. President Greg Brockman is urging staff to use computing power more efficiently, while most investors are balking at the company's $1.25 trillion target valuation. Like r…",
+    "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+    "date": "Tue, 29 Dec 2026 11:00:10 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
+    "summary": "Microsoft researchers let AI agents code without a boss. With an approach called SMAT, any agent can recruit a teammate as soon as it spots a gap. Using GPT-6.2 Sol, the flexible teams passed an average of 73 percent of tests, compared with 64 percent for fixed teams, and cost just over 40 percent less. Whether agent…",
+    "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+    "date": "Tue, 29 Dec 2026 10:16:13 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Amazon's Health AI points out potential security flaws in its own code",
+    "summary": "Rein Security says it used plain English to get Amazon's health assistant to describe its code and flag a potential risk to patient data. Amazon says the researchers overstated the danger. The article Amazon's Health AI points out potential security flaws in its own code appeared first on The Decoder .",
+    "url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
+    "date": "Tue, 29 Dec 2026 10:01:39 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
+    "summary": "You can now develop and test iPhone and iPad apps in your browser with Codex Cloud. Interactive previews work on desktop and iPhone with ChatGPT Plus, Pro, and Business, no Xcode setup required. There's no preview for Android or Apple Watch apps, and you'll still need a Mac with Xcode to install your app. The article…",
+    "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+    "date": "Tue, 29 Dec 2026 09:35:14 +0000",
+    "source": "The Decoder"
+  },
+  {
     "title": "AI’s gift to workers in 2027 could be more security holes to patch",
     "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
     "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
@@ -42,34 +112,6 @@
     "source": "The Decoder"
   },
   {
-    "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
-    "summary": "Starting in January 2027, AI agents and autonomous browsers will need Google's permission to access Ad Manager. Google Ads already has similar restrictions, but Google says there's no blanket ban on AI agents. The article Google will ban AI agents from accessing its ad manager platforms starting in January 2027 appear…",
-    "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
-    "date": "Mon, 28 Dec 2026 11:45:23 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
-    "summary": "Today's AI models excel at individual tasks but still struggle to work together. A theoretical model from Google Deepmind researchers suggests that gap could explain why AI hasn't yet upended the economy. For now, human teams have an edge thanks to what the researchers call \"mosaic intelligence.\" But once AI gets good…",
-    "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
-    "date": "Mon, 28 Dec 2026 11:11:06 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
-    "summary": "AI agents are influencing which statistical methods scientists choose, and AI-assisted peer reviews are reinforcing those preferences. An analysis of 1.4 million preprints found that the use of certain research practices on arXiv rose as much as 16-fold in 2026. The increase was especially pronounced in papers that sh…",
-    "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
-    "date": "Mon, 28 Dec 2026 10:24:36 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack",
-    "summary": "Donald Trump has warned that tighter US chip export controls could trigger World War III, according to Axios. He argues the bill would make a Chinese attack on Taiwan inevitable and push Beijing to build its own chip industry. Trump says he won't sign the Export Controls Modernization Act, but he hasn't announced a ve…",
-    "url": "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/",
-    "date": "Mon, 28 Dec 2026 09:00:37 +0000",
-    "source": "The Decoder"
-  },
-  {
     "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
     "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
     "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
@@ -84,13 +126,6 @@
     "source": "TechCrunch AI"
   },
   {
-    "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
-    "summary": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods. The NSA and CISA have already called for a faster shift to quantum-resistant encryption. The articl…",
-    "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
-    "date": "Sun, 27 Dec 2026 18:35:03 +0000",
-    "source": "The Decoder"
-  },
-  {
     "title": "Asia-Pacific ends 2026 on high cyber alert",
     "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
     "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
@@ -98,45 +133,10 @@
     "source": "TechCrunch AI"
   },
   {
-    "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
-    "summary": "In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time. AI models tended to have the edge in originality and wordplay but fell short on brevity and clarity. When Claude, Gemini, and Astra did the judging, though, they often preferred AI-written capti…",
-    "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
-    "date": "Sun, 27 Dec 2026 15:09:44 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
-    "summary": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple \"hey\" at the start of a prompt was enough to trigger the backdoor. Conventional content filt…",
-    "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
-    "date": "Sun, 27 Dec 2026 14:19:17 +0000",
-    "source": "The Decoder"
-  },
-  {
     "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
     "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
     "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
     "date": "Sat, 26 Dec 2026 21:30:32 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-    "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-    "date": "Sat, 26 Dec 2026 18:25:12 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "2026 was the year AI pace-quitting became a thing",
-    "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-    "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-    "date": "Fri, 25 Dec 2026 23:25:29 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-    "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-    "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-    "date": "Thu, 24 Dec 2026 22:32:42 +0000",
     "source": "TechCrunch AI"
   },
   {
