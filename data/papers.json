@@ -8,7 +8,7 @@
       "Yuhan Liu",
       "Pei Fu"
     ],
-    "upvotes": 84,
+    "upvotes": 86,
     "url": "https://huggingface.co/papers/2612.41456",
     "arxiv": "https://arxiv.org/abs/2612.41456",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.41456",
@@ -23,7 +23,7 @@
       "Rui Dai",
       "Kaikui Liu"
     ],
-    "upvotes": 52,
+    "upvotes": 53,
     "url": "https://huggingface.co/papers/2612.34357",
     "arxiv": "https://arxiv.org/abs/2612.34357",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.34357",
@@ -53,7 +53,7 @@
       "Changming Xu",
       "Gagandeep Singh"
     ],
-    "upvotes": 15,
+    "upvotes": 16,
     "url": "https://huggingface.co/papers/2612.39241",
     "arxiv": "https://arxiv.org/abs/2612.39241",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.39241",
@@ -68,7 +68,7 @@
       "Ruijie Zhang",
       "Yibo Feng"
     ],
-    "upvotes": 14,
+    "upvotes": 15,
     "url": "https://huggingface.co/papers/2612.41334",
     "arxiv": "https://arxiv.org/abs/2612.41334",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.41334",
@@ -83,10 +83,25 @@
       "Yue Chen",
       "Hongming Chen"
     ],
-    "upvotes": 12,
+    "upvotes": 13,
     "url": "https://huggingface.co/papers/2612.27098",
     "arxiv": "https://arxiv.org/abs/2612.27098",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.27098",
+    "date": "2026-12-28"
+  },
+  {
+    "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+    "summary": "Basil 1B is a compute-efficient block diffusion language model that matches larger diffusion models and outperforms same-size autoregressive models on reasoning tasks while generating tokens rapidly.",
+    "authors": [
+      "Andrea Miele",
+      "Riccardo Tripodi",
+      "Robin Faro",
+      "Kimon Protopapas"
+    ],
+    "upvotes": 12,
+    "url": "https://huggingface.co/papers/2612.37545",
+    "arxiv": "https://arxiv.org/abs/2612.37545",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.37545",
     "date": "2026-12-28"
   },
   {
@@ -105,21 +120,6 @@
     "date": "2026-12-28"
   },
   {
-    "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
-    "summary": "Basil 1B is a compute-efficient block diffusion language model that matches larger diffusion models and outperforms same-size autoregressive models on reasoning tasks while generating tokens rapidly.",
-    "authors": [
-      "Andrea Miele",
-      "Riccardo Tripodi",
-      "Robin Faro",
-      "Kimon Protopapas"
-    ],
-    "upvotes": 10,
-    "url": "https://huggingface.co/papers/2612.37545",
-    "arxiv": "https://arxiv.org/abs/2612.37545",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.37545",
-    "date": "2026-12-28"
-  },
-  {
     "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
     "summary": "Language models can encode the meaning of traits like animal weight in internal representations that influence seemingly unrelated numerical outputs, with the effect shaped by existing knowledge and architecture.",
     "authors": [
@@ -127,10 +127,25 @@
       "Beomseok Lee",
       "Yong Suk Choi"
     ],
-    "upvotes": 9,
+    "upvotes": 10,
     "url": "https://huggingface.co/papers/2612.40074",
     "arxiv": "https://arxiv.org/abs/2612.40074",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.40074",
+    "date": "2026-12-28"
+  },
+  {
+    "title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences",
+    "summary": "EgoSandbox and EgoDays provide a scalable benchmark for testing whether memory methods in multimodal egocentric assistants can distinguish similar daily routines and recall the correct experiences, revealing that current methods perform poorly.",
+    "authors": [
+      "Juhyun Park",
+      "Hyunjun Jang",
+      "Seungwon Lim",
+      "Sunghwan Kim"
+    ],
+    "upvotes": 6,
+    "url": "https://huggingface.co/papers/2612.32646",
+    "arxiv": "https://arxiv.org/abs/2612.32646",
+    "alphaxiv": "https://www.alphaxiv.org/abs/2612.32646",
     "date": "2026-12-28"
   },
   {
@@ -142,7 +157,7 @@
       "Meng Luo",
       "Bobo Li"
     ],
-    "upvotes": 5,
+    "upvotes": 6,
     "url": "https://huggingface.co/papers/2612.37753",
     "arxiv": "https://arxiv.org/abs/2612.37753",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.37753",
@@ -189,21 +204,6 @@
     "url": "https://huggingface.co/papers/2612.41448",
     "arxiv": "https://arxiv.org/abs/2612.41448",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.41448",
-    "date": "2026-12-28"
-  },
-  {
-    "title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences",
-    "summary": "EgoSandbox and EgoDays provide a scalable benchmark for testing whether memory methods in multimodal egocentric assistants can distinguish similar daily routines and recall the correct experiences, revealing that current methods perform poorly.",
-    "authors": [
-      "Juhyun Park",
-      "Hyunjun Jang",
-      "Seungwon Lim",
-      "Sunghwan Kim"
-    ],
-    "upvotes": 3,
-    "url": "https://huggingface.co/papers/2612.32646",
-    "arxiv": "https://arxiv.org/abs/2612.32646",
-    "alphaxiv": "https://www.alphaxiv.org/abs/2612.32646",
     "date": "2026-12-28"
   },
   {
@@ -258,7 +258,7 @@
       "Li Wan",
       "Yiteng Huang"
     ],
-    "upvotes": 0,
+    "upvotes": 1,
     "url": "https://huggingface.co/papers/2612.38166",
     "arxiv": "https://arxiv.org/abs/2612.38166",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.38166",
@@ -273,7 +273,7 @@
       "Bruno Francesco Nocera",
       "Luca Gioffré"
     ],
-    "upvotes": 0,
+    "upvotes": 1,
     "url": "https://huggingface.co/papers/2612.27322",
     "arxiv": "https://arxiv.org/abs/2612.27322",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.27322",
@@ -287,7 +287,7 @@
       "Danish Mansoor",
       "Auroop Ganguly"
     ],
-    "upvotes": 0,
+    "upvotes": 1,
     "url": "https://huggingface.co/papers/2612.40160",
     "arxiv": "https://arxiv.org/abs/2612.40160",
     "alphaxiv": "https://www.alphaxiv.org/abs/2612.40160",

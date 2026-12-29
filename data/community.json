@@ -5,8 +5,8 @@
     "url": "https://twitter.com/addyosmani/status/2137276318526148657",
     "discussion": "https://news.ycombinator.com/item?id=51080837",
     "source": "Hacker News",
-    "points": 2713,
-    "comments": 726,
+    "points": 2951,
+    "comments": 774,
     "date": "2026-12-28T02:32:15Z"
   },
   {
@@ -15,9 +15,19 @@
     "url": "https://twitter.com/centendwiz/status/2137249654743941211",
     "discussion": "https://news.ycombinator.com/item?id=51086611",
     "source": "Hacker News",
-    "points": 1614,
-    "comments": 496,
+    "points": 1866,
+    "comments": 543,
     "date": "2026-12-28T12:36:17Z"
+  },
+  {
+    "title": "Check if Claude Desktop's hidden device check ran on your computer",
+    "summary": "",
+    "url": "https://github.com/LayoutXML/Umber-Finch-check",
+    "discussion": "https://news.ycombinator.com/item?id=51093851",
+    "source": "Hacker News",
+    "points": 729,
+    "comments": 257,
+    "date": "2026-12-28T20:36:56Z"
   },
   {
     "title": "If using Opus 5.6, check your projects and skills with a different provider",
@@ -35,9 +45,19 @@
     "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
     "discussion": "https://news.ycombinator.com/item?id=51079241",
     "source": "Hacker News",
-    "points": 580,
-    "comments": 416,
+    "points": 596,
+    "comments": 425,
     "date": "2026-12-27T23:05:55Z"
+  },
+  {
+    "title": "Fraude – Anthropic Wall of Shame",
+    "summary": "",
+    "url": "https://edison-land.github.io/fraude/?lang=en",
+    "discussion": "https://news.ycombinator.com/item?id=51093899",
+    "source": "Hacker News",
+    "points": 421,
+    "comments": 87,
+    "date": "2026-12-28T20:39:57Z"
   },
   {
     "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
@@ -45,9 +65,19 @@
     "url": "https://news.ycombinator.com/item?id=51080871",
     "discussion": "https://news.ycombinator.com/item?id=51080871",
     "source": "Hacker News",
-    "points": 333,
-    "comments": 106,
+    "points": 335,
+    "comments": 107,
     "date": "2026-12-28T02:37:09Z"
+  },
+  {
+    "title": "The Mind of a DeepSeek Engineer",
+    "summary": "",
+    "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+    "discussion": "https://news.ycombinator.com/item?id=51093131",
+    "source": "Hacker News",
+    "points": 317,
+    "comments": 176,
+    "date": "2026-12-28T19:51:59Z"
   },
   {
     "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
@@ -56,18 +86,8 @@
     "discussion": "https://news.ycombinator.com/item?id=51062008",
     "source": "Hacker News",
     "points": 278,
-    "comments": 145,
+    "comments": 143,
     "date": "2026-12-26T15:20:23Z"
-  },
-  {
-    "title": "Evil Attractor States in LLMs",
-    "summary": "",
-    "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-    "discussion": "https://news.ycombinator.com/item?id=51054983",
-    "source": "Hacker News",
-    "points": 254,
-    "comments": 172,
-    "date": "2026-12-25T23:17:07Z"
   },
   {
     "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
@@ -75,19 +95,9 @@
     "url": "https://github.com/CyberTofue/Superintelligence-1",
     "discussion": "https://news.ycombinator.com/item?id=51062125",
     "source": "Hacker News",
-    "points": 251,
+    "points": 252,
     "comments": 160,
     "date": "2026-12-26T15:29:30Z"
-  },
-  {
-    "title": "Check if Claude's trojan ran on your device",
-    "summary": "",
-    "url": "https://github.com/LayoutXML/Umber-Finch-check",
-    "discussion": "https://news.ycombinator.com/item?id=51093851",
-    "source": "Hacker News",
-    "points": 245,
-    "comments": 75,
-    "date": "2026-12-28T20:36:56Z"
   },
   {
     "title": "Abandonment of safe medical advice by LLMs under patient resistance",
@@ -95,8 +105,8 @@
     "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
     "discussion": "https://news.ycombinator.com/item?id=51058031",
     "source": "Hacker News",
-    "points": 218,
-    "comments": 232,
+    "points": 219,
+    "comments": 234,
     "date": "2026-12-26T06:21:09Z"
   },
   {
@@ -106,17 +116,7 @@
     "discussion": "https://news.ycombinator.com/item?id=51074534",
     "source": "Hacker News",
     "points": 183,
-    "comments": 216,
+    "comments": 219,
     "date": "2026-12-27T15:01:07Z"
-  },
-  {
-    "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
-    "summary": "",
-    "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
-    "discussion": "https://news.ycombinator.com/item?id=51080089",
-    "source": "Hacker News",
-    "points": 157,
-    "comments": 9,
-    "date": "2026-12-28T01:04:18Z"
   }
 ]
