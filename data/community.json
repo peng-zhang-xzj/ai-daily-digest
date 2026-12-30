@@ -5,8 +5,8 @@
     "url": "https://twitter.com/addyosmani/status/2137276318526148657",
     "discussion": "https://news.ycombinator.com/item?id=51080837",
     "source": "Hacker News",
-    "points": 3062,
-    "comments": 807,
+    "points": 3067,
+    "comments": 808,
     "date": "2026-12-28T02:32:15Z"
   },
   {
@@ -15,8 +15,8 @@
     "url": "https://twitter.com/centendwiz/status/2137249654743941211",
     "discussion": "https://news.ycombinator.com/item?id=51086611",
     "source": "Hacker News",
-    "points": 2039,
-    "comments": 588,
+    "points": 2044,
+    "comments": 591,
     "date": "2026-12-28T12:36:17Z"
   },
   {
@@ -25,8 +25,8 @@
     "url": "https://github.com/LayoutXML/Umber-Finch-check",
     "discussion": "https://news.ycombinator.com/item?id=51093851",
     "source": "Hacker News",
-    "points": 1125,
-    "comments": 382,
+    "points": 1127,
+    "comments": 383,
     "date": "2026-12-28T20:36:56Z"
   },
   {
@@ -35,19 +35,9 @@
     "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
     "discussion": "https://news.ycombinator.com/item?id=51097445",
     "source": "Hacker News",
-    "points": 1082,
-    "comments": 754,
+    "points": 1088,
+    "comments": 757,
     "date": "2026-12-29T01:18:53Z"
-  },
-  {
-    "title": "The Mind of a DeepSeek Engineer",
-    "summary": "",
-    "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-    "discussion": "https://news.ycombinator.com/item?id=51093131",
-    "source": "Hacker News",
-    "points": 863,
-    "comments": 411,
-    "date": "2026-12-28T19:51:59Z"
   },
   {
     "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
@@ -55,9 +45,19 @@
     "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
     "discussion": "https://news.ycombinator.com/item?id=51104148",
     "source": "Hacker News",
-    "points": 862,
-    "comments": 384,
+    "points": 896,
+    "comments": 397,
     "date": "2026-12-29T14:26:54Z"
+  },
+  {
+    "title": "The Mind of a DeepSeek Engineer",
+    "summary": "",
+    "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+    "discussion": "https://news.ycombinator.com/item?id=51093131",
+    "source": "Hacker News",
+    "points": 871,
+    "comments": 414,
+    "date": "2026-12-28T19:51:59Z"
   },
   {
     "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
@@ -65,8 +65,8 @@
     "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
     "discussion": "https://news.ycombinator.com/item?id=51102198",
     "source": "Hacker News",
-    "points": 678,
-    "comments": 378,
+    "points": 692,
+    "comments": 390,
     "date": "2026-12-29T11:37:46Z"
   },
   {
@@ -75,8 +75,8 @@
     "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
     "discussion": "https://news.ycombinator.com/item?id=51079241",
     "source": "Hacker News",
-    "points": 628,
-    "comments": 444,
+    "points": 629,
+    "comments": 445,
     "date": "2026-12-27T23:05:55Z"
   },
   {
@@ -85,9 +85,19 @@
     "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
     "discussion": "https://news.ycombinator.com/item?id=51101985",
     "source": "Hacker News",
-    "points": 617,
-    "comments": 238,
+    "points": 625,
+    "comments": 244,
     "date": "2026-12-29T11:12:53Z"
+  },
+  {
+    "title": "Why Anthropic is a bad company",
+    "summary": "",
+    "url": "https://osano.ai/words/anthropic-is-evil",
+    "discussion": "https://news.ycombinator.com/item?id=51107845",
+    "source": "Hacker News",
+    "points": 618,
+    "comments": 271,
+    "date": "2026-12-29T18:35:08Z"
   },
   {
     "title": "Fraude – Anthropic Wall of Shame",
@@ -96,18 +106,8 @@
     "discussion": "https://news.ycombinator.com/item?id=51093899",
     "source": "Hacker News",
     "points": 527,
-    "comments": 109,
+    "comments": 115,
     "date": "2026-12-28T20:39:57Z"
-  },
-  {
-    "title": "Why Anthropic is a bad company",
-    "summary": "",
-    "url": "https://osano.ai/words/anthropic-is-evil",
-    "discussion": "https://news.ycombinator.com/item?id=51107845",
-    "source": "Hacker News",
-    "points": 526,
-    "comments": 213,
-    "date": "2026-12-29T18:35:08Z"
   },
   {
     "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
@@ -115,8 +115,8 @@
     "url": "https://github.com/simeronAI/marlin",
     "discussion": "https://news.ycombinator.com/item?id=51105330",
     "source": "Hacker News",
-    "points": 383,
-    "comments": 104,
+    "points": 441,
+    "comments": 115,
     "date": "2026-12-29T15:45:09Z"
   }
 ]
