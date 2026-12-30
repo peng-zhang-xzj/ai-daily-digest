@@ -5,8 +5,8 @@
     "url": "https://twitter.com/addyosmani/status/2137276318526148657",
     "discussion": "https://news.ycombinator.com/item?id=51080837",
     "source": "Hacker News",
-    "points": 3067,
-    "comments": 808,
+    "points": 3084,
+    "comments": 812,
     "date": "2026-12-28T02:32:15Z"
   },
   {
@@ -15,9 +15,19 @@
     "url": "https://twitter.com/centendwiz/status/2137249654743941211",
     "discussion": "https://news.ycombinator.com/item?id=51086611",
     "source": "Hacker News",
-    "points": 2044,
-    "comments": 591,
+    "points": 2066,
+    "comments": 594,
     "date": "2026-12-28T12:36:17Z"
+  },
+  {
+    "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+    "summary": "",
+    "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+    "discussion": "https://news.ycombinator.com/item?id=51114459",
+    "source": "Hacker News",
+    "points": 1339,
+    "comments": 563,
+    "date": "2026-12-30T04:39:27Z"
   },
   {
     "title": "Check if Claude Desktop's hidden device check ran on your computer",
@@ -25,8 +35,8 @@
     "url": "https://github.com/LayoutXML/Umber-Finch-check",
     "discussion": "https://news.ycombinator.com/item?id=51093851",
     "source": "Hacker News",
-    "points": 1127,
-    "comments": 383,
+    "points": 1149,
+    "comments": 394,
     "date": "2026-12-28T20:36:56Z"
   },
   {
@@ -35,8 +45,8 @@
     "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
     "discussion": "https://news.ycombinator.com/item?id=51097445",
     "source": "Hacker News",
-    "points": 1088,
-    "comments": 757,
+    "points": 1118,
+    "comments": 780,
     "date": "2026-12-29T01:18:53Z"
   },
   {
@@ -45,8 +55,8 @@
     "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
     "discussion": "https://news.ycombinator.com/item?id=51104148",
     "source": "Hacker News",
-    "points": 896,
-    "comments": 397,
+    "points": 1013,
+    "comments": 442,
     "date": "2026-12-29T14:26:54Z"
   },
   {
@@ -55,39 +65,9 @@
     "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
     "discussion": "https://news.ycombinator.com/item?id=51093131",
     "source": "Hacker News",
-    "points": 871,
-    "comments": 414,
+    "points": 899,
+    "comments": 429,
     "date": "2026-12-28T19:51:59Z"
-  },
-  {
-    "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-    "summary": "",
-    "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-    "discussion": "https://news.ycombinator.com/item?id=51102198",
-    "source": "Hacker News",
-    "points": 692,
-    "comments": 390,
-    "date": "2026-12-29T11:37:46Z"
-  },
-  {
-    "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-    "summary": "",
-    "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
-    "discussion": "https://news.ycombinator.com/item?id=51079241",
-    "source": "Hacker News",
-    "points": 629,
-    "comments": 445,
-    "date": "2026-12-27T23:05:55Z"
-  },
-  {
-    "title": "Anthropic removes Claude feature that silently scanned your devices",
-    "summary": "",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-    "discussion": "https://news.ycombinator.com/item?id=51101985",
-    "source": "Hacker News",
-    "points": 625,
-    "comments": 244,
-    "date": "2026-12-29T11:12:53Z"
   },
   {
     "title": "Why Anthropic is a bad company",
@@ -95,19 +75,39 @@
     "url": "https://osano.ai/words/anthropic-is-evil",
     "discussion": "https://news.ycombinator.com/item?id=51107845",
     "source": "Hacker News",
-    "points": 618,
-    "comments": 271,
+    "points": 771,
+    "comments": 361,
     "date": "2026-12-29T18:35:08Z"
   },
   {
-    "title": "Fraude – Anthropic Wall of Shame",
+    "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
     "summary": "",
-    "url": "https://edison-land.github.io/fraude/?lang=en",
-    "discussion": "https://news.ycombinator.com/item?id=51093899",
+    "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+    "discussion": "https://news.ycombinator.com/item?id=51102198",
     "source": "Hacker News",
-    "points": 527,
-    "comments": 115,
-    "date": "2026-12-28T20:39:57Z"
+    "points": 719,
+    "comments": 423,
+    "date": "2026-12-29T11:37:46Z"
+  },
+  {
+    "title": "Anthropic removes Claude feature that silently scanned your devices",
+    "summary": "",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "discussion": "https://news.ycombinator.com/item?id=51101985",
+    "source": "Hacker News",
+    "points": 661,
+    "comments": 265,
+    "date": "2026-12-29T11:12:53Z"
+  },
+  {
+    "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+    "summary": "",
+    "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+    "discussion": "https://news.ycombinator.com/item?id=51079241",
+    "source": "Hacker News",
+    "points": 632,
+    "comments": 449,
+    "date": "2026-12-27T23:05:55Z"
   },
   {
     "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
@@ -115,8 +115,8 @@
     "url": "https://github.com/simeronAI/marlin",
     "discussion": "https://news.ycombinator.com/item?id=51105330",
     "source": "Hacker News",
-    "points": 441,
-    "comments": 115,
+    "points": 593,
+    "comments": 153,
     "date": "2026-12-29T15:45:09Z"
   }
 ]

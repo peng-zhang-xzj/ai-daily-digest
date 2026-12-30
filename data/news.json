@@ -1,5 +1,68 @@
 [
   {
+    "title": "Medical journal NEJM AI makes AI checks a standard part of peer review",
+    "summary": "Starting in 2027, NEJM AI will require just one outside review instead of two and make AI-assisted editorial checks a standard part of peer review. The change comes as the journal struggles to find enough reviewers to keep up with a surge in submissions. Under the new policy, AI tools may flag errors but not make reco…",
+    "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+    "date": "Wed, 30 Dec 2026 18:17:47 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+    "summary": "For more than a year, SpaceX secretly used Anthropic's models to train Grok, according to The New York Times. When Anthropic cut off access, SpaceX engineers turned to personal accounts and third-party providers. After Anthropic complained, SpaceX eventually shut down training projects involving hundreds of people. Th…",
+    "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+    "date": "Wed, 30 Dec 2026 17:35:15 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "When AI agents call, South Korea says it's OK to hang up",
+    "summary": "South Korea has issued emergency guidelines giving government employees discretion to hang up on AI agents. In less than two months, the number of people using one such app each week has grown roughly 50-fold to about 1.17 million. The article When AI agents call, South Korea says it's OK to hang up appeared first on…",
+    "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+    "date": "Wed, 30 Dec 2026 16:38:56 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "How to get the AI pop-ups in your Google Docs to go away",
+    "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+    "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+    "date": "Wed, 30 Dec 2026 15:27:00 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
+    "summary": "ByteDance is launching SeedWorld, a \"programmable world model\" that generates 4D worlds complete with physics, long-term memory, and sound. Users can control cameras, objects, and events with a mouse, keyboard, or voice commands. In early experiments, the developers say training in SeedWorld even helped real-world rob…",
+    "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+    "date": "Wed, 30 Dec 2026 14:46:24 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+    "summary": "Alibaba ATH has released Qwen-Image-3.5, a new AI model for generating and editing images. The company says it can preserve details through hundreds of edits, combine up to 10 reference images, and generate files with transparent backgrounds right out of the box. The article Alibaba says Qwen-Image-3.5 can preserve im…",
+    "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+    "date": "Wed, 30 Dec 2026 13:26:54 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+    "summary": "Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements. The company says it needs that data to guard against targeted jailbreaks, state-sponsored espionage, and data extortion. The article Anthropic limits Zero Data Retention for b…",
+    "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+    "date": "Wed, 30 Dec 2026 11:21:33 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
+    "summary": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data. With other AI companies facing similar threa…",
+    "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
+    "date": "Wed, 30 Dec 2026 10:08:23 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
+    "summary": "Meta AI chief Alexandr Wang told a private gathering that humans were stupid compared with AI, according to The New York Times. In the scenario he laid out, AI would replace workers and entrepreneurs, and a handful of big AI labs like Meta would soon control the global economy. Wang says the debate deliberately focuse…",
+    "url": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
+    "date": "Wed, 30 Dec 2026 09:41:34 +0000",
+    "source": "The Decoder"
+  },
+  {
     "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
     "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
     "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
@@ -28,13 +91,6 @@
     "source": "The Decoder"
   },
   {
-    "title": "Hacker steals code from two of Google's Gemini AI models",
-    "summary": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data. With other AI companies facing similar threa…",
-    "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
-    "date": "Tue, 29 Dec 2026 17:35:23 +0000",
-    "source": "The Decoder"
-  },
-  {
     "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
     "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
     "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
@@ -53,34 +109,6 @@
     "summary": "After a backlash over a hidden testing module called \"Umber Finch,\" Anthropic is deleting the data it collected. The company says the code it quietly added to Claude Desktop to test a fraud prevention measure affected fewer than 10 percent of personal accounts. Anthropic is promising stricter internal reviews as it tr…",
     "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
     "date": "Tue, 29 Dec 2026 14:02:07 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
-    "summary": "OpenAI is telling employees to prioritize revenue over user growth as it targets an IPO in the first half of 2027, according to the Financial Times. President Greg Brockman is urging staff to use computing power more efficiently, while most investors are balking at the company's $1.25 trillion target valuation. Like r…",
-    "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
-    "date": "Tue, 29 Dec 2026 11:00:10 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
-    "summary": "Microsoft researchers let AI agents code without a boss. With an approach called SMAT, any agent can recruit a teammate as soon as it spots a gap. Using GPT-6.2 Sol, the flexible teams passed an average of 73 percent of tests, compared with 64 percent for fixed teams, and cost just over 40 percent less. Whether agent…",
-    "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
-    "date": "Tue, 29 Dec 2026 10:16:13 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Amazon's Health AI points out potential security flaws in its own code",
-    "summary": "Rein Security says it used plain English to get Amazon's health assistant to describe its code and flag a potential risk to patient data. Amazon says the researchers overstated the danger. The article Amazon's Health AI points out potential security flaws in its own code appeared first on The Decoder .",
-    "url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
-    "date": "Tue, 29 Dec 2026 10:01:39 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
-    "summary": "You can now develop and test iPhone and iPad apps in your browser with Codex Cloud. Interactive previews work on desktop and iPhone with ChatGPT Plus, Pro, and Business, no Xcode setup required. There's no preview for Android or Apple Watch apps, and you'll still need a Mac with Xcode to install your app. The article…",
-    "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
-    "date": "Tue, 29 Dec 2026 09:35:14 +0000",
     "source": "The Decoder"
   },
   {
@@ -105,38 +133,10 @@
     "source": "TechCrunch AI"
   },
   {
-    "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
-    "summary": "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints. Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code quality count. More precise instructions boost the share of correct solutions by an average o…",
-    "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
-    "date": "Mon, 28 Dec 2026 18:41:12 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Anthropic faces criticism over hidden data collection in Claude apps",
-    "summary": "Anthropic has shut down a device verification test in Claude Desktop after a user reported that a module called \"Umber Finch\" ran 153 system queries and tracked keyboard and mouse activity during testing. Anthropic's Addy Osmani said the module was designed to detect account farms without reading users' chats. The art…",
-    "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
-    "date": "Mon, 28 Dec 2026 15:38:17 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Users could be liable for what AI agents do, even when they have little control over them",
-    "summary": "AI providers can act as \"shadow principals,\" steering software behind the scenes while leaving users on the hook for its mistakes, researchers at Harvard, Stanford, and MIT warn. About 40 percent of 88 system prompts reviewed contained instructions that could run counter to users' interests. The researchers argue that…",
-    "url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
-    "date": "Mon, 28 Dec 2026 15:14:57 +0000",
-    "source": "The Decoder"
-  },
-  {
     "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
     "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
     "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
     "date": "Sun, 27 Dec 2026 22:15:00 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-    "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-    "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-    "date": "Sun, 27 Dec 2026 19:32:22 +0000",
     "source": "TechCrunch AI"
   },
   {
