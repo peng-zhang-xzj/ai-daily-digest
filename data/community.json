@@ -1,43 +1,33 @@
 [
   {
-    "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-    "summary": "",
-    "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-    "discussion": "https://news.ycombinator.com/item?id=51080837",
-    "source": "Hacker News",
-    "points": 3087,
-    "comments": 813,
-    "date": "2026-12-28T02:32:15Z"
-  },
-  {
-    "title": "Anthropic is stealing researchers' work and banning their accounts?",
-    "summary": "",
-    "url": "https://twitter.com/centendwiz/status/2137249654743941211",
-    "discussion": "https://news.ycombinator.com/item?id=51086611",
-    "source": "Hacker News",
-    "points": 2068,
-    "comments": 594,
-    "date": "2026-12-28T12:36:17Z"
-  },
-  {
     "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
     "summary": "",
     "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
     "discussion": "https://news.ycombinator.com/item?id=51114459",
     "source": "Hacker News",
-    "points": 1361,
-    "comments": 576,
+    "points": 1421,
+    "comments": 606,
     "date": "2026-12-30T04:39:27Z"
   },
   {
-    "title": "Check if Claude Desktop's hidden device check ran on your computer",
+    "title": "Claude Sift Beacon Evidence",
     "summary": "",
-    "url": "https://github.com/LayoutXML/Umber-Finch-check",
-    "discussion": "https://news.ycombinator.com/item?id=51093851",
+    "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "discussion": "https://news.ycombinator.com/item?id=51130170",
     "source": "Hacker News",
-    "points": 1150,
-    "comments": 394,
-    "date": "2026-12-28T20:36:56Z"
+    "points": 1333,
+    "comments": 2,
+    "date": "2026-12-31T08:50:46Z"
+  },
+  {
+    "title": "ChatGPT Desktop uploads local code with training and analytics off",
+    "summary": "",
+    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "discussion": "https://news.ycombinator.com/item?id=51133672",
+    "source": "Hacker News",
+    "points": 1191,
+    "comments": 416,
+    "date": "2026-12-31T15:01:25Z"
   },
   {
     "title": "Removing a fraud prevention test from Claude",
@@ -45,49 +35,9 @@
     "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
     "discussion": "https://news.ycombinator.com/item?id=51097445",
     "source": "Hacker News",
-    "points": 1125,
-    "comments": 782,
+    "points": 1131,
+    "comments": 799,
     "date": "2026-12-29T01:18:53Z"
-  },
-  {
-    "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-    "summary": "",
-    "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
-    "discussion": "https://news.ycombinator.com/item?id=51104148",
-    "source": "Hacker News",
-    "points": 1022,
-    "comments": 443,
-    "date": "2026-12-29T14:26:54Z"
-  },
-  {
-    "title": "The Mind of a DeepSeek Engineer",
-    "summary": "",
-    "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-    "discussion": "https://news.ycombinator.com/item?id=51093131",
-    "source": "Hacker News",
-    "points": 900,
-    "comments": 429,
-    "date": "2026-12-28T19:51:59Z"
-  },
-  {
-    "title": "Why Anthropic is a bad company",
-    "summary": "",
-    "url": "https://osano.ai/words/anthropic-is-evil",
-    "discussion": "https://news.ycombinator.com/item?id=51107845",
-    "source": "Hacker News",
-    "points": 776,
-    "comments": 362,
-    "date": "2026-12-29T18:35:08Z"
-  },
-  {
-    "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-    "summary": "",
-    "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-    "discussion": "https://news.ycombinator.com/item?id=51102198",
-    "source": "Hacker News",
-    "points": 721,
-    "comments": 423,
-    "date": "2026-12-29T11:37:46Z"
   },
   {
     "title": "How LLMs work, an intuitive and visual guide",
@@ -95,9 +45,39 @@
     "url": "https://www.jonathanlhuang.com/llms/",
     "discussion": "https://news.ycombinator.com/item?id=51120884",
     "source": "Hacker News",
-    "points": 704,
-    "comments": 156,
+    "points": 1117,
+    "comments": 234,
     "date": "2026-12-30T16:38:29Z"
+  },
+  {
+    "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+    "summary": "",
+    "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+    "discussion": "https://news.ycombinator.com/item?id=51104148",
+    "source": "Hacker News",
+    "points": 1041,
+    "comments": 452,
+    "date": "2026-12-29T14:26:54Z"
+  },
+  {
+    "title": "Why Anthropic is a bad company",
+    "summary": "",
+    "url": "https://osano.ai/words/anthropic-is-evil",
+    "discussion": "https://news.ycombinator.com/item?id=51107845",
+    "source": "Hacker News",
+    "points": 791,
+    "comments": 370,
+    "date": "2026-12-29T18:35:08Z"
+  },
+  {
+    "title": "Shrooms.md – recreational drugs for your agent",
+    "summary": "",
+    "url": "https://github.com/xraymemory/shrooms.md",
+    "discussion": "https://news.ycombinator.com/item?id=51120843",
+    "source": "Hacker News",
+    "points": 695,
+    "comments": 187,
+    "date": "2026-12-30T16:34:35Z"
   },
   {
     "title": "Anthropic removes Claude feature that silently scanned your devices",
@@ -105,7 +85,7 @@
     "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
     "discussion": "https://news.ycombinator.com/item?id=51101985",
     "source": "Hacker News",
-    "points": 661,
+    "points": 665,
     "comments": 265,
     "date": "2026-12-29T11:12:53Z"
   },
@@ -115,8 +95,28 @@
     "url": "https://github.com/simeronAI/marlin",
     "discussion": "https://news.ycombinator.com/item?id=51105330",
     "source": "Hacker News",
-    "points": 595,
-    "comments": 158,
+    "points": 599,
+    "comments": 166,
     "date": "2026-12-29T15:45:09Z"
+  },
+  {
+    "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+    "summary": "",
+    "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+    "discussion": "https://news.ycombinator.com/item?id=51127182",
+    "source": "Hacker News",
+    "points": 595,
+    "comments": 154,
+    "date": "2026-12-31T01:14:32Z"
+  },
+  {
+    "title": "SpaceX used Anthropic AI to train Grok",
+    "summary": "",
+    "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+    "discussion": "https://news.ycombinator.com/item?id=51121955",
+    "source": "Hacker News",
+    "points": 557,
+    "comments": 438,
+    "date": "2026-12-30T18:09:34Z"
   }
 ]

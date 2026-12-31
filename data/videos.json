@@ -1,5 +1,12 @@
 [
   {
+    "title": "What Anthropic Just Slipped Onto Your Computer",
+    "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers Sources: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude https://github.com/LiteLoaderCC/LiteloaderCC/blob/mai…",
+    "url": "https://www.youtube.com/watch?v=wcggb08BiX4",
+    "source": "Two Minute Papers",
+    "date": "2026-12-31T10:15:08+00:00"
+  },
+  {
     "title": "What Anthropic Hid Inside Claude Desktop",
     "summary": "Try Hark Pro with my link https://hark.link/mattberman Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https…",
     "url": "https://www.youtube.com/watch?v=X0w_iz7OM_o",
@@ -33,19 +40,5 @@
     "url": "https://www.youtube.com/watch?v=l_d4oNpXy7I",
     "source": "sentdex",
     "date": "2026-12-19T20:26:46+00:00"
-  },
-  {
-    "title": "Astra-6.3, Model 7, and Hyper-Acceleration",
-    "summary": "Anthropic’s internal Model 7, 6.3 Astra and the amazing things you can now do with it, the privacy bonfire, the AECI explosion, BounceBench, two beefy reports read in full, plus a dozen other essays, system cards, articles and interviews d…",
-    "url": "https://www.youtube.com/watch?v=7GZkLqD6qJg",
-    "source": "AI Explained",
-    "date": "2026-12-17T18:39:07+00:00"
-  },
-  {
-    "title": "What a month in AI!",
-    "summary": "The latest in AI. Neural Networks from Scratch book: https://nnfs.io https://hkinsley.com/reflections/a-month-of-ai 0:00 GPT-6.2 Astra & Sol 0:45 Gemini 4 Neon, third-party harnesses & account bans 4:56 Open-weight releases: Qwen4, Hy4 Fla…",
-    "url": "https://www.youtube.com/watch?v=jkMAv5hM0JA",
-    "source": "sentdex",
-    "date": "2026-12-17T16:44:07+00:00"
   }
 ]

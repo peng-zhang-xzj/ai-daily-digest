@@ -1,5 +1,54 @@
 [
   {
+    "title": "AI is coming up with math that even experts find strange",
+    "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+    "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+    "date": "Thu, 31 Dec 2026 19:27:58 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+    "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+    "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+    "date": "Thu, 31 Dec 2026 18:30:00 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Frontier Radar #6: Thinking in the age of its technological reproducibility",
+    "summary": "Anthropic mathematician Levent Alpöge proved the Riemann hypothesis with Claude, yet he describes the achievement as \"a loss of a principal guiding light.\" After art and code, mathematical proofs are now just a prompt away. Frontier Radar #6 explores why this breakthrough is triggering a crisis of purpose and who will…",
+    "url": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
+    "date": "Thu, 31 Dec 2026 13:59:56 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Claude made a biology problem more complicated than it needed to be, critics say",
+    "summary": "Experts are questioning another \"Claude Conjecture,\" an AI-generated hypothesis from a $100 million research funding program. They say Claude ignored biological and spatial constraints and drew on a series of questionable analogies to build a highly speculative case. The criticism raises broader questions about the us…",
+    "url": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
+    "date": "Thu, 31 Dec 2026 13:31:12 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
+    "summary": "Replacing \"Claude\" with \"Chrome\" in one post flipped AI detector Pangram's verdict from 100 percent AI to 100 percent human. CEO Max Spero says improvements are in the works, but Pangram remains a black box even to its own team. The article Changing one word flips AI detector Pangram's verdict from 100 percent AI to f…",
+    "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+    "date": "Thu, 31 Dec 2026 12:33:29 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
+    "summary": "Unlike Google, Anthropic kept hackers out this week, but CEO Dario Amodei says luck can play a big role. The company has moved some of its best developers into security roles and will make security its \"top priority\" next year. Amodei says there's no point in democracies maintaining a lead in AI if they can't protect…",
+    "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+    "date": "Thu, 31 Dec 2026 11:07:55 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Washington's latest encryption warning names the algorithms companies should replace first",
+    "summary": "Five US agencies, including the NSA, CISA, and NIST, have named the cryptographic algorithms companies should replace first as they move to post-quantum cryptography. Alongside particularly vulnerable algorithms like DSA, the agencies want companies to phase out P-256 and Ed25519 quickly. Mathematical research by Anth…",
+    "url": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/",
+    "date": "Thu, 31 Dec 2026 09:55:57 +0000",
+    "source": "The Decoder"
+  },
+  {
     "title": "Medical journal NEJM AI makes AI checks a standard part of peer review",
     "summary": "Starting in 2027, NEJM AI will require just one outside review instead of two and make AI-assisted editorial checks a standard part of peer review. The change comes as the journal struggles to find enough reviewers to keep up with a surge in submissions. Under the new policy, AI tools may flag errors but not make reco…",
     "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
@@ -42,27 +91,6 @@
     "source": "The Decoder"
   },
   {
-    "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
-    "summary": "Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements. The company says it needs that data to guard against targeted jailbreaks, state-sponsored espionage, and data extortion. The article Anthropic limits Zero Data Retention for b…",
-    "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
-    "date": "Wed, 30 Dec 2026 11:21:33 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
-    "summary": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data. With other AI companies facing similar threa…",
-    "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
-    "date": "Wed, 30 Dec 2026 10:08:23 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
-    "summary": "Meta AI chief Alexandr Wang told a private gathering that humans were stupid compared with AI, according to The New York Times. In the scenario he laid out, AI would replace workers and entrepreneurs, and a handful of big AI labs like Meta would soon control the global economy. Wang says the debate deliberately focuse…",
-    "url": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
-    "date": "Wed, 30 Dec 2026 09:41:34 +0000",
-    "source": "The Decoder"
-  },
-  {
     "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
     "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
     "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
@@ -84,13 +112,6 @@
     "source": "TechCrunch AI"
   },
   {
-    "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
-    "summary": "An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100 gigabytes of data. Some suspect Anthropic mathematician Levent Alpöge is behind it. The article Someone may have proved part of the \"grand unified theory of mathemati…",
-    "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
-    "date": "Tue, 29 Dec 2026 19:06:07 +0000",
-    "source": "The Decoder"
-  },
-  {
     "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
     "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
     "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
@@ -105,13 +126,6 @@
     "source": "TechCrunch AI"
   },
   {
-    "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
-    "summary": "After a backlash over a hidden testing module called \"Umber Finch,\" Anthropic is deleting the data it collected. The company says the code it quietly added to Claude Desktop to test a fraud prevention measure affected fewer than 10 percent of personal accounts. Anthropic is promising stricter internal reviews as it tr…",
-    "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
-    "date": "Tue, 29 Dec 2026 14:02:07 +0000",
-    "source": "The Decoder"
-  },
-  {
     "title": "AI’s gift to workers in 2027 could be more security holes to patch",
     "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
     "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
@@ -123,20 +137,6 @@
     "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
     "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
     "date": "Mon, 28 Dec 2026 21:27:00 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-    "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
-    "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-    "date": "Mon, 28 Dec 2026 20:33:01 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-    "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-    "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-    "date": "Sun, 27 Dec 2026 22:15:00 +0000",
     "source": "TechCrunch AI"
   },
   {
