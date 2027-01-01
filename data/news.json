@@ -1,5 +1,47 @@
 [
   {
+    "title": "How to regain control of your feed if you’re sticking with social media",
+    "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+    "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+    "date": "Fri, 01 Jan 2027 18:00:00 +0000",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
+    "summary": "Dozens of cyberattacks hit businesses and government agencies over the holidays, forcing French authorities to shut down public services and prompting emergency declarations in several US states. Microsoft's research shows how a single attacker can put AI agents to work for days for as little as $30. In most cases, kn…",
+    "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
+    "date": "Fri, 01 Jan 2027 17:12:50 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+    "summary": "Grok 5 is launching as the new flagship AI model for coding, engineering, and knowledge work on SpaceX's platform. Independent tests show big gains over its predecessor, but OpenAI and Anthropic are still ahead. The article SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic appeared first on…",
+    "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+    "date": "Fri, 01 Jan 2027 16:01:51 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
+    "summary": "The US startup says its 2.66-trillion-parameter model beat every open model it tested. CEO Igor Babuschkin, who co-founded xAI, sees faster, cheaper training as the key to competing with AI labs that keep their models closed. The article Four people, a few weeks, and under $8 million in hardware: River-1 marks River A…",
+    "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+    "date": "Fri, 01 Jan 2027 14:58:32 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+    "summary": "OpenAI's desktop app for ChatGPT and Codex sent local code changes and project files to an analytics server even when users explicitly turned off analytics. Each chat turn triggered an upload of roughly a megabyte of unredacted content in plain text. OpenAI has since disabled the feature, but after mocking Anthropic,…",
+    "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+    "date": "Fri, 01 Jan 2027 09:01:47 +0000",
+    "source": "The Decoder"
+  },
+  {
+    "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+    "summary": "The leak, the second Anthropic has disclosed for Claude, dates back to summer 2024 and involved page URLs and the titles of chats, projects, and artifacts. Entire prompts or search terms may have been among the data Anthropic accidentally shared with Sift. The article Anthropic discloses a second Claude data leak invo…",
+    "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+    "date": "Fri, 01 Jan 2027 08:01:11 +0000",
+    "source": "The Decoder"
+  },
+  {
     "title": "AI is coming up with math that even experts find strange",
     "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
     "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
@@ -49,46 +91,11 @@
     "source": "The Decoder"
   },
   {
-    "title": "Medical journal NEJM AI makes AI checks a standard part of peer review",
-    "summary": "Starting in 2027, NEJM AI will require just one outside review instead of two and make AI-assisted editorial checks a standard part of peer review. The change comes as the journal struggles to find enough reviewers to keep up with a surge in submissions. Under the new policy, AI tools may flag errors but not make reco…",
-    "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
-    "date": "Wed, 30 Dec 2026 18:17:47 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
-    "summary": "For more than a year, SpaceX secretly used Anthropic's models to train Grok, according to The New York Times. When Anthropic cut off access, SpaceX engineers turned to personal accounts and third-party providers. After Anthropic complained, SpaceX eventually shut down training projects involving hundreds of people. Th…",
-    "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
-    "date": "Wed, 30 Dec 2026 17:35:15 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "When AI agents call, South Korea says it's OK to hang up",
-    "summary": "South Korea has issued emergency guidelines giving government employees discretion to hang up on AI agents. In less than two months, the number of people using one such app each week has grown roughly 50-fold to about 1.17 million. The article When AI agents call, South Korea says it's OK to hang up appeared first on…",
-    "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
-    "date": "Wed, 30 Dec 2026 16:38:56 +0000",
-    "source": "The Decoder"
-  },
-  {
     "title": "How to get the AI pop-ups in your Google Docs to go away",
     "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
     "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
     "date": "Wed, 30 Dec 2026 15:27:00 +0000",
     "source": "TechCrunch AI"
-  },
-  {
-    "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
-    "summary": "ByteDance is launching SeedWorld, a \"programmable world model\" that generates 4D worlds complete with physics, long-term memory, and sound. Users can control cameras, objects, and events with a mouse, keyboard, or voice commands. In early experiments, the developers say training in SeedWorld even helped real-world rob…",
-    "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
-    "date": "Wed, 30 Dec 2026 14:46:24 +0000",
-    "source": "The Decoder"
-  },
-  {
-    "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
-    "summary": "Alibaba ATH has released Qwen-Image-3.5, a new AI model for generating and editing images. The company says it can preserve details through hundreds of edits, combine up to 10 reference images, and generate files with transparent backgrounds right out of the box. The article Alibaba says Qwen-Image-3.5 can preserve im…",
-    "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
-    "date": "Wed, 30 Dec 2026 13:26:54 +0000",
-    "source": "The Decoder"
   },
   {
     "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
@@ -130,13 +137,6 @@
     "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
     "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
     "date": "Mon, 28 Dec 2026 22:30:28 +0000",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "Can a word-guessing game keep AI under control?",
-    "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-    "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-    "date": "Mon, 28 Dec 2026 21:27:00 +0000",
     "source": "TechCrunch AI"
   },
   {

@@ -1,12 +1,22 @@
 [
   {
+    "title": "ChatGPT Desktop uploads local code with training and analytics off",
+    "summary": "",
+    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "discussion": "https://news.ycombinator.com/item?id=51133672",
+    "source": "Hacker News",
+    "points": 1470,
+    "comments": 737,
+    "date": "2026-12-31T15:01:25Z"
+  },
+  {
     "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
     "summary": "",
     "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
     "discussion": "https://news.ycombinator.com/item?id=51114459",
     "source": "Hacker News",
-    "points": 1426,
-    "comments": 606,
+    "points": 1430,
+    "comments": 607,
     "date": "2026-12-30T04:39:27Z"
   },
   {
@@ -15,29 +25,9 @@
     "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
     "discussion": "https://news.ycombinator.com/item?id=51130170",
     "source": "Hacker News",
-    "points": 1342,
+    "points": 1363,
     "comments": 2,
     "date": "2026-12-31T08:50:46Z"
-  },
-  {
-    "title": "ChatGPT Desktop uploads local code with training and analytics off",
-    "summary": "",
-    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-    "discussion": "https://news.ycombinator.com/item?id=51133672",
-    "source": "Hacker News",
-    "points": 1301,
-    "comments": 463,
-    "date": "2026-12-31T15:01:25Z"
-  },
-  {
-    "title": "Removing a fraud prevention test from Claude",
-    "summary": "",
-    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-    "discussion": "https://news.ycombinator.com/item?id=51097445",
-    "source": "Hacker News",
-    "points": 1131,
-    "comments": 799,
-    "date": "2026-12-29T01:18:53Z"
   },
   {
     "title": "How LLMs work, an intuitive and visual guide",
@@ -45,49 +35,29 @@
     "url": "https://www.jonathanlhuang.com/llms/",
     "discussion": "https://news.ycombinator.com/item?id=51120884",
     "source": "Hacker News",
-    "points": 1126,
-    "comments": 238,
+    "points": 1146,
+    "comments": 246,
     "date": "2026-12-30T16:38:29Z"
   },
   {
-    "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+    "title": "River-1-Base: 2.66T-parameter open-weight model",
     "summary": "",
-    "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
-    "discussion": "https://news.ycombinator.com/item?id=51104148",
+    "url": "https://river.ai/river-1-base",
+    "discussion": "https://news.ycombinator.com/item?id=51136885",
     "source": "Hacker News",
-    "points": 1041,
-    "comments": 452,
-    "date": "2026-12-29T14:26:54Z"
+    "points": 1061,
+    "comments": 262,
+    "date": "2026-12-31T18:35:42Z"
   },
   {
-    "title": "Why Anthropic is a bad company",
+    "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
     "summary": "",
-    "url": "https://osano.ai/words/anthropic-is-evil",
-    "discussion": "https://news.ycombinator.com/item?id=51107845",
+    "url": "https://github.com/openai/codex/issues/71902",
+    "discussion": "https://news.ycombinator.com/item?id=51143884",
     "source": "Hacker News",
-    "points": 792,
-    "comments": 370,
-    "date": "2026-12-29T18:35:08Z"
-  },
-  {
-    "title": "Shrooms.md – recreational drugs for your agent",
-    "summary": "",
-    "url": "https://github.com/xraymemory/shrooms.md",
-    "discussion": "https://news.ycombinator.com/item?id=51120843",
-    "source": "Hacker News",
-    "points": 699,
-    "comments": 187,
-    "date": "2026-12-30T16:34:35Z"
-  },
-  {
-    "title": "Anthropic removes Claude feature that silently scanned your devices",
-    "summary": "",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-    "discussion": "https://news.ycombinator.com/item?id=51101985",
-    "source": "Hacker News",
-    "points": 665,
-    "comments": 265,
-    "date": "2026-12-29T11:12:53Z"
+    "points": 968,
+    "comments": 2,
+    "date": "2027-01-01T07:21:10Z"
   },
   {
     "title": "Claude Sift Beacon Evidence",
@@ -95,9 +65,29 @@
     "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
     "discussion": "https://news.ycombinator.com/item?id=51134890",
     "source": "Hacker News",
-    "points": 632,
-    "comments": 532,
+    "points": 957,
+    "comments": 618,
     "date": "2026-12-31T16:22:24Z"
+  },
+  {
+    "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+    "summary": "",
+    "url": "https://news.ycombinator.com/item?id=51139671",
+    "discussion": "https://news.ycombinator.com/item?id=51139671",
+    "source": "Hacker News",
+    "points": 884,
+    "comments": 634,
+    "date": "2026-12-31T22:33:02Z"
+  },
+  {
+    "title": "Shrooms.md – recreational drugs for your agent",
+    "summary": "",
+    "url": "https://github.com/xraymemory/shrooms.md",
+    "discussion": "https://news.ycombinator.com/item?id=51120843",
+    "source": "Hacker News",
+    "points": 710,
+    "comments": 190,
+    "date": "2026-12-30T16:34:35Z"
   },
   {
     "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
@@ -105,18 +95,28 @@
     "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
     "discussion": "https://news.ycombinator.com/item?id=51127182",
     "source": "Hacker News",
-    "points": 600,
-    "comments": 160,
+    "points": 620,
+    "comments": 162,
     "date": "2026-12-31T01:14:32Z"
   },
   {
-    "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+    "title": "SpaceX used Anthropic AI to train Grok",
     "summary": "",
-    "url": "https://github.com/simeronAI/marlin",
-    "discussion": "https://news.ycombinator.com/item?id=51105330",
+    "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+    "discussion": "https://news.ycombinator.com/item?id=51121955",
     "source": "Hacker News",
-    "points": 599,
-    "comments": 166,
-    "date": "2026-12-29T15:45:09Z"
+    "points": 570,
+    "comments": 447,
+    "date": "2026-12-30T18:09:34Z"
+  },
+  {
+    "title": "Ask HN: Good alternatives to Claude?",
+    "summary": "",
+    "url": "https://news.ycombinator.com/item?id=51139409",
+    "discussion": "https://news.ycombinator.com/item?id=51139409",
+    "source": "Hacker News",
+    "points": 531,
+    "comments": 345,
+    "date": "2026-12-31T22:05:00Z"
   }
 ]
