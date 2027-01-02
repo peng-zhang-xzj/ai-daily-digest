@@ -5,8 +5,8 @@
     "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
     "discussion": "https://news.ycombinator.com/item?id=51133672",
     "source": "Hacker News",
-    "points": 1470,
-    "comments": 737,
+    "points": 1479,
+    "comments": 738,
     "date": "2026-12-31T15:01:25Z"
   },
   {
@@ -15,8 +15,8 @@
     "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
     "discussion": "https://news.ycombinator.com/item?id=51114459",
     "source": "Hacker News",
-    "points": 1430,
-    "comments": 607,
+    "points": 1431,
+    "comments": 609,
     "date": "2026-12-30T04:39:27Z"
   },
   {
@@ -35,8 +35,8 @@
     "url": "https://www.jonathanlhuang.com/llms/",
     "discussion": "https://news.ycombinator.com/item?id=51120884",
     "source": "Hacker News",
-    "points": 1146,
-    "comments": 246,
+    "points": 1148,
+    "comments": 247,
     "date": "2026-12-30T16:38:29Z"
   },
   {
@@ -45,8 +45,8 @@
     "url": "https://river.ai/river-1-base",
     "discussion": "https://news.ycombinator.com/item?id=51136885",
     "source": "Hacker News",
-    "points": 1061,
-    "comments": 262,
+    "points": 1077,
+    "comments": 263,
     "date": "2026-12-31T18:35:42Z"
   },
   {
@@ -55,7 +55,7 @@
     "url": "https://github.com/openai/codex/issues/71902",
     "discussion": "https://news.ycombinator.com/item?id=51143884",
     "source": "Hacker News",
-    "points": 968,
+    "points": 972,
     "comments": 2,
     "date": "2027-01-01T07:21:10Z"
   },
@@ -65,8 +65,8 @@
     "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
     "discussion": "https://news.ycombinator.com/item?id=51134890",
     "source": "Hacker News",
-    "points": 957,
-    "comments": 618,
+    "points": 964,
+    "comments": 620,
     "date": "2026-12-31T16:22:24Z"
   },
   {
@@ -75,19 +75,9 @@
     "url": "https://news.ycombinator.com/item?id=51139671",
     "discussion": "https://news.ycombinator.com/item?id=51139671",
     "source": "Hacker News",
-    "points": 884,
-    "comments": 634,
+    "points": 891,
+    "comments": 643,
     "date": "2026-12-31T22:33:02Z"
-  },
-  {
-    "title": "Shrooms.md – recreational drugs for your agent",
-    "summary": "",
-    "url": "https://github.com/xraymemory/shrooms.md",
-    "discussion": "https://news.ycombinator.com/item?id=51120843",
-    "source": "Hacker News",
-    "points": 710,
-    "comments": 190,
-    "date": "2026-12-30T16:34:35Z"
   },
   {
     "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
@@ -95,7 +85,7 @@
     "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
     "discussion": "https://news.ycombinator.com/item?id=51127182",
     "source": "Hacker News",
-    "points": 620,
+    "points": 621,
     "comments": 162,
     "date": "2026-12-31T01:14:32Z"
   },
@@ -115,8 +105,18 @@
     "url": "https://news.ycombinator.com/item?id=51139409",
     "discussion": "https://news.ycombinator.com/item?id=51139409",
     "source": "Hacker News",
-    "points": 531,
-    "comments": 345,
+    "points": 535,
+    "comments": 346,
     "date": "2026-12-31T22:05:00Z"
+  },
+  {
+    "title": "Tell HN: You can't ever change your Anthropic email",
+    "summary": "",
+    "url": "https://news.ycombinator.com/item?id=51145835",
+    "discussion": "https://news.ycombinator.com/item?id=51145835",
+    "source": "Hacker News",
+    "points": 415,
+    "comments": 274,
+    "date": "2027-01-01T12:02:37Z"
   }
 ]
